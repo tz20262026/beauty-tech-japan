@@ -147,43 +147,43 @@ export default function BbCcGuidePage() {
 
         {/* ヘッダー */}
         <section className="space-y-4">
-          <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full text-sm font-bold bg-pink-50 text-pink-600 border border-pink-200">
+          <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full text-sm font-bold bg-pink-50 dark:bg-pink-950/40 text-pink-600 dark:text-pink-300 border border-pink-200 dark:border-pink-900">
             💄 BB・CCクリームガイド
           </div>
-          <h1 className="text-3xl sm:text-4xl font-black text-gray-900 leading-tight">
+          <h1 className="text-3xl sm:text-4xl font-black text-gray-900 dark:text-white leading-tight">
             BB・CCクリーム<br className="sm:hidden" />
-            <span className="text-pink-600">完全ガイド</span>
-            <span className="text-lg ml-2 text-gray-600">2026年版</span>
+            <span className="text-pink-600 dark:text-pink-300">完全ガイド</span>
+            <span className="text-lg ml-2 text-gray-600 dark:text-gray-300">2026年版</span>
           </h1>
-          <p className="text-gray-600 text-base leading-relaxed">
+          <p className="text-gray-600 dark:text-gray-300 text-base leading-relaxed">
             BBクリームとCCクリームの違い・肌タイプ別の選び方・正しい使い方を徹底解説。海外ブランドと日本ブランドの比較も。時短メイクで美しい仕上がりを実現するための完全ガイドです。
           </p>
         </section>
 
         {/* BB vs CC 比較表 */}
         <section className="space-y-5">
-          <h2 className="text-xl font-black text-gray-900">⚖️ BB vs CC 徹底比較表</h2>
-          <div className="overflow-x-auto rounded-2xl border border-pink-100">
+          <h2 className="text-xl font-black text-gray-900 dark:text-white">⚖️ BB vs CC 徹底比較表</h2>
+          <div className="overflow-x-auto rounded-2xl border border-pink-100 dark:border-pink-900">
             <table className="w-full text-sm">
               <thead>
-                <tr className="bg-pink-50">
-                  <th className="text-left px-4 py-3 font-black text-gray-900 w-1/3">項目</th>
-                  <th className="text-left px-4 py-3 font-black text-pink-600">BBクリーム</th>
-                  <th className="text-left px-4 py-3 font-black text-purple-600">CCクリーム</th>
+                <tr className="bg-pink-50 dark:bg-pink-950/40">
+                  <th className="text-left px-4 py-3 font-black text-gray-900 dark:text-white w-1/3">項目</th>
+                  <th className="text-left px-4 py-3 font-black text-pink-600 dark:text-pink-300">BBクリーム</th>
+                  <th className="text-left px-4 py-3 font-black text-purple-600 dark:text-purple-300">CCクリーム</th>
                 </tr>
               </thead>
               <tbody>
                 {COMPARISON_TABLE.map(({ item, bb, cc }, i) => (
-                  <tr key={item} className={i % 2 === 0 ? "bg-white" : "bg-gray-50/50"}>
-                    <td className="px-4 py-3 font-bold text-gray-700">{item}</td>
-                    <td className="px-4 py-3 text-gray-600">{bb}</td>
-                    <td className="px-4 py-3 text-gray-600">{cc}</td>
+                  <tr key={item} className={i % 2 === 0 ? "bg-white dark:bg-gray-800/60" : "bg-gray-50 dark:bg-gray-900/40/50"}>
+                    <td className="px-4 py-3 font-bold text-gray-700 dark:text-gray-300">{item}</td>
+                    <td className="px-4 py-3 text-gray-600 dark:text-gray-300">{bb}</td>
+                    <td className="px-4 py-3 text-gray-600 dark:text-gray-300">{cc}</td>
                   </tr>
                 ))}
               </tbody>
             </table>
           </div>
-          <p className="text-xs text-gray-600 leading-relaxed">
+          <p className="text-xs text-gray-600 dark:text-gray-300 leading-relaxed">
             ※ BBクリーム（Blemish Balm）＝ 傷ケア用クリームが起源のカバーファンデ。CCクリーム（Color Control）＝ 色補正＋スキンケア効果を重視したアイテム。
           </p>
         </section>
@@ -193,7 +193,7 @@ export default function BbCcGuidePage() {
 
         {/* 肌悩み別選び方 */}
         <section className="space-y-5">
-          <h2 className="text-xl font-black text-gray-900">🔍 肌タイプ・悩み別 おすすめ選び方</h2>
+          <h2 className="text-xl font-black text-gray-900 dark:text-white">🔍 肌タイプ・悩み別 おすすめ選び方</h2>
           <div className="grid sm:grid-cols-2 gap-4">
             {SKIN_TYPE_GUIDE.map(({ type, icon, color, choice, reason, tips }) => (
               <div
@@ -208,11 +208,11 @@ export default function BbCcGuidePage() {
                   <p className="text-sm font-bold mt-1" style={{ color }}>
                     → {choice}
                   </p>
-                  <p className="text-sm text-gray-600 mt-1 leading-relaxed">{reason}</p>
+                  <p className="text-sm text-gray-600 dark:text-gray-300 mt-1 leading-relaxed">{reason}</p>
                 </div>
                 <ul className="space-y-1.5">
                   {tips.map((t) => (
-                    <li key={t} className="flex items-start gap-2 text-sm text-gray-700">
+                    <li key={t} className="flex items-start gap-2 text-sm text-gray-700 dark:text-gray-300">
                       <span className="font-bold flex-shrink-0" style={{ color }}>
                         ✓
                       </span>
@@ -227,16 +227,16 @@ export default function BbCcGuidePage() {
 
         {/* 正しい使い方 */}
         <section className="space-y-5">
-          <h2 className="text-xl font-black text-gray-900">💆 BB/CCクリームの正しい使い方（5ステップ）</h2>
+          <h2 className="text-xl font-black text-gray-900 dark:text-white">💆 BB/CCクリームの正しい使い方（5ステップ）</h2>
           <div className="space-y-3">
             {USAGE_STEPS.map((s) => (
-              <div key={s.step} className="flex gap-4 p-4 rounded-2xl bg-pink-50 border border-pink-100">
+              <div key={s.step} className="flex gap-4 p-4 rounded-2xl bg-pink-50 dark:bg-pink-950/40 border border-pink-100 dark:border-pink-900">
                 <div className="w-8 h-8 rounded-full bg-pink-500 text-white flex items-center justify-center font-black text-sm flex-shrink-0 mt-0.5">
                   {s.step}
                 </div>
                 <div>
-                  <p className="font-black text-gray-900 mb-1">{s.name}</p>
-                  <p className="text-sm text-gray-600 leading-relaxed">{s.point}</p>
+                  <p className="font-black text-gray-900 dark:text-white mb-1">{s.name}</p>
+                  <p className="text-sm text-gray-600 dark:text-gray-300 leading-relaxed">{s.point}</p>
                 </div>
               </div>
             ))}
@@ -245,7 +245,7 @@ export default function BbCcGuidePage() {
 
         {/* ブランド比較 */}
         <section className="space-y-5">
-          <h2 className="text-xl font-black text-gray-900">🌐 海外ブランド vs 日本ブランド比較</h2>
+          <h2 className="text-xl font-black text-gray-900 dark:text-white">🌐 海外ブランド vs 日本ブランド比較</h2>
           <div className="grid sm:grid-cols-2 gap-4">
             {BRAND_COMPARISON.map(({ category, icon, color, brands }) => (
               <div
@@ -259,8 +259,8 @@ export default function BbCcGuidePage() {
                 <div className="space-y-3">
                   {brands.map(({ name, feature }) => (
                     <div key={name} className="text-sm">
-                      <p className="font-bold text-gray-900">{name}</p>
-                      <p className="text-gray-600 leading-relaxed">{feature}</p>
+                      <p className="font-bold text-gray-900 dark:text-white">{name}</p>
+                      <p className="text-gray-600 dark:text-gray-300 leading-relaxed">{feature}</p>
                     </div>
                   ))}
                 </div>
@@ -271,31 +271,31 @@ export default function BbCcGuidePage() {
 
         {/* FAQ */}
         <section className="space-y-4">
-          <h2 className="text-xl font-black text-gray-900">よくある質問</h2>
+          <h2 className="text-xl font-black text-gray-900 dark:text-white">よくある質問</h2>
           <div className="space-y-3">
             {FAQ.map(({ q, a }) => (
-              <div key={q} className="bg-gray-50 border border-gray-200 rounded-xl p-5">
-                <p className="font-bold text-gray-900 text-sm mb-2">Q. {q}</p>
-                <p className="text-gray-600 text-sm leading-relaxed">A. {a}</p>
+              <div key={q} className="bg-gray-50 dark:bg-gray-900/40 border border-gray-200 dark:border-gray-700 rounded-xl p-5">
+                <p className="font-bold text-gray-900 dark:text-white text-sm mb-2">Q. {q}</p>
+                <p className="text-gray-600 dark:text-gray-300 text-sm leading-relaxed">A. {a}</p>
               </div>
             ))}
           </div>
         </section>
 
         {/* 関連ガイドへの誘導 */}
-        <section className="bg-gradient-to-br from-pink-50 to-purple-50 border border-pink-200 rounded-2xl p-6 space-y-3">
-          <h2 className="font-black text-gray-900">関連ガイドもチェック</h2>
-          <p className="text-gray-600 text-sm">メイクアップの基礎から応用テクニックまで幅広く解説しています。</p>
+        <section className="bg-gradient-to-br from-pink-50 to-purple-50 dark:from-pink-950/30 dark:to-purple-950/30 border border-pink-200 dark:border-pink-900 rounded-2xl p-6 space-y-3">
+          <h2 className="font-black text-gray-900 dark:text-white">関連ガイドもチェック</h2>
+          <p className="text-gray-600 dark:text-gray-300 text-sm">メイクアップの基礎から応用テクニックまで幅広く解説しています。</p>
           <div className="flex flex-wrap gap-3">
             <Link
               href="/makeup-guide"
-              className="inline-flex items-center gap-2 px-4 py-2 rounded-xl font-bold text-sm bg-white border border-pink-200 text-gray-700 hover:bg-pink-50 transition-all"
+              className="inline-flex items-center gap-2 px-4 py-2 rounded-xl font-bold text-sm bg-white dark:bg-gray-800/60 border border-pink-200 dark:border-pink-900 text-gray-700 dark:text-gray-300 hover:bg-pink-50 dark:bg-pink-950/40 transition-all"
             >
               メイクアップガイド →
             </Link>
             <Link
               href="/foundation-guide"
-              className="inline-flex items-center gap-2 px-4 py-2 rounded-xl font-bold text-sm bg-white border border-pink-200 text-gray-700 hover:bg-pink-50 transition-all"
+              className="inline-flex items-center gap-2 px-4 py-2 rounded-xl font-bold text-sm bg-white dark:bg-gray-800/60 border border-pink-200 dark:border-pink-900 text-gray-700 dark:text-gray-300 hover:bg-pink-50 dark:bg-pink-950/40 transition-all"
             >
               ファンデーション選び方 →
             </Link>

@@ -110,23 +110,23 @@ export default function SkincareGuidePage() {
 
       {/* ヘッダー */}
       <section className="space-y-4">
-        <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full text-sm font-bold bg-pink-50 text-pink-600 border border-pink-200">
+        <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full text-sm font-bold bg-pink-50 text-pink-600 border border-pink-200 dark:bg-pink-950/40 dark:text-pink-300 dark:border-pink-900">
           ✨ スキンケアガイド
         </div>
-        <h1 className="text-3xl sm:text-4xl font-black text-gray-900 leading-tight">
+        <h1 className="text-3xl sm:text-4xl font-black text-gray-900 dark:text-white leading-tight">
           スキンケアの正しい順番・<br className="sm:hidden" />
           <span className="text-pink-600">ルーティン完全ガイド</span>
-          <span className="text-lg ml-2 text-gray-600">2026年版</span>
+          <span className="text-lg ml-2 text-gray-600 dark:text-gray-300">2026年版</span>
         </h1>
-        <p className="text-gray-600 text-base leading-relaxed">
+        <p className="text-gray-600 dark:text-gray-300 text-base leading-relaxed">
           洗顔・化粧水・美容液・乳液・日焼け止めの正しい使い方と順番を徹底解説。肌質別の選び方・海外で話題の最新スキンケア法もご紹介します。
         </p>
       </section>
 
       {/* 動画で見る:スキンケアの順番 */}
       <section className="space-y-3">
-        <h2 className="text-xl font-black text-gray-900">🎬 動画で見る｜スキンケアの正しい順番</h2>
-        <div className="rounded-2xl overflow-hidden border border-pink-200 bg-black max-w-xs mx-auto">
+        <h2 className="text-xl font-black text-gray-900 dark:text-white">🎬 動画で見る｜スキンケアの正しい順番</h2>
+        <div className="rounded-2xl overflow-hidden border border-pink-200 dark:border-pink-900 bg-black max-w-xs mx-auto">
           <video
             controls
             preload="none"
@@ -141,20 +141,20 @@ export default function SkincareGuidePage() {
 
       {/* 朝のルーティン */}
       <section className="space-y-5">
-        <h2 className="text-xl font-black text-gray-900">☀️ 朝のスキンケア順番（5ステップ）</h2>
+        <h2 className="text-xl font-black text-gray-900 dark:text-white">☀️ 朝のスキンケア順番（5ステップ）</h2>
         <div className="space-y-3">
           {MORNING_STEPS.map(s => (
-            <div key={s.step} className="flex gap-4 p-4 rounded-2xl bg-orange-50 border border-orange-100">
+            <div key={s.step} className="flex gap-4 p-4 rounded-2xl bg-orange-50 border border-orange-100 dark:bg-orange-950/40 dark:border-orange-900">
               <div className="flex flex-col items-center gap-1 flex-shrink-0">
                 <div className="w-8 h-8 rounded-full bg-orange-500 text-white flex items-center justify-center font-black text-sm">{s.step}</div>
                 <span className="text-lg">{s.icon}</span>
               </div>
               <div>
                 <div className="flex items-center gap-3 flex-wrap mb-1">
-                  <span className="font-black text-gray-900">{s.name}</span>
-                  <span className="text-xs text-orange-600 bg-orange-100 px-2 py-0.5 rounded-full">{s.time}</span>
+                  <span className="font-black text-gray-900 dark:text-white">{s.name}</span>
+                  <span className="text-xs text-orange-600 bg-orange-100 px-2 py-0.5 rounded-full dark:bg-orange-900 dark:text-orange-300">{s.time}</span>
                 </div>
-                <p className="text-sm text-gray-600 leading-relaxed">{s.point}</p>
+                <p className="text-sm text-gray-600 dark:text-gray-300 leading-relaxed">{s.point}</p>
               </div>
             </div>
           ))}
@@ -163,20 +163,20 @@ export default function SkincareGuidePage() {
 
       {/* 夜のルーティン */}
       <section className="space-y-5">
-        <h2 className="text-xl font-black text-gray-900">🌙 夜のスキンケア順番（6ステップ）</h2>
+        <h2 className="text-xl font-black text-gray-900 dark:text-white">🌙 夜のスキンケア順番（6ステップ）</h2>
         <div className="space-y-3">
           {NIGHT_STEPS.map(s => (
-            <div key={s.step} className="flex gap-4 p-4 rounded-2xl bg-purple-50 border border-purple-100">
+            <div key={s.step} className="flex gap-4 p-4 rounded-2xl bg-purple-50 border border-purple-100 dark:bg-purple-950/40 dark:border-purple-900">
               <div className="flex flex-col items-center gap-1 flex-shrink-0">
                 <div className="w-8 h-8 rounded-full bg-purple-500 text-white flex items-center justify-center font-black text-sm">{s.step}</div>
                 <span className="text-lg">{s.icon}</span>
               </div>
               <div>
                 <div className="flex items-center gap-3 flex-wrap mb-1">
-                  <span className="font-black text-gray-900">{s.name}</span>
-                  <span className="text-xs text-purple-600 bg-purple-100 px-2 py-0.5 rounded-full">{s.time}</span>
+                  <span className="font-black text-gray-900 dark:text-white">{s.name}</span>
+                  <span className="text-xs text-purple-600 bg-purple-100 px-2 py-0.5 rounded-full dark:bg-purple-900 dark:text-purple-300">{s.time}</span>
                 </div>
-                <p className="text-sm text-gray-600 leading-relaxed">{s.point}</p>
+                <p className="text-sm text-gray-600 dark:text-gray-300 leading-relaxed">{s.point}</p>
               </div>
             </div>
           ))}
@@ -188,17 +188,17 @@ export default function SkincareGuidePage() {
 
       {/* 肌質別ガイド */}
       <section className="space-y-5">
-        <h2 className="text-xl font-black text-gray-900">肌質別 スキンケアの選び方</h2>
+        <h2 className="text-xl font-black text-gray-900 dark:text-white">肌質別 スキンケアの選び方</h2>
         <div className="grid sm:grid-cols-2 gap-4">
           {SKIN_TYPES.map(({ type, color, icon, desc, tips }) => (
             <div key={type} className="rounded-2xl border p-5 space-y-3" style={{ borderColor: `${color}30`, background: `${color}06` }}>
               <div>
                 <span className="font-black text-lg" style={{ color }}>{icon} {type}</span>
-                <p className="text-sm text-gray-600 mt-1">{desc}</p>
+                <p className="text-sm text-gray-600 dark:text-gray-300 mt-1">{desc}</p>
               </div>
               <ul className="space-y-1.5">
                 {tips.map(t => (
-                  <li key={t} className="flex items-start gap-2 text-sm text-gray-700">
+                  <li key={t} className="flex items-start gap-2 text-sm text-gray-700 dark:text-gray-300">
                     <span className="font-bold flex-shrink-0" style={{ color }}>→</span>
                     {t}
                   </li>
@@ -211,21 +211,21 @@ export default function SkincareGuidePage() {
 
       {/* FAQ */}
       <section className="space-y-4">
-        <h2 className="text-xl font-black text-gray-900">よくある質問</h2>
+        <h2 className="text-xl font-black text-gray-900 dark:text-white">よくある質問</h2>
         <div className="space-y-3">
           {FAQ.map(({ q, a }) => (
-            <div key={q} className="bg-gray-50 border border-gray-200 rounded-xl p-5">
-              <p className="font-bold text-gray-900 text-sm mb-2">Q. {q}</p>
-              <p className="text-gray-600 text-sm leading-relaxed">A. {a}</p>
+            <div key={q} className="bg-gray-50 border border-gray-200 rounded-xl p-5 dark:bg-gray-900/40 dark:border-gray-700">
+              <p className="font-bold text-gray-900 dark:text-white text-sm mb-2">Q. {q}</p>
+              <p className="text-gray-600 dark:text-gray-300 text-sm leading-relaxed">A. {a}</p>
             </div>
           ))}
         </div>
       </section>
 
       {/* 最新記事へ誘導 */}
-      <section className="bg-gradient-to-br from-pink-50 to-purple-50 border border-pink-200 rounded-2xl p-6 space-y-3">
-        <h2 className="font-black text-gray-900">海外の最新スキンケアトレンドをチェック</h2>
-        <p className="text-gray-600 text-sm">Allure・Byrdie・Vogue Beautyから毎日最新の美容情報をお届け中。</p>
+      <section className="bg-gradient-to-br from-pink-50 to-purple-50 dark:from-pink-950/30 dark:to-purple-950/30 border border-pink-200 dark:border-pink-900 rounded-2xl p-6 space-y-3">
+        <h2 className="font-black text-gray-900 dark:text-white">海外の最新スキンケアトレンドをチェック</h2>
+        <p className="text-gray-600 dark:text-gray-300 text-sm">Allure・Byrdie・Vogue Beautyから毎日最新の美容情報をお届け中。</p>
         <Link href="/"
           className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl font-bold text-sm text-white transition-all hover:opacity-90"
           style={{ background: "linear-gradient(135deg, #ec4899, #a855f7)" }}>
@@ -234,8 +234,8 @@ export default function SkincareGuidePage() {
       </section>
 
       {/* 関連ガイドへ誘導 */}
-      <section className="bg-gradient-to-br from-amber-50 to-pink-50 border border-amber-200 rounded-2xl p-6 space-y-4">
-        <h2 className="font-black text-gray-900">関連ガイドもチェック</h2>
+      <section className="bg-gradient-to-br from-amber-50 to-pink-50 dark:from-amber-950/30 dark:to-pink-950/30 border border-amber-200 dark:border-amber-900 rounded-2xl p-6 space-y-4">
+        <h2 className="font-black text-gray-900 dark:text-white">関連ガイドもチェック</h2>
         <div className="flex flex-col sm:flex-row gap-3">
           <Link
             href="/serum-guide"

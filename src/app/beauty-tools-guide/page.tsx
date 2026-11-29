@@ -202,7 +202,7 @@ export default function BeautyToolsGuidePage() {
   ];
 
   return (
-    <main className="min-h-screen bg-gradient-to-b from-purple-50 to-white">
+    <main className="min-h-screen bg-gradient-to-b from-purple-50 to-white dark:from-gray-950 dark:to-gray-950">
       {jsonLd.map((ld, i) => (
         <script key={i} type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(ld) }} />
       ))}
@@ -211,32 +211,32 @@ export default function BeautyToolsGuidePage() {
         <Breadcrumb items={[{ name: "ホーム", href: "/" }, { name: "ビューティーテックガイド" }]} />
         {/* ヘッダー */}
         <section className="space-y-4">
-          <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full text-sm font-bold bg-purple-100 text-purple-700 border border-purple-200">
+          <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full text-sm font-bold bg-purple-100 dark:bg-purple-900/40 text-purple-700 dark:text-purple-300 border border-purple-200 dark:border-purple-900">
             🤖 ビューティーテックガイド
           </div>
-          <h1 className="text-3xl sm:text-4xl font-black text-gray-900 leading-tight">
-            AIで変わる美容ケア<span className="text-purple-600">2026</span><br className="sm:hidden" />
+          <h1 className="text-3xl sm:text-4xl font-black text-gray-900 dark:text-white leading-tight">
+            AIで変わる美容ケア<span className="text-purple-600 dark:text-purple-300">2026</span><br className="sm:hidden" />
             <span className="text-2xl sm:text-3xl">最新ビューティーテック15選</span>
           </h1>
-          <p className="text-gray-600 leading-relaxed">
+          <p className="text-gray-600 dark:text-gray-300 leading-relaxed">
             AI肌診断・ARメイクアプリ・スマート美容デバイスが美容の常識を変えています。
             2026年最新のビューティーテックツールを徹底比較・解説します。
           </p>
           <div className="flex flex-wrap gap-2">
             {["AI肌診断", "ARメイク", "美容デバイス", "2026最新"].map(tag => (
-              <span key={tag} className="text-xs px-3 py-1 rounded-full bg-purple-100 text-purple-600 font-semibold">{tag}</span>
+              <span key={tag} className="text-xs px-3 py-1 rounded-full bg-purple-100 dark:bg-purple-900/40 text-purple-600 dark:text-purple-300 font-semibold">{tag}</span>
             ))}
           </div>
-          <p className="text-gray-600 text-xs">公開日：2026年6月14日</p>
+          <p className="text-gray-600 dark:text-gray-300 text-xs">公開日：2026年6月14日</p>
         </section>
 
         {/* AI肌診断・ARメイクアプリ */}
         <section className="space-y-5">
-          <h2 className="text-xl font-black text-gray-900">🔬 AI肌診断・ARメイクアプリ 人気TOP5</h2>
-          <p className="text-sm text-gray-600">スマートフォンのカメラとAIを組み合わせた次世代美容ツール。無料で始めやすいものが多い。</p>
+          <h2 className="text-xl font-black text-gray-900 dark:text-white">🔬 AI肌診断・ARメイクアプリ 人気TOP5</h2>
+          <p className="text-sm text-gray-600 dark:text-gray-300">スマートフォンのカメラとAIを組み合わせた次世代美容ツール。無料で始めやすいものが多い。</p>
           <div className="space-y-4">
             {AI_SKIN_TOOLS.map(tool => (
-              <div key={tool.name} className="flex gap-4 p-5 rounded-2xl bg-white border shadow-sm" style={{ borderColor: `${tool.color}25` }}>
+              <div key={tool.name} className="flex gap-4 p-5 rounded-2xl bg-white dark:bg-gray-800/60 border shadow-sm" style={{ borderColor: `${tool.color}25` }}>
                 <div className="flex flex-col items-center gap-1 flex-shrink-0">
                   <div
                     className="w-10 h-10 rounded-xl flex items-center justify-center text-white font-black text-sm"
@@ -248,14 +248,14 @@ export default function BeautyToolsGuidePage() {
                 </div>
                 <div className="flex-1 min-w-0">
                   <div className="flex flex-wrap items-center gap-2 mb-1">
-                    <span className="font-black text-gray-900">{tool.name}</span>
+                    <span className="font-black text-gray-900 dark:text-white">{tool.name}</span>
                     <span className="text-xs px-2 py-0.5 rounded-full font-semibold" style={{ background: `${tool.color}12`, color: tool.color }}>
                       {tool.type}
                     </span>
                   </div>
-                  <p className="text-sm text-gray-600 leading-relaxed mb-2">{tool.desc}</p>
-                  <div className="flex flex-wrap gap-3 text-xs text-gray-600">
-                    <span className="font-semibold text-gray-700">✅ {tool.feature}</span>
+                  <p className="text-sm text-gray-600 dark:text-gray-300 leading-relaxed mb-2">{tool.desc}</p>
+                  <div className="flex flex-wrap gap-3 text-xs text-gray-600 dark:text-gray-300">
+                    <span className="font-semibold text-gray-700 dark:text-gray-300">✅ {tool.feature}</span>
                     <span>{tool.platform}</span>
                   </div>
                 </div>
@@ -269,15 +269,15 @@ export default function BeautyToolsGuidePage() {
 
         {/* ARメイクの主要機能 */}
         <section className="space-y-5">
-          <h2 className="text-xl font-black text-gray-900">💄 ARメイクアプリの主要機能ガイド</h2>
+          <h2 className="text-xl font-black text-gray-900 dark:text-white">💄 ARメイクアプリの主要機能ガイド</h2>
           <div className="grid sm:grid-cols-2 gap-4">
             {AR_MAKEUP_FEATURES.map(f => (
-              <div key={f.feature} className="rounded-2xl border border-pink-100 bg-white p-5 space-y-2">
+              <div key={f.feature} className="rounded-2xl border border-pink-100 dark:border-pink-900 bg-white dark:bg-gray-800/60 p-5 space-y-2">
                 <div className="flex items-center gap-2">
                   <span className="text-2xl">{f.emoji}</span>
-                  <span className="font-black text-gray-900 text-sm">{f.feature}</span>
+                  <span className="font-black text-gray-900 dark:text-white text-sm">{f.feature}</span>
                 </div>
-                <p className="text-xs text-gray-600 leading-relaxed">{f.desc}</p>
+                <p className="text-xs text-gray-600 dark:text-gray-300 leading-relaxed">{f.desc}</p>
               </div>
             ))}
           </div>
@@ -285,27 +285,27 @@ export default function BeautyToolsGuidePage() {
 
         {/* 美容デバイス */}
         <section className="space-y-5">
-          <h2 className="text-xl font-black text-gray-900">✨ おすすめ美容デバイス5選【2026年版】</h2>
-          <p className="text-sm text-gray-600">クリニック技術を家庭で再現。継続使用で本物の変化が出るものを厳選。</p>
+          <h2 className="text-xl font-black text-gray-900 dark:text-white">✨ おすすめ美容デバイス5選【2026年版】</h2>
+          <p className="text-sm text-gray-600 dark:text-gray-300">クリニック技術を家庭で再現。継続使用で本物の変化が出るものを厳選。</p>
           <div className="space-y-4">
             {BEAUTY_DEVICES.map(device => (
-              <div key={device.name} className="rounded-2xl border bg-white p-5 space-y-3" style={{ borderColor: `${device.color}25` }}>
+              <div key={device.name} className="rounded-2xl border bg-white dark:bg-gray-800/60 p-5 space-y-3" style={{ borderColor: `${device.color}25` }}>
                 <div className="flex flex-wrap items-start gap-3">
                   <span className="text-3xl flex-shrink-0">{device.emoji}</span>
                   <div className="flex-1">
                     <div className="flex flex-wrap items-center gap-2 mb-0.5">
-                      <span className="font-black text-gray-900 text-sm">{device.name}</span>
+                      <span className="font-black text-gray-900 dark:text-white text-sm">{device.name}</span>
                       <span className="text-xs px-2 py-0.5 rounded-full font-semibold" style={{ background: `${device.color}12`, color: device.color }}>
                         {device.category}
                       </span>
                     </div>
-                    <p className="text-xs text-gray-600 leading-relaxed">{device.desc}</p>
+                    <p className="text-xs text-gray-600 dark:text-gray-300 leading-relaxed">{device.desc}</p>
                   </div>
                 </div>
                 <div className="flex flex-wrap gap-3 text-xs">
-                  <span className="bg-gray-100 text-gray-700 px-3 py-1 rounded-full font-semibold">💰 {device.price}</span>
-                  <span className="bg-gray-100 text-gray-700 px-3 py-1 rounded-full">🎯 {device.effect}</span>
-                  <span className="bg-gray-100 text-gray-700 px-3 py-1 rounded-full">⏰ {device.schedule}</span>
+                  <span className="bg-gray-100 dark:bg-gray-800 text-gray-700 dark:text-gray-300 px-3 py-1 rounded-full font-semibold">💰 {device.price}</span>
+                  <span className="bg-gray-100 dark:bg-gray-800 text-gray-700 dark:text-gray-300 px-3 py-1 rounded-full">🎯 {device.effect}</span>
+                  <span className="bg-gray-100 dark:bg-gray-800 text-gray-700 dark:text-gray-300 px-3 py-1 rounded-full">⏰ {device.schedule}</span>
                 </div>
               </div>
             ))}
@@ -318,7 +318,7 @@ export default function BeautyToolsGuidePage() {
           <p className="text-pink-100 text-sm">ビューティーテックと正しいスキンケアルーティンの組み合わせで効果最大化。</p>
           <div className="flex flex-wrap justify-center gap-3">
             <Link href="/skincare-guide"
-              className="inline-flex items-center gap-2 px-6 py-3 rounded-xl font-black text-pink-700 text-sm transition-all hover:opacity-90 bg-white">
+              className="inline-flex items-center gap-2 px-6 py-3 rounded-xl font-black text-pink-700 text-sm transition-all hover:opacity-90 bg-white dark:bg-gray-800/60">
               スキンケアガイドを見る →
             </Link>
             <Link href="/skincare-ai-guide"
@@ -330,20 +330,20 @@ export default function BeautyToolsGuidePage() {
 
         {/* FAQ */}
         <section className="space-y-4">
-          <h2 className="text-xl font-black text-gray-900">よくある質問</h2>
+          <h2 className="text-xl font-black text-gray-900 dark:text-white">よくある質問</h2>
           <div className="space-y-3">
             {FAQ.map(({ q, a }) => (
-              <div key={q} className="bg-purple-50 border border-purple-100 rounded-xl p-5">
-                <p className="font-bold text-gray-900 text-sm mb-2">Q. {q}</p>
-                <p className="text-gray-600 text-sm leading-relaxed">A. {a}</p>
+              <div key={q} className="bg-purple-50 dark:bg-purple-950/40 border border-purple-100 dark:border-purple-900 rounded-xl p-5">
+                <p className="font-bold text-gray-900 dark:text-white text-sm mb-2">Q. {q}</p>
+                <p className="text-gray-600 dark:text-gray-300 text-sm leading-relaxed">A. {a}</p>
               </div>
             ))}
           </div>
         </section>
 
         {/* 関連ガイド */}
-        <section className="bg-gradient-to-br from-purple-50 to-pink-50 border border-purple-200 rounded-2xl p-6 space-y-4">
-          <h2 className="font-black text-gray-900">関連ガイドもチェック</h2>
+        <section className="bg-gradient-to-br from-purple-50 to-pink-50 dark:from-purple-950/30 dark:to-pink-950/30 border border-purple-200 dark:border-purple-900 rounded-2xl p-6 space-y-4">
+          <h2 className="font-black text-gray-900 dark:text-white">関連ガイドもチェック</h2>
           <div className="flex flex-col sm:flex-row flex-wrap gap-3">
             <Link
               href="/beauty-devices"

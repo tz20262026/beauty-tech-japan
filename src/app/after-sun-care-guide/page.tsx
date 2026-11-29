@@ -272,19 +272,19 @@ export default function AfterSunCareGuidePage() {
 
       {/* ヘッダー */}
       <section className="space-y-4">
-        <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full text-sm font-bold bg-orange-50 text-orange-600 border border-orange-200">
+        <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full text-sm font-bold bg-orange-50 dark:bg-orange-950/40 text-orange-600 dark:text-orange-400 border border-orange-200 dark:border-orange-900">
           🌞 アフターサンケア
         </div>
-        <h1 className="text-3xl sm:text-4xl font-black text-gray-900 leading-tight">
+        <h1 className="text-3xl sm:text-4xl font-black text-gray-900 dark:text-white leading-tight">
           日焼け後ケア 完全ガイド<br className="sm:hidden" />
-          <span className="text-orange-600">2026【72時間が勝負】</span>
+          <span className="text-orange-600 dark:text-orange-400">2026【72時間が勝負】</span>
         </h1>
-        <p className="text-gray-600 text-base leading-relaxed">
+        <p className="text-gray-600 dark:text-gray-300 text-base leading-relaxed">
           「うっかり焼けちゃった…」そのあと72時間の過ごし方で、シミになるかどうかが大きく変わるといわれています。日焼け直後の冷却から、保湿、美白ケアを始めるタイミングまで、時系列でやるべきことを整理しました。ヒリヒリ・赤み・皮むけの状態別対処もこの1ページでわかります。
         </p>
-        <p className="text-sm text-gray-600">公開日:2026年7月20日</p>
-        <div className="bg-red-50 border border-red-200 rounded-xl p-4">
-          <p className="text-sm text-gray-700 leading-relaxed">
+        <p className="text-sm text-gray-600 dark:text-gray-300">公開日:2026年7月20日</p>
+        <div className="bg-red-50 dark:bg-red-950/40 border border-red-200 dark:border-red-900 rounded-xl p-4">
+          <p className="text-sm text-gray-700 dark:text-gray-300 leading-relaxed">
             ⚠️ 本記事はセルフケアの情報です。<span className="font-bold">水ぶくれができるほどの日焼け・広範囲の強い痛み・発熱を伴う場合</span>は軽いやけどにあたることがあるため、自己判断せず皮膚科を受診してください。
           </p>
         </div>
@@ -292,8 +292,8 @@ export default function AfterSunCareGuidePage() {
 
       {/* タイムライン */}
       <section className="space-y-5">
-        <h2 className="text-xl font-black text-gray-900">⏱️ 日焼け後72時間のケア・タイムライン</h2>
-        <p className="text-sm text-gray-600 leading-relaxed">
+        <h2 className="text-xl font-black text-gray-900 dark:text-white">⏱️ 日焼け後72時間のケア・タイムライン</h2>
+        <p className="text-sm text-gray-600 dark:text-gray-300 leading-relaxed">
           日焼けは肌が軽いやけどをした状態。順番を間違えると回復が遅れます。「冷やす→うるおす→立て直す→美白」の順で進めるのが基本です。
         </p>
         <div className="space-y-4">
@@ -311,15 +311,15 @@ export default function AfterSunCareGuidePage() {
                 >
                   {p.period}
                 </span>
-                <h3 className="text-lg font-black text-gray-900">{p.title}</h3>
+                <h3 className="text-lg font-black text-gray-900 dark:text-white">{p.title}</h3>
               </div>
-              <p className="text-sm text-gray-700 leading-relaxed">
+              <p className="text-sm text-gray-700 dark:text-gray-300 leading-relaxed">
                 <span className="font-bold">この時間帯のゴール：</span>
                 {p.goal}
               </p>
               <ul className="space-y-2">
                 {p.actions.map((a) => (
-                  <li key={a} className="flex items-start gap-2 text-sm text-gray-700">
+                  <li key={a} className="flex items-start gap-2 text-sm text-gray-700 dark:text-gray-300">
                     <span className="font-bold flex-shrink-0 mt-0.5" style={{ color: p.color }}>→</span>
                     {a}
                   </li>
@@ -335,14 +335,14 @@ export default function AfterSunCareGuidePage() {
 
       {/* NG行動 */}
       <section className="space-y-4">
-        <h2 className="text-xl font-black text-gray-900">🚫 日焼け後にやってはいけないNG行動5つ</h2>
+        <h2 className="text-xl font-black text-gray-900 dark:text-white">🚫 日焼け後にやってはいけないNG行動5つ</h2>
         <div className="space-y-3">
           {NG_ACTIONS.map((n) => (
-            <div key={n.title} className="flex gap-4 p-4 rounded-2xl bg-red-50 border border-red-100">
+            <div key={n.title} className="flex gap-4 p-4 rounded-2xl bg-red-50 dark:bg-red-950/40 border border-red-100 dark:border-red-900">
               <span className="text-2xl flex-shrink-0">{n.icon}</span>
               <div>
-                <p className="font-black text-gray-900 mb-1">{n.title}</p>
-                <p className="text-sm text-gray-600 leading-relaxed">{n.reason}</p>
+                <p className="font-black text-gray-900 dark:text-white mb-1">{n.title}</p>
+                <p className="text-sm text-gray-600 dark:text-gray-300 leading-relaxed">{n.reason}</p>
               </div>
             </div>
           ))}
@@ -351,7 +351,7 @@ export default function AfterSunCareGuidePage() {
 
       {/* 状態別対処 */}
       <section className="space-y-5">
-        <h2 className="text-xl font-black text-gray-900">🩹 状態別の対処法（赤み・ヒリヒリ・皮むけ）</h2>
+        <h2 className="text-xl font-black text-gray-900 dark:text-white">🩹 状態別の対処法（赤み・ヒリヒリ・皮むけ）</h2>
         <div className="space-y-4">
           {SYMPTOMS.map((s) => (
             <div
@@ -361,20 +361,20 @@ export default function AfterSunCareGuidePage() {
             >
               <div className="flex items-center gap-3">
                 <span className="text-2xl">{s.icon}</span>
-                <h3 className="text-lg font-black text-gray-900">{s.name}</h3>
+                <h3 className="text-lg font-black text-gray-900 dark:text-white">{s.name}</h3>
               </div>
-              <p className="text-sm text-gray-700 leading-relaxed">{s.sign}</p>
+              <p className="text-sm text-gray-700 dark:text-gray-300 leading-relaxed">{s.sign}</p>
               <ul className="space-y-2">
                 {s.care.map((c) => (
-                  <li key={c} className="flex items-start gap-2 text-sm text-gray-700">
+                  <li key={c} className="flex items-start gap-2 text-sm text-gray-700 dark:text-gray-300">
                     <span className="font-bold flex-shrink-0 mt-0.5" style={{ color: s.color }}>→</span>
                     {c}
                   </li>
                 ))}
               </ul>
-              <div className="bg-white rounded-xl p-3 border border-gray-100">
-                <p className="text-xs font-bold text-red-500 mb-1">⚠️ 受診の目安</p>
-                <p className="text-sm text-gray-600 leading-relaxed">{s.caution}</p>
+              <div className="bg-white dark:bg-gray-800/60 rounded-xl p-3 border border-gray-100 dark:border-gray-700">
+                <p className="text-xs font-bold text-red-500 dark:text-red-400 mb-1">⚠️ 受診の目安</p>
+                <p className="text-sm text-gray-600 dark:text-gray-300 leading-relaxed">{s.caution}</p>
               </div>
             </div>
           ))}
@@ -383,21 +383,21 @@ export default function AfterSunCareGuidePage() {
 
       {/* 1週間ケア */}
       <section className="space-y-5">
-        <h2 className="text-xl font-black text-gray-900">📅 シミにしないための1週間リカバリープラン</h2>
-        <p className="text-sm text-gray-600 leading-relaxed">
+        <h2 className="text-xl font-black text-gray-900 dark:text-white">📅 シミにしないための1週間リカバリープラン</h2>
+        <p className="text-sm text-gray-600 dark:text-gray-300 leading-relaxed">
           72時間を乗り切ったあとも油断は禁物。1週間単位で「保湿の継続」「追い焼け防止」「美白ケアの習慣化」を意識すると、シミ予防の精度が上がります。
         </p>
         <div className="space-y-3">
           {WEEK_CARE.map((w) => (
-            <div key={w.day} className="flex gap-4 p-4 rounded-2xl bg-orange-50 border border-orange-100">
+            <div key={w.day} className="flex gap-4 p-4 rounded-2xl bg-orange-50 dark:bg-orange-950/40 border border-orange-100 dark:border-orange-900">
               <div className="flex-shrink-0 w-20 text-center">
                 <span className="inline-block px-2 py-1 rounded-full bg-orange-500 text-white font-black text-xs whitespace-nowrap">
                   {w.day}
                 </span>
               </div>
               <div>
-                <div className="font-black text-gray-900 mb-1">{w.focus}</div>
-                <p className="text-sm text-gray-600 leading-relaxed">{w.detail}</p>
+                <div className="font-black text-gray-900 dark:text-white mb-1">{w.focus}</div>
+                <p className="text-sm text-gray-600 dark:text-gray-300 leading-relaxed">{w.detail}</p>
               </div>
             </div>
           ))}
@@ -406,20 +406,20 @@ export default function AfterSunCareGuidePage() {
 
       {/* FAQ */}
       <section className="space-y-4">
-        <h2 className="text-xl font-black text-gray-900">よくある質問</h2>
+        <h2 className="text-xl font-black text-gray-900 dark:text-white">よくある質問</h2>
         <div className="space-y-3">
           {FAQ.map(({ q, a }) => (
-            <div key={q} className="bg-gray-50 border border-gray-200 rounded-xl p-5">
-              <p className="font-bold text-gray-900 text-sm mb-2">Q. {q}</p>
-              <p className="text-gray-600 text-sm leading-relaxed">A. {a}</p>
+            <div key={q} className="bg-gray-50 dark:bg-gray-900/40 border border-gray-200 dark:border-gray-700 rounded-xl p-5">
+              <p className="font-bold text-gray-900 dark:text-white text-sm mb-2">Q. {q}</p>
+              <p className="text-gray-600 dark:text-gray-300 text-sm leading-relaxed">A. {a}</p>
             </div>
           ))}
         </div>
       </section>
 
       {/* 関連ガイドへ誘導 */}
-      <section className="bg-gradient-to-br from-orange-50 to-rose-50 border border-orange-200 rounded-2xl p-6 space-y-4">
-        <h2 className="font-black text-gray-900">関連ガイドもチェック</h2>
+      <section className="bg-gradient-to-br from-orange-50 to-rose-50 dark:from-orange-950/30 dark:to-rose-950/30 border border-orange-200 dark:border-orange-900 rounded-2xl p-6 space-y-4">
+        <h2 className="font-black text-gray-900 dark:text-white">関連ガイドもチェック</h2>
         <div className="flex flex-col sm:flex-row gap-3 flex-wrap">
           <Link
             href="/sunscreen-guide"

@@ -220,35 +220,35 @@ export default function KoreanBeautyGuidePage() {
         <Breadcrumb items={[{ name: "ホーム", href: "/" }, { name: "韓国コスメガイド" }]} />
         {/* ヘッダー */}
         <section className="space-y-4">
-          <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full text-sm font-bold bg-rose-100 text-rose-700 border border-rose-200">
+          <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full text-sm font-bold bg-rose-100 dark:bg-rose-950/40 text-rose-700 dark:text-rose-300 border border-rose-200 dark:border-rose-900">
             🇰🇷 韓国コスメガイド2026
           </div>
-          <h1 className="text-3xl sm:text-4xl font-black text-gray-900 leading-tight">
-            韓国コスメ完全ガイド<span className="text-rose-600">2026</span><br className="sm:hidden" />
-            <span className="text-xl sm:text-2xl font-bold ml-0 sm:ml-2 text-gray-600">最新トレンド・人気ブランド</span>
+          <h1 className="text-3xl sm:text-4xl font-black text-gray-900 dark:text-white leading-tight">
+            韓国コスメ完全ガイド<span className="text-rose-600 dark:text-rose-300">2026</span><br className="sm:hidden" />
+            <span className="text-xl sm:text-2xl font-bold ml-0 sm:ml-2 text-gray-600 dark:text-gray-300">最新トレンド・人気ブランド</span>
           </h1>
-          <p className="text-gray-600 leading-relaxed">
+          <p className="text-gray-600 dark:text-gray-300 leading-relaxed">
             世界が注目する韓国コスメ（K-Beauty）の2026年最新トレンドから人気ブランド・購入方法まで徹底解説。
             初心者も安心、韓国コスメのすべてがここで分かります。
           </p>
           <div className="flex flex-wrap gap-2">
             {["2026最新トレンド", "人気ブランド", "購入ガイド", "初心者OK"].map(tag => (
-              <span key={tag} className="text-xs px-3 py-1 rounded-full bg-rose-100 text-rose-600 font-semibold">{tag}</span>
+              <span key={tag} className="text-xs px-3 py-1 rounded-full bg-rose-100 dark:bg-rose-950/40 text-rose-600 dark:text-rose-300 font-semibold">{tag}</span>
             ))}
           </div>
         </section>
 
         {/* 2026年トレンド */}
         <section className="space-y-5">
-          <h2 className="text-xl font-black text-gray-900">🔥 2026年 韓国コスメの最新トレンド5選</h2>
+          <h2 className="text-xl font-black text-gray-900 dark:text-white">🔥 2026年 韓国コスメの最新トレンド5選</h2>
           <div className="space-y-4">
             {TRENDS_2026.map(t => (
-              <div key={t.trend} className="rounded-2xl border bg-white p-5 space-y-3" style={{ borderColor: `${t.color}25` }}>
+              <div key={t.trend} className="rounded-2xl border bg-white dark:bg-gray-800/60 p-5 space-y-3" style={{ borderColor: `${t.color}25` }}>
                 <div className="flex items-start gap-3">
                   <span className="text-3xl flex-shrink-0">{t.emoji}</span>
                   <div>
-                    <p className="font-black text-gray-900 text-sm mb-1">{t.trend}</p>
-                    <p className="text-sm text-gray-600 leading-relaxed">{t.desc}</p>
+                    <p className="font-black text-gray-900 dark:text-white text-sm mb-1">{t.trend}</p>
+                    <p className="text-sm text-gray-600 dark:text-gray-300 leading-relaxed">{t.desc}</p>
                   </div>
                 </div>
                 <div className="flex flex-wrap gap-2">
@@ -268,28 +268,28 @@ export default function KoreanBeautyGuidePage() {
 
         {/* 人気ブランド */}
         <section className="space-y-5">
-          <h2 className="text-xl font-black text-gray-900">✨ 2026年 韓国コスメ人気ブランド6選</h2>
+          <h2 className="text-xl font-black text-gray-900 dark:text-white">✨ 2026年 韓国コスメ人気ブランド6選</h2>
           <div className="grid sm:grid-cols-2 gap-4">
             {TOP_BRANDS.map(b => (
-              <div key={b.brand} className="rounded-2xl border bg-white p-5 space-y-3" style={{ borderColor: `${b.color}25` }}>
+              <div key={b.brand} className="rounded-2xl border bg-white dark:bg-gray-800/60 p-5 space-y-3" style={{ borderColor: `${b.color}25` }}>
                 <div className="flex items-start gap-2">
                   <span className="text-2xl flex-shrink-0">{b.emoji}</span>
                   <div>
-                    <p className="font-black text-gray-900 text-sm leading-tight">{b.brand}</p>
+                    <p className="font-black text-gray-900 dark:text-white text-sm leading-tight">{b.brand}</p>
                     <span className="text-xs px-2 py-0.5 rounded-full font-semibold mt-1 inline-block" style={{ background: `${b.color}12`, color: b.color }}>
                       {b.category}
                     </span>
                   </div>
                 </div>
-                <p className="text-xs text-gray-600 leading-relaxed">{b.desc}</p>
+                <p className="text-xs text-gray-600 dark:text-gray-300 leading-relaxed">{b.desc}</p>
                 <div className="space-y-1 text-xs">
                   <div className="flex items-start gap-1">
                     <span className="font-bold flex-shrink-0" style={{ color: b.color }}>看板商品：</span>
-                    <span className="text-gray-700">{b.flagship}</span>
+                    <span className="text-gray-700 dark:text-gray-300">{b.flagship}</span>
                   </div>
                   <div className="flex items-start gap-1">
-                    <span className="font-bold flex-shrink-0 text-gray-600">購入先：</span>
-                    <span className="text-gray-600">{b.buy}</span>
+                    <span className="font-bold flex-shrink-0 text-gray-600 dark:text-gray-300">購入先：</span>
+                    <span className="text-gray-600 dark:text-gray-300">{b.buy}</span>
                   </div>
                 </div>
               </div>
@@ -299,25 +299,25 @@ export default function KoreanBeautyGuidePage() {
 
         {/* 購入ガイド */}
         <section className="space-y-5">
-          <h2 className="text-xl font-black text-gray-900">🛒 韓国コスメ購入ガイド【日本から買う方法】</h2>
+          <h2 className="text-xl font-black text-gray-900 dark:text-white">🛒 韓国コスメ購入ガイド【日本から買う方法】</h2>
           <div className="space-y-3">
             {BUY_GUIDE.map(shop => (
-              <div key={shop.shop} className="rounded-xl border bg-white p-4 space-y-2" style={{ borderColor: `${shop.color}25` }}>
+              <div key={shop.shop} className="rounded-xl border bg-white dark:bg-gray-800/60 p-4 space-y-2" style={{ borderColor: `${shop.color}25` }}>
                 <div className="flex items-center gap-2">
                   <span className="text-xl">{shop.emoji}</span>
-                  <span className="font-black text-gray-900 text-sm">{shop.shop}</span>
+                  <span className="font-black text-gray-900 dark:text-white text-sm">{shop.shop}</span>
                   <span className="ml-auto text-xs px-2 py-0.5 rounded-full font-semibold" style={{ background: `${shop.color}12`, color: shop.color }}>
                     {shop.bestFor}
                   </span>
                 </div>
                 <div className="grid sm:grid-cols-2 gap-2 text-xs">
                   <div className="flex items-start gap-1.5">
-                    <span className="text-green-600 font-bold flex-shrink-0">○</span>
-                    <span className="text-gray-600">{shop.merit}</span>
+                    <span className="text-green-600 dark:text-green-400 font-bold flex-shrink-0">○</span>
+                    <span className="text-gray-600 dark:text-gray-300">{shop.merit}</span>
                   </div>
                   <div className="flex items-start gap-1.5">
-                    <span className="text-orange-500 font-bold flex-shrink-0">△</span>
-                    <span className="text-gray-600">{shop.caution}</span>
+                    <span className="text-orange-500 dark:text-orange-400 font-bold flex-shrink-0">△</span>
+                    <span className="text-gray-600 dark:text-gray-300">{shop.caution}</span>
                   </div>
                 </div>
               </div>
@@ -343,12 +343,12 @@ export default function KoreanBeautyGuidePage() {
 
         {/* FAQ */}
         <section className="space-y-4">
-          <h2 className="text-xl font-black text-gray-900">よくある質問</h2>
+          <h2 className="text-xl font-black text-gray-900 dark:text-white">よくある質問</h2>
           <div className="space-y-3">
             {FAQ.map(({ q, a }) => (
-              <div key={q} className="bg-rose-50 border border-rose-100 rounded-xl p-5">
-                <p className="font-bold text-gray-900 text-sm mb-2">Q. {q}</p>
-                <p className="text-gray-600 text-sm leading-relaxed">A. {a}</p>
+              <div key={q} className="bg-rose-50 dark:bg-rose-950/40 border border-rose-100 dark:border-rose-900 rounded-xl p-5">
+                <p className="font-bold text-gray-900 dark:text-white text-sm mb-2">Q. {q}</p>
+                <p className="text-gray-600 dark:text-gray-300 text-sm leading-relaxed">A. {a}</p>
               </div>
             ))}
           </div>
@@ -356,19 +356,19 @@ export default function KoreanBeautyGuidePage() {
 
         {/* 関連ガイド（役割の違う記事へ内部リンクし、検索評価の共食いを避ける） */}
         <section className="mt-12">
-          <h2 className="text-xl font-bold text-gray-900 mb-4">あわせて読みたい</h2>
+          <h2 className="text-xl font-bold text-gray-900 dark:text-white mb-4">あわせて読みたい</h2>
           <Link
             href="/k-beauty-guide"
-            className="block rounded-xl border border-pink-200 bg-pink-50 p-5 transition-colors hover:border-pink-400"
+            className="block rounded-xl border border-pink-200 dark:border-pink-900 bg-pink-50 dark:bg-pink-950/40 p-5 transition-colors hover:border-pink-400"
           >
-            <p className="font-bold text-gray-900 text-sm mb-1">
+            <p className="font-bold text-gray-900 dark:text-white text-sm mb-1">
               K-Beautyスキンケアの「順番」を知りたい方へ
             </p>
-            <p className="text-xs text-gray-700 leading-relaxed">
+            <p className="text-xs text-gray-700 dark:text-gray-300 leading-relaxed">
               このページはトレンドとブランドの紹介が中心です。実際のスキンケアを10ステップの順番で解説した
               「K-Beautyルーティン完全ガイド」もあわせてどうぞ。
             </p>
-            <span className="mt-3 inline-block text-xs font-bold text-pink-600">
+            <span className="mt-3 inline-block text-xs font-bold text-pink-600 dark:text-pink-300">
               ルーティンガイドを読む →
             </span>
           </Link>

@@ -152,31 +152,31 @@ export default function SerumGuidePage() {
 
       {/* ヘッダー */}
       <section className="space-y-4">
-        <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full text-sm font-bold bg-orange-50 text-orange-600 border border-orange-200">
+        <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full text-sm font-bold bg-orange-50 text-orange-600 border border-orange-200 dark:bg-orange-950/40 dark:text-orange-300 dark:border-orange-900">
           ✨ 美容液ガイド
         </div>
-        <h1 className="text-3xl sm:text-4xl font-black text-gray-900 leading-tight">
+        <h1 className="text-3xl sm:text-4xl font-black text-gray-900 dark:text-white leading-tight">
           美容液の選び方<br className="sm:hidden" />
           <span className="text-orange-500">完全ガイド</span>
-          <span className="text-lg ml-2 text-gray-600">2026年版</span>
+          <span className="text-lg ml-2 text-gray-600 dark:text-gray-300">2026年版</span>
         </h1>
-        <p className="text-gray-600 text-base leading-relaxed">
+        <p className="text-gray-600 dark:text-gray-300 text-base leading-relaxed">
           保湿系・ビタミンC系・レチノール系・美白系・鎮静系など美容液の種類を徹底解説。乾燥・シミ・毛穴・シワなどお悩み別に最適な美容液の選び方をご紹介します。
         </p>
       </section>
 
       {/* 悩み別早見表 */}
       <section className="space-y-4">
-        <h2 className="text-xl font-black text-gray-900">🔍 悩み別おすすめ美容液タイプ</h2>
+        <h2 className="text-xl font-black text-gray-900 dark:text-white">🔍 悩み別おすすめ美容液タイプ</h2>
         <div className="grid sm:grid-cols-2 gap-3">
           {WORRY_GUIDE.map(({ worry, type, color }) => (
             <div
               key={worry}
-              className="flex items-start gap-3 p-4 rounded-2xl border bg-white"
+              className="flex items-start gap-3 p-4 rounded-2xl border bg-white dark:bg-gray-800/60 dark:border-gray-700"
               style={{ borderColor: `${color}30` }}
             >
               <div className="flex-1">
-                <p className="font-bold text-gray-800 text-sm">{worry}</p>
+                <p className="font-bold text-gray-800 dark:text-gray-100 text-sm">{worry}</p>
                 <p className="text-xs mt-1 font-bold" style={{ color }}>{type}</p>
               </div>
             </div>
@@ -189,7 +189,7 @@ export default function SerumGuidePage() {
 
       {/* 美容液タイプ詳細 */}
       <section className="space-y-5">
-        <h2 className="text-xl font-black text-gray-900">💎 美容液の種類・成分・効果を詳しく解説</h2>
+        <h2 className="text-xl font-black text-gray-900 dark:text-white">💎 美容液の種類・成分・効果を詳しく解説</h2>
         <div className="space-y-5">
           {SERUM_TYPES.map((serum) => (
             <div
@@ -199,22 +199,22 @@ export default function SerumGuidePage() {
             >
               <div className="flex items-center gap-3 flex-wrap">
                 <span className="text-2xl">{serum.icon}</span>
-                <h3 className="font-black text-xl text-gray-900">{serum.name}</h3>
+                <h3 className="font-black text-xl text-gray-900 dark:text-white">{serum.name}</h3>
               </div>
               <div className="grid sm:grid-cols-2 gap-3">
-                <div className="bg-white rounded-xl p-3 border border-gray-100">
-                  <p className="text-xs font-bold text-gray-600 mb-1">主な成分</p>
-                  <p className="text-sm text-gray-700 leading-relaxed">{serum.mainIngredients}</p>
+                <div className="bg-white rounded-xl p-3 border border-gray-100 dark:bg-gray-800/60 dark:border-gray-700">
+                  <p className="text-xs font-bold text-gray-600 dark:text-gray-300 mb-1">主な成分</p>
+                  <p className="text-sm text-gray-700 dark:text-gray-300 leading-relaxed">{serum.mainIngredients}</p>
                 </div>
-                <div className="bg-white rounded-xl p-3 border border-gray-100">
-                  <p className="text-xs font-bold text-gray-600 mb-1">おすすめ悩み</p>
-                  <p className="text-sm text-gray-700 leading-relaxed">{serum.bestFor}</p>
+                <div className="bg-white rounded-xl p-3 border border-gray-100 dark:bg-gray-800/60 dark:border-gray-700">
+                  <p className="text-xs font-bold text-gray-600 dark:text-gray-300 mb-1">おすすめ悩み</p>
+                  <p className="text-sm text-gray-700 dark:text-gray-300 leading-relaxed">{serum.bestFor}</p>
                 </div>
               </div>
-              <p className="text-sm text-gray-700 leading-relaxed">{serum.effect}</p>
-              <div className="flex items-start gap-2 bg-white rounded-xl p-3 border border-gray-100">
+              <p className="text-sm text-gray-700 dark:text-gray-300 leading-relaxed">{serum.effect}</p>
+              <div className="flex items-start gap-2 bg-white rounded-xl p-3 border border-gray-100 dark:bg-gray-800/60 dark:border-gray-700">
                 <span className="font-bold text-xs flex-shrink-0 mt-0.5" style={{ color: serum.color }}>使用タイミング</span>
-                <p className="text-sm text-gray-600 leading-relaxed">{serum.timing}</p>
+                <p className="text-sm text-gray-600 dark:text-gray-300 leading-relaxed">{serum.timing}</p>
               </div>
             </div>
           ))}
@@ -223,20 +223,20 @@ export default function SerumGuidePage() {
 
       {/* FAQ */}
       <section className="space-y-4">
-        <h2 className="text-xl font-black text-gray-900">よくある質問</h2>
+        <h2 className="text-xl font-black text-gray-900 dark:text-white">よくある質問</h2>
         <div className="space-y-3">
           {FAQ.map(({ q, a }) => (
-            <div key={q} className="bg-gray-50 border border-gray-200 rounded-xl p-5">
-              <p className="font-bold text-gray-900 text-sm mb-2">Q. {q}</p>
-              <p className="text-gray-600 text-sm leading-relaxed">A. {a}</p>
+            <div key={q} className="bg-gray-50 border border-gray-200 rounded-xl p-5 dark:bg-gray-900/40 dark:border-gray-700">
+              <p className="font-bold text-gray-900 dark:text-white text-sm mb-2">Q. {q}</p>
+              <p className="text-gray-600 dark:text-gray-300 text-sm leading-relaxed">A. {a}</p>
             </div>
           ))}
         </div>
       </section>
 
       {/* 関連ガイドへ誘導 */}
-      <section className="bg-gradient-to-br from-orange-50 to-pink-50 border border-orange-200 rounded-2xl p-6 space-y-4">
-        <h2 className="font-black text-gray-900">関連ガイドもチェック</h2>
+      <section className="bg-gradient-to-br from-orange-50 to-pink-50 dark:from-orange-950/30 dark:to-pink-950/30 border border-orange-200 dark:border-orange-900 rounded-2xl p-6 space-y-4">
+        <h2 className="font-black text-gray-900 dark:text-white">関連ガイドもチェック</h2>
         <div className="flex flex-col sm:flex-row gap-3">
           <Link
             href="/anti-aging-guide"

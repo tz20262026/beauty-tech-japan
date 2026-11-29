@@ -179,22 +179,22 @@ export default function ConcealerGuidePage() {
 
         {/* ヘッダー */}
         <section className="space-y-4">
-          <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full text-sm font-bold bg-purple-50 text-purple-600 border border-purple-200">
+          <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full text-sm font-bold bg-purple-50 dark:bg-purple-950/40 text-purple-600 dark:text-purple-300 border border-purple-200 dark:border-purple-900">
             🎨 コンシーラーガイド
           </div>
-          <h1 className="text-3xl sm:text-4xl font-black text-gray-900 leading-tight">
+          <h1 className="text-3xl sm:text-4xl font-black text-gray-900 dark:text-white leading-tight">
             コンシーラー<br className="sm:hidden" />
-            <span className="text-purple-600">選び方・使い方完全ガイド</span>
-            <span className="text-lg ml-2 text-gray-600">2026年版</span>
+            <span className="text-purple-600 dark:text-purple-300">選び方・使い方完全ガイド</span>
+            <span className="text-lg ml-2 text-gray-600 dark:text-gray-300">2026年版</span>
           </h1>
-          <p className="text-gray-600 text-base leading-relaxed">
+          <p className="text-gray-600 dark:text-gray-300 text-base leading-relaxed">
             クマ・シミ・ニキビ跡・毛穴など悩み別のコンシーラー選び方・正しい使い方を徹底解説。スティック・リキッド・クリーム・ペンシルの4タイプを比較し、あなたに最適なコンシーラーを見つけましょう。
           </p>
         </section>
 
         {/* コンシーラーの種類 */}
         <section className="space-y-5">
-          <h2 className="text-xl font-black text-gray-900">🎭 コンシーラーの種類と特徴</h2>
+          <h2 className="text-xl font-black text-gray-900 dark:text-white">🎭 コンシーラーの種類と特徴</h2>
           <div className="grid sm:grid-cols-2 gap-4">
             {CONCEALER_TYPES.map(({ type, icon, color, coverage, finish, bestFor, pros, cons }) => (
               <div
@@ -206,8 +206,8 @@ export default function ConcealerGuidePage() {
                   <p className="font-black text-lg" style={{ color }}>
                     {icon} {type}
                   </p>
-                  <p className="text-xs text-gray-600 mt-1">カバー力: {coverage}</p>
-                  <p className="text-xs text-gray-600">仕上がり: {finish}</p>
+                  <p className="text-xs text-gray-600 dark:text-gray-300 mt-1">カバー力: {coverage}</p>
+                  <p className="text-xs text-gray-600 dark:text-gray-300">仕上がり: {finish}</p>
                   <p
                     className="text-xs font-bold mt-2 px-2 py-1 rounded-lg inline-block"
                     style={{ background: `${color}15`, color }}
@@ -217,17 +217,17 @@ export default function ConcealerGuidePage() {
                 </div>
                 <div className="grid grid-cols-2 gap-2 text-xs">
                   <div>
-                    <p className="font-bold text-green-700 mb-1">メリット</p>
+                    <p className="font-bold text-green-700 dark:text-green-400 mb-1">メリット</p>
                     {pros.map((p) => (
-                      <p key={p} className="text-gray-600 leading-relaxed">
+                      <p key={p} className="text-gray-600 dark:text-gray-300 leading-relaxed">
                         ✓ {p}
                       </p>
                     ))}
                   </div>
                   <div>
-                    <p className="font-bold text-red-600 mb-1">デメリット</p>
+                    <p className="font-bold text-red-600 dark:text-red-400 mb-1">デメリット</p>
                     {cons.map((c) => (
-                      <p key={c} className="text-gray-600 leading-relaxed">
+                      <p key={c} className="text-gray-600 dark:text-gray-300 leading-relaxed">
                         △ {c}
                       </p>
                     ))}
@@ -243,7 +243,7 @@ export default function ConcealerGuidePage() {
 
         {/* 悩み別選び方 */}
         <section className="space-y-5">
-          <h2 className="text-xl font-black text-gray-900">😟 悩み別コンシーラー選び方＆使い方</h2>
+          <h2 className="text-xl font-black text-gray-900 dark:text-white">😟 悩み別コンシーラー選び方＆使い方</h2>
           <div className="space-y-4">
             {CONCERN_GUIDE.map(({ concern, icon, color, cause, colorCorrect, method, type }) => (
               <div
@@ -259,17 +259,17 @@ export default function ConcealerGuidePage() {
                 </div>
                 <div className="grid sm:grid-cols-2 gap-3 text-sm">
                   <div>
-                    <p className="font-bold text-gray-700 mb-1">原因</p>
-                    <p className="text-gray-600 leading-relaxed">{cause}</p>
+                    <p className="font-bold text-gray-700 dark:text-gray-300 mb-1">原因</p>
+                    <p className="text-gray-600 dark:text-gray-300 leading-relaxed">{cause}</p>
                   </div>
                   <div>
-                    <p className="font-bold text-gray-700 mb-1">おすすめタイプ</p>
-                    <p className="text-gray-600 leading-relaxed">{type}</p>
+                    <p className="font-bold text-gray-700 dark:text-gray-300 mb-1">おすすめタイプ</p>
+                    <p className="text-gray-600 dark:text-gray-300 leading-relaxed">{type}</p>
                   </div>
                 </div>
                 <div>
-                  <p className="font-bold text-gray-700 text-sm mb-1">カラーコレクション</p>
-                  <p className="text-gray-600 text-sm leading-relaxed">{colorCorrect}</p>
+                  <p className="font-bold text-gray-700 dark:text-gray-300 text-sm mb-1">カラーコレクション</p>
+                  <p className="text-gray-600 dark:text-gray-300 text-sm leading-relaxed">{colorCorrect}</p>
                 </div>
                 <div
                   className="text-xs px-3 py-2 rounded-lg"
@@ -284,16 +284,16 @@ export default function ConcealerGuidePage() {
 
         {/* 正しい塗り方 */}
         <section className="space-y-5">
-          <h2 className="text-xl font-black text-gray-900">💄 正しいコンシーラーの塗り方（5ステップ）</h2>
+          <h2 className="text-xl font-black text-gray-900 dark:text-white">💄 正しいコンシーラーの塗り方（5ステップ）</h2>
           <div className="space-y-3">
             {APPLICATION_STEPS.map((s) => (
-              <div key={s.step} className="flex gap-4 p-4 rounded-2xl bg-purple-50 border border-purple-100">
+              <div key={s.step} className="flex gap-4 p-4 rounded-2xl bg-purple-50 dark:bg-purple-950/40 border border-purple-100 dark:border-purple-900">
                 <div className="w-8 h-8 rounded-full bg-purple-500 text-white flex items-center justify-center font-black text-sm flex-shrink-0 mt-0.5">
                   {s.step}
                 </div>
                 <div>
-                  <p className="font-black text-gray-900 mb-1">{s.name}</p>
-                  <p className="text-sm text-gray-600 leading-relaxed">{s.point}</p>
+                  <p className="font-black text-gray-900 dark:text-white mb-1">{s.name}</p>
+                  <p className="text-sm text-gray-600 dark:text-gray-300 leading-relaxed">{s.point}</p>
                 </div>
               </div>
             ))}
@@ -302,23 +302,23 @@ export default function ConcealerGuidePage() {
 
         {/* 色選びのコツ */}
         <section className="space-y-5">
-          <h2 className="text-xl font-black text-gray-900">🎨 コンシーラー色選びのコツ</h2>
+          <h2 className="text-xl font-black text-gray-900 dark:text-white">🎨 コンシーラー色選びのコツ</h2>
           <div className="grid sm:grid-cols-2 gap-3">
             {COLOR_GUIDE.map(({ color, hex, usage }) => (
-              <div key={color} className="flex items-start gap-3 p-4 rounded-xl bg-gray-50 border border-gray-100">
+              <div key={color} className="flex items-start gap-3 p-4 rounded-xl bg-gray-50 dark:bg-gray-900/40 border border-gray-100 dark:border-gray-700">
                 <div
-                  className="w-10 h-10 rounded-full flex-shrink-0 mt-0.5 border border-gray-200"
+                  className="w-10 h-10 rounded-full flex-shrink-0 mt-0.5 border border-gray-200 dark:border-gray-700"
                   style={{ background: hex }}
                 />
                 <div>
-                  <p className="font-bold text-gray-900 text-sm">{color}</p>
-                  <p className="text-gray-600 text-xs leading-relaxed mt-1">{usage}</p>
+                  <p className="font-bold text-gray-900 dark:text-white text-sm">{color}</p>
+                  <p className="text-gray-600 dark:text-gray-300 text-xs leading-relaxed mt-1">{usage}</p>
                 </div>
               </div>
             ))}
           </div>
-          <div className="bg-blue-50 border border-blue-200 rounded-xl p-4">
-            <p className="text-sm text-blue-700 font-bold">
+          <div className="bg-blue-50 dark:bg-blue-950/40 border border-blue-200 dark:border-blue-900 rounded-xl p-4">
+            <p className="text-sm text-blue-700 dark:text-blue-300 font-bold">
               💡 色選びの基本：「ベースカラー（肌色）」と「補色コレクター」を分けて考える。肌色コンシーラーはリップ・手の甲で試してみてから購入するのがおすすめ。
             </p>
           </div>
@@ -326,31 +326,31 @@ export default function ConcealerGuidePage() {
 
         {/* FAQ */}
         <section className="space-y-4">
-          <h2 className="text-xl font-black text-gray-900">よくある質問</h2>
+          <h2 className="text-xl font-black text-gray-900 dark:text-white">よくある質問</h2>
           <div className="space-y-3">
             {FAQ.map(({ q, a }) => (
-              <div key={q} className="bg-gray-50 border border-gray-200 rounded-xl p-5">
-                <p className="font-bold text-gray-900 text-sm mb-2">Q. {q}</p>
-                <p className="text-gray-600 text-sm leading-relaxed">A. {a}</p>
+              <div key={q} className="bg-gray-50 dark:bg-gray-900/40 border border-gray-200 dark:border-gray-700 rounded-xl p-5">
+                <p className="font-bold text-gray-900 dark:text-white text-sm mb-2">Q. {q}</p>
+                <p className="text-gray-600 dark:text-gray-300 text-sm leading-relaxed">A. {a}</p>
               </div>
             ))}
           </div>
         </section>
 
         {/* 関連ガイドへの誘導 */}
-        <section className="bg-gradient-to-br from-purple-50 to-pink-50 border border-purple-200 rounded-2xl p-6 space-y-3">
-          <h2 className="font-black text-gray-900">関連ガイドもチェック</h2>
-          <p className="text-gray-600 text-sm">メイクアップの完成度をさらに高めるガイドをご紹介します。</p>
+        <section className="bg-gradient-to-br from-purple-50 to-pink-50 dark:from-purple-950/40 dark:to-pink-950/40 border border-purple-200 dark:border-purple-900 rounded-2xl p-6 space-y-3">
+          <h2 className="font-black text-gray-900 dark:text-white">関連ガイドもチェック</h2>
+          <p className="text-gray-600 dark:text-gray-300 text-sm">メイクアップの完成度をさらに高めるガイドをご紹介します。</p>
           <div className="flex flex-wrap gap-3">
             <Link
               href="/bb-cc-guide"
-              className="inline-flex items-center gap-2 px-4 py-2 rounded-xl font-bold text-sm bg-white border border-purple-200 text-gray-700 hover:bg-purple-50 transition-all"
+              className="inline-flex items-center gap-2 px-4 py-2 rounded-xl font-bold text-sm bg-white dark:bg-gray-800/60 border border-purple-200 dark:border-purple-900 text-gray-700 dark:text-gray-300 hover:bg-purple-50 dark:hover:bg-purple-950/40 transition-all"
             >
               BB・CCクリームガイド →
             </Link>
             <Link
               href="/eye-makeup-guide"
-              className="inline-flex items-center gap-2 px-4 py-2 rounded-xl font-bold text-sm bg-white border border-purple-200 text-gray-700 hover:bg-purple-50 transition-all"
+              className="inline-flex items-center gap-2 px-4 py-2 rounded-xl font-bold text-sm bg-white dark:bg-gray-800/60 border border-purple-200 dark:border-purple-900 text-gray-700 dark:text-gray-300 hover:bg-purple-50 dark:hover:bg-purple-950/40 transition-all"
             >
               アイメイクガイド →
             </Link>

@@ -113,28 +113,28 @@ export default function BiyouMonitorGuidePage() {
 
       {/* ヒーロー */}
       <header className="text-center space-y-4">
-        <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full text-sm font-bold bg-rose-50 text-rose-600 border border-rose-200">
+        <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full text-sm font-bold bg-rose-50 dark:bg-rose-950/40 text-rose-600 dark:text-rose-300 border border-rose-200 dark:border-rose-900">
           💝 2026年最新版・PR
         </div>
-        <h1 className="text-3xl sm:text-4xl font-black text-gray-900 leading-tight">
+        <h1 className="text-3xl sm:text-4xl font-black text-gray-900 dark:text-white leading-tight">
           美容モニターの始め方
           <br />
-          <span className="text-rose-500">完全ガイド2026年版</span>
+          <span className="text-rose-500 dark:text-rose-400">完全ガイド2026年版</span>
         </h1>
-        <p className="text-gray-600 text-sm leading-relaxed">
+        <p className="text-gray-600 dark:text-gray-300 text-sm leading-relaxed">
           コスメ・エステ・脱毛を実質無料で体験して、謝礼までもらえる。
           <br />
           美容好きにいちばん相性のいい「お得な仕組み」を解説します。
         </p>
-        <p className="text-gray-600 text-xs">公開日：2026年7月13日</p>
+        <p className="text-gray-600 dark:text-gray-300 text-xs">公開日：2026年7月13日</p>
       </header>
 
       {/* 仕組み */}
       <section>
-        <h2 className="text-xl font-black text-gray-900 mb-4 border-l-4 border-rose-400 pl-3">
+        <h2 className="text-xl font-black text-gray-900 dark:text-white mb-4 border-l-4 border-rose-400 dark:border-rose-600 pl-3">
           💡 美容モニターとは？仕組みを1分で理解
         </h2>
-        <div className="space-y-4 text-sm text-gray-700 leading-[1.9]">
+        <div className="space-y-4 text-sm text-gray-700 dark:text-gray-300 leading-[1.9]">
           <p>
             美容モニターとは、<strong>企業の新商品・新サービスを体験して感想を提出する代わりに、謝礼を受け取れる仕組み</strong>です。
             化粧品メーカーやエステサロンは、発売前・販促中の商品に対するリアルな声を必要としています。
@@ -150,29 +150,29 @@ export default function BiyouMonitorGuidePage() {
 
       {/* 始め方 */}
       <section>
-        <h2 className="text-xl font-black text-gray-900 mb-4 border-l-4 border-rose-400 pl-3">
+        <h2 className="text-xl font-black text-gray-900 dark:text-white mb-4 border-l-4 border-rose-400 dark:border-rose-600 pl-3">
           📝 始め方は3ステップ
         </h2>
         <div className="space-y-4">
           {STEPS.map((s, i) => (
-            <div key={i} className="bg-white border border-rose-100 rounded-xl p-5 shadow-sm">
-              <p className="text-rose-500 font-black text-xs mb-1">{s.num}</p>
-              <h3 className="text-gray-900 font-black text-sm mb-2">{s.title}</h3>
-              <p className="text-gray-600 text-sm leading-relaxed">{s.desc}</p>
+            <div key={i} className="bg-white dark:bg-gray-800/60 border border-rose-100 dark:border-rose-900 rounded-xl p-5 shadow-sm">
+              <p className="text-rose-500 dark:text-rose-400 font-black text-xs mb-1">{s.num}</p>
+              <h3 className="text-gray-900 dark:text-white font-black text-sm mb-2">{s.title}</h3>
+              <p className="text-gray-600 dark:text-gray-300 text-sm leading-relaxed">{s.desc}</p>
             </div>
           ))}
         </div>
       </section>
 
       {/* メインCTA（ヴィーナスウォーカー） */}
-      <section className="bg-gradient-to-r from-rose-50 to-pink-50 border border-rose-200 rounded-2xl p-6 text-center">
-        <span className="inline-block text-xs font-bold bg-rose-100 text-rose-600 border border-rose-200 rounded-full px-3 py-1 mb-3">
+      <section className="bg-gradient-to-r from-rose-50 to-pink-50 dark:from-rose-950/30 dark:to-pink-950/30 border border-rose-200 dark:border-rose-900 rounded-2xl p-6 text-center">
+        <span className="inline-block text-xs font-bold bg-rose-100 dark:bg-rose-900/40 text-rose-600 dark:text-rose-300 border border-rose-200 dark:border-rose-900 rounded-full px-3 py-1 mb-3">
           PR・女性向け美容モニター
         </span>
-        <h2 className="text-xl font-black text-gray-900 mb-3">
+        <h2 className="text-xl font-black text-gray-900 dark:text-white mb-3">
           まずは無料の電話セミナーから
         </h2>
-        <p className="text-gray-600 text-sm mb-5 leading-relaxed">
+        <p className="text-gray-600 dark:text-gray-300 text-sm mb-5 leading-relaxed">
           ヴィーナスウォーカーは、コスメ・エステ・脱毛の案件がそろう女性向け美容モニターサイト。
           <br />
           登録も電話セミナーも無料で、自宅にいながら始められます。
@@ -185,27 +185,27 @@ export default function BiyouMonitorGuidePage() {
         >
           無料セミナーに申し込む →
         </a>
-        <p className="text-xs text-gray-600 mt-3">※ 登録・参加無料。合わなければ案件を受けなくてもOKです</p>
+        <p className="text-xs text-gray-600 dark:text-gray-300 mt-3">※ 登録・参加無料。合わなければ案件を受けなくてもOKです</p>
       </section>
 
       {/* 注意点 */}
       <section>
-        <h2 className="text-xl font-black text-gray-900 mb-4 border-l-4 border-rose-400 pl-3">
+        <h2 className="text-xl font-black text-gray-900 dark:text-white mb-4 border-l-4 border-rose-400 dark:border-rose-600 pl-3">
           ⚠️ 始める前に知っておきたい注意点
         </h2>
-        <div className="space-y-3 text-sm text-gray-700 leading-[1.9]">
-          <div className="bg-white border border-rose-100 rounded-xl p-4 shadow-sm">
-            <strong className="text-gray-900">① 「先払い」を求める案件は避ける</strong>
+        <div className="space-y-3 text-sm text-gray-700 dark:text-gray-300 leading-[1.9]">
+          <div className="bg-white dark:bg-gray-800/60 border border-rose-100 dark:border-rose-900 rounded-xl p-4 shadow-sm">
+            <strong className="text-gray-900 dark:text-white">① 「先払い」を求める案件は避ける</strong>
             <br />
             正規のモニターは登録無料が原則。教材費・登録料などの名目で先にお金を求められたら、その案件は見送りましょう。
           </div>
-          <div className="bg-white border border-rose-100 rounded-xl p-4 shadow-sm">
-            <strong className="text-gray-900">② アンケートは期日までに丁寧に</strong>
+          <div className="bg-white dark:bg-gray-800/60 border border-rose-100 dark:border-rose-900 rounded-xl p-4 shadow-sm">
+            <strong className="text-gray-900 dark:text-white">② アンケートは期日までに丁寧に</strong>
             <br />
             謝礼はアンケート提出が条件です。提出漏れ・期日遅れは謝礼が支払われない原因になるので、体験したらすぐ回答する習慣を。
           </div>
-          <div className="bg-white border border-rose-100 rounded-xl p-4 shadow-sm">
-            <strong className="text-gray-900">③ 謝礼も「所得」になる</strong>
+          <div className="bg-white dark:bg-gray-800/60 border border-rose-100 dark:border-rose-900 rounded-xl p-4 shadow-sm">
+            <strong className="text-gray-900 dark:text-white">③ 謝礼も「所得」になる</strong>
             <br />
             他の副業と合わせて年20万円を超えると確定申告が必要です。念のため受け取った謝礼はメモしておきましょう。
           </div>
@@ -214,35 +214,35 @@ export default function BiyouMonitorGuidePage() {
 
       {/* FAQ */}
       <section>
-        <h2 className="text-xl font-black text-gray-900 mb-4 border-l-4 border-rose-400 pl-3">
+        <h2 className="text-xl font-black text-gray-900 dark:text-white mb-4 border-l-4 border-rose-400 dark:border-rose-600 pl-3">
           よくある質問（FAQ）
         </h2>
         <div className="space-y-4">
           {FAQ.map((faq, i) => (
-            <div key={i} className="bg-white border border-rose-100 rounded-xl p-4 shadow-sm">
-              <p className="text-gray-900 font-bold text-sm mb-2">Q. {faq.q}</p>
-              <p className="text-gray-600 text-sm leading-relaxed">A. {faq.a}</p>
+            <div key={i} className="bg-white dark:bg-gray-800/60 border border-rose-100 dark:border-rose-900 rounded-xl p-4 shadow-sm">
+              <p className="text-gray-900 dark:text-white font-bold text-sm mb-2">Q. {faq.q}</p>
+              <p className="text-gray-600 dark:text-gray-300 text-sm leading-relaxed">A. {faq.a}</p>
             </div>
           ))}
         </div>
       </section>
 
       {/* 内部リンク */}
-      <section className="bg-white border border-rose-100 rounded-2xl p-6 text-center shadow-sm">
-        <h2 className="text-lg font-black text-gray-900 mb-2">🧴 美容の最新情報もチェック</h2>
-        <p className="text-gray-600 text-sm mb-4">
+      <section className="bg-white dark:bg-gray-800/60 border border-rose-100 dark:border-rose-900 rounded-2xl p-6 text-center shadow-sm">
+        <h2 className="text-lg font-black text-gray-900 dark:text-white mb-2">🧴 美容の最新情報もチェック</h2>
+        <p className="text-gray-600 dark:text-gray-300 text-sm mb-4">
           モニターで試す前に、成分・ケア方法の基礎知識をつけておくとアンケートの質も上がります。
         </p>
         <div className="flex flex-col sm:flex-row gap-3 justify-center">
           <Link
             href="/skincare-guide"
-            className="inline-block min-h-[44px] bg-rose-100 hover:bg-rose-200 text-rose-600 font-bold px-6 py-3 rounded-xl transition-colors text-sm"
+            className="inline-block min-h-[44px] bg-rose-100 dark:bg-rose-900/40 hover:bg-rose-200 dark:bg-rose-900/40 text-rose-600 dark:text-rose-300 font-bold px-6 py-3 rounded-xl transition-colors text-sm"
           >
             スキンケア完全ガイド →
           </Link>
           <Link
             href="/cosme-ranking"
-            className="inline-block min-h-[44px] bg-rose-100 hover:bg-rose-200 text-rose-600 font-bold px-6 py-3 rounded-xl transition-colors text-sm"
+            className="inline-block min-h-[44px] bg-rose-100 dark:bg-rose-900/40 hover:bg-rose-200 dark:bg-rose-900/40 text-rose-600 dark:text-rose-300 font-bold px-6 py-3 rounded-xl transition-colors text-sm"
           >
             コスメランキング →
           </Link>
@@ -250,8 +250,8 @@ export default function BiyouMonitorGuidePage() {
       </section>
 
       {/* 関連ガイド */}
-      <section className="bg-gradient-to-br from-rose-50 to-pink-50 border border-rose-200 rounded-2xl p-6 space-y-4">
-        <h2 className="font-black text-gray-900">関連ガイドもチェック</h2>
+      <section className="bg-gradient-to-br from-rose-50 to-pink-50 dark:from-rose-950/30 dark:to-pink-950/30 border border-rose-200 dark:border-rose-900 rounded-2xl p-6 space-y-4">
+        <h2 className="font-black text-gray-900 dark:text-white">関連ガイドもチェック</h2>
         <div className="flex flex-col sm:flex-row flex-wrap gap-3">
           <Link
             href="/diet-beauty-guide"

@@ -143,21 +143,21 @@ export default function PoreCareGuidePage() {
 
       {/* ヘッダー */}
       <section className="space-y-4">
-        <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full text-sm font-bold bg-rose-50 text-rose-600 border border-rose-200">
+        <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full text-sm font-bold bg-rose-50 dark:bg-rose-950/40 text-rose-600 dark:text-rose-300 border border-rose-200 dark:border-rose-900">
           🔍 毛穴ケアガイド
         </div>
-        <h1 className="text-3xl sm:text-4xl font-black text-gray-900 leading-tight">
+        <h1 className="text-3xl sm:text-4xl font-black text-gray-900 dark:text-white leading-tight">
           毛穴ケア完全ガイド<br className="sm:hidden" />
-          <span className="text-rose-600">2026年版</span>
+          <span className="text-rose-600 dark:text-rose-300">2026年版</span>
         </h1>
-        <p className="text-gray-600 text-base leading-relaxed">
+        <p className="text-gray-600 dark:text-gray-300 text-base leading-relaxed">
           開き毛穴・黒ずみ毛穴・たるみ毛穴の種類別に原因と正しいケア方法を徹底解説。ナイアシンアミド・BHA・レチノールなどおすすめ成分も詳しくご紹介します。
         </p>
       </section>
 
       {/* 動画で見る:毛穴の黒ずみ */}
       <section className="space-y-3">
-        <h2 className="text-xl font-black text-gray-900">🎬 動画で見る｜毛穴の黒ずみ、その洗い方は逆効果かも</h2>
+        <h2 className="text-xl font-black text-gray-900 dark:text-white">🎬 動画で見る｜毛穴の黒ずみ、その洗い方は逆効果かも</h2>
         <div className="rounded-2xl overflow-hidden border border-rose-200 bg-black max-w-xs mx-auto">
           <video
             controls
@@ -173,7 +173,7 @@ export default function PoreCareGuidePage() {
 
       {/* 毛穴タイプ診断ガイド */}
       <section className="space-y-4">
-        <h2 className="text-xl font-black text-gray-900">🔍 あなたの毛穴タイプはどれ？</h2>
+        <h2 className="text-xl font-black text-gray-900 dark:text-white">🔍 あなたの毛穴タイプはどれ？</h2>
         <div className="grid sm:grid-cols-3 gap-4">
           {PORE_TYPES.map((pore) => (
             <div
@@ -182,7 +182,7 @@ export default function PoreCareGuidePage() {
               style={{ borderColor: `${pore.color}35`, background: `${pore.color}08` }}
             >
               <div className="text-3xl">{pore.icon}</div>
-              <p className="font-black text-gray-900">{pore.name}</p>
+              <p className="font-black text-gray-900 dark:text-white">{pore.name}</p>
               <p
                 className="text-xs px-2 py-1 rounded-full font-bold inline-block"
                 style={{ background: `${pore.color}15`, color: pore.color }}
@@ -199,7 +199,7 @@ export default function PoreCareGuidePage() {
 
       {/* 毛穴タイプ別ケア詳細 */}
       <section className="space-y-6">
-        <h2 className="text-xl font-black text-gray-900">💡 毛穴タイプ別ケア方法を詳しく解説</h2>
+        <h2 className="text-xl font-black text-gray-900 dark:text-white">💡 毛穴タイプ別ケア方法を詳しく解説</h2>
         {PORE_TYPES.map((pore) => (
           <div
             key={pore.name}
@@ -208,17 +208,17 @@ export default function PoreCareGuidePage() {
           >
             <div className="flex items-center gap-3">
               <span className="text-3xl">{pore.icon}</span>
-              <h3 className="text-xl font-black text-gray-900">{pore.name}</h3>
+              <h3 className="text-xl font-black text-gray-900 dark:text-white">{pore.name}</h3>
             </div>
-            <div className="bg-white rounded-xl p-4 border border-gray-100">
-              <p className="text-xs font-bold text-gray-600 mb-1">原因</p>
-              <p className="text-sm text-gray-700 leading-relaxed">{pore.cause}</p>
+            <div className="bg-white dark:bg-gray-800/60 rounded-xl p-4 border border-gray-100 dark:border-gray-700">
+              <p className="text-xs font-bold text-gray-600 dark:text-gray-300 mb-1">原因</p>
+              <p className="text-sm text-gray-700 dark:text-gray-300 leading-relaxed">{pore.cause}</p>
             </div>
             <div>
-              <p className="text-sm font-bold text-gray-700 mb-2">ケア方法</p>
+              <p className="text-sm font-bold text-gray-700 dark:text-gray-300 mb-2">ケア方法</p>
               <ul className="space-y-2">
                 {pore.careMethods.map((method) => (
-                  <li key={method} className="flex items-start gap-2 text-sm text-gray-700">
+                  <li key={method} className="flex items-start gap-2 text-sm text-gray-700 dark:text-gray-300">
                     <span className="font-bold flex-shrink-0 mt-0.5" style={{ color: pore.color }}>→</span>
                     {method}
                   </li>
@@ -226,13 +226,13 @@ export default function PoreCareGuidePage() {
               </ul>
             </div>
             <div className="grid sm:grid-cols-2 gap-3">
-              <div className="bg-white rounded-xl p-3 border border-gray-100">
+              <div className="bg-white dark:bg-gray-800/60 rounded-xl p-3 border border-gray-100 dark:border-gray-700">
                 <p className="text-xs font-bold mb-1" style={{ color: pore.color }}>おすすめ成分</p>
-                <p className="text-sm text-gray-600">{pore.recommendedIngredients}</p>
+                <p className="text-sm text-gray-600 dark:text-gray-300">{pore.recommendedIngredients}</p>
               </div>
-              <div className="bg-red-50 rounded-xl p-3 border border-red-100">
-                <p className="text-xs font-bold text-red-500 mb-1">⚠️ やってはいけないこと</p>
-                <p className="text-sm text-gray-600 leading-relaxed">{pore.ngAction}</p>
+              <div className="bg-red-50 dark:bg-red-950/40 rounded-xl p-3 border border-red-100 dark:border-red-900">
+                <p className="text-xs font-bold text-red-500 dark:text-red-400 mb-1">⚠️ やってはいけないこと</p>
+                <p className="text-sm text-gray-600 dark:text-gray-300 leading-relaxed">{pore.ngAction}</p>
               </div>
             </div>
           </div>
@@ -241,10 +241,10 @@ export default function PoreCareGuidePage() {
 
       {/* 日常ケアルーティン */}
       <section className="space-y-5">
-        <h2 className="text-xl font-black text-gray-900">📋 毛穴ケアの日常ルーティン</h2>
+        <h2 className="text-xl font-black text-gray-900 dark:text-white">📋 毛穴ケアの日常ルーティン</h2>
         <div className="space-y-3">
           {DAILY_CARE.map((s) => (
-            <div key={s.step} className="flex gap-4 p-4 rounded-2xl bg-rose-50 border border-rose-100">
+            <div key={s.step} className="flex gap-4 p-4 rounded-2xl bg-rose-50 dark:bg-rose-950/40 border border-rose-100 dark:border-rose-900">
               <div className="flex flex-col items-center gap-1 flex-shrink-0">
                 <div className="w-8 h-8 rounded-full bg-rose-500 text-white flex items-center justify-center font-black text-sm">
                   {s.step}
@@ -252,8 +252,8 @@ export default function PoreCareGuidePage() {
                 <span className="text-lg">{s.icon}</span>
               </div>
               <div>
-                <div className="font-black text-gray-900 mb-1">{s.name}</div>
-                <p className="text-sm text-gray-600 leading-relaxed">{s.point}</p>
+                <div className="font-black text-gray-900 dark:text-white mb-1">{s.name}</div>
+                <p className="text-sm text-gray-600 dark:text-gray-300 leading-relaxed">{s.point}</p>
               </div>
             </div>
           ))}
@@ -262,20 +262,20 @@ export default function PoreCareGuidePage() {
 
       {/* FAQ */}
       <section className="space-y-4">
-        <h2 className="text-xl font-black text-gray-900">よくある質問</h2>
+        <h2 className="text-xl font-black text-gray-900 dark:text-white">よくある質問</h2>
         <div className="space-y-3">
           {FAQ.map(({ q, a }) => (
-            <div key={q} className="bg-gray-50 border border-gray-200 rounded-xl p-5">
-              <p className="font-bold text-gray-900 text-sm mb-2">Q. {q}</p>
-              <p className="text-gray-600 text-sm leading-relaxed">A. {a}</p>
+            <div key={q} className="bg-gray-50 dark:bg-gray-900/40 border border-gray-200 dark:border-gray-700 rounded-xl p-5">
+              <p className="font-bold text-gray-900 dark:text-white text-sm mb-2">Q. {q}</p>
+              <p className="text-gray-600 dark:text-gray-300 text-sm leading-relaxed">A. {a}</p>
             </div>
           ))}
         </div>
       </section>
 
       {/* 関連ガイドへ誘導 */}
-      <section className="bg-gradient-to-br from-rose-50 to-orange-50 border border-rose-200 rounded-2xl p-6 space-y-4">
-        <h2 className="font-black text-gray-900">関連ガイドもチェック</h2>
+      <section className="bg-gradient-to-br from-rose-50 to-orange-50 dark:from-rose-950/40 dark:to-orange-950/40 border border-rose-200 dark:border-rose-900 rounded-2xl p-6 space-y-4">
+        <h2 className="font-black text-gray-900 dark:text-white">関連ガイドもチェック</h2>
         <div className="flex flex-col sm:flex-row gap-3">
           <Link
             href="/serum-guide"

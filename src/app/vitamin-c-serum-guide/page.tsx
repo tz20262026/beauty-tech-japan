@@ -167,20 +167,20 @@ export default function VitaminCSerumGuidePage() {
 
       {/* ヘッダー */}
       <section className="space-y-4">
-        <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full text-sm font-bold bg-orange-50 text-orange-600 border border-orange-200">
+        <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full text-sm font-bold bg-orange-50 text-orange-600 border border-orange-200 dark:bg-orange-950/40 dark:text-orange-300 dark:border-orange-900">
           🍋 ビタミンC美容液ガイド
         </div>
-        <h1 className="text-3xl sm:text-4xl font-black text-gray-900 leading-tight">
+        <h1 className="text-3xl sm:text-4xl font-black text-gray-900 dark:text-white leading-tight">
           ビタミンC美容液の<br className="sm:hidden" />
           <span className="text-orange-500">おすすめ選び方</span>
-          <span className="block text-lg text-gray-600 mt-1 font-bold">2026年版【シミ・毛穴・美白に効果的な使い方】</span>
+          <span className="block text-lg text-gray-600 dark:text-gray-300 mt-1 font-bold">2026年版【シミ・毛穴・美白に効果的な使い方】</span>
         </h1>
-        <p className="text-gray-600 text-base leading-relaxed">
+        <p className="text-gray-600 dark:text-gray-300 text-base leading-relaxed">
           「ビタミンC美容液は種類が多すぎてどれを選べばいいかわからない」という方へ。L-アスコルビン酸と誘導体の違い、シミ・毛穴・美白への効果、敏感肌向けの選び方まで完全ガイドします。
         </p>
         <div className="flex flex-wrap gap-2">
           {["シミ予防", "美白", "毛穴ケア", "抗酸化", "コラーゲン促進"].map((tag) => (
-            <span key={tag} className="text-xs px-3 py-1 rounded-full bg-orange-50 text-orange-700 border border-orange-200 font-bold">
+            <span key={tag} className="text-xs px-3 py-1 rounded-full bg-orange-50 text-orange-700 border border-orange-200 font-bold dark:bg-orange-950/40 dark:text-orange-300 dark:border-orange-900">
               #{tag}
             </span>
           ))}
@@ -189,7 +189,7 @@ export default function VitaminCSerumGuidePage() {
 
       {/* 効果一覧 */}
       <section className="space-y-4">
-        <h2 className="text-xl font-black text-gray-900">💡 ビタミンC美容液が肌にもたらす4つの効果</h2>
+        <h2 className="text-xl font-black text-gray-900 dark:text-white">💡 ビタミンC美容液が肌にもたらす4つの効果</h2>
         <div className="grid sm:grid-cols-2 gap-4">
           {EFFECTS.map(({ icon, title, mechanism, color }) => (
             <div
@@ -199,9 +199,9 @@ export default function VitaminCSerumGuidePage() {
             >
               <div className="flex items-center gap-2">
                 <span className="text-2xl">{icon}</span>
-                <p className="font-black text-gray-900 text-sm">{title}</p>
+                <p className="font-black text-gray-900 dark:text-white text-sm">{title}</p>
               </div>
-              <p className="text-xs text-gray-600 leading-relaxed">{mechanism}</p>
+              <p className="text-xs text-gray-600 dark:text-gray-300 leading-relaxed">{mechanism}</p>
             </div>
           ))}
         </div>
@@ -212,8 +212,8 @@ export default function VitaminCSerumGuidePage() {
 
       {/* 種類の違い */}
       <section className="space-y-4">
-        <h2 className="text-xl font-black text-gray-900">🧪 ビタミンC美容液の種類（L-アスコルビン酸vs誘導体）の違いを徹底比較</h2>
-        <p className="text-gray-600 text-sm leading-relaxed">
+        <h2 className="text-xl font-black text-gray-900 dark:text-white">🧪 ビタミンC美容液の種類（L-アスコルビン酸vs誘導体）の違いを徹底比較</h2>
+        <p className="text-gray-600 dark:text-gray-300 text-sm leading-relaxed">
           ビタミンC美容液には大きく「純粋VC（L-アスコルビン酸）」と「VC誘導体」の2系統があります。それぞれの特徴を理解して自分の肌に合ったタイプを選びましょう。
         </p>
         <div className="space-y-4">
@@ -223,7 +223,7 @@ export default function VitaminCSerumGuidePage() {
               className="rounded-2xl border p-5 space-y-3"
               style={{ borderColor: `${color}35`, background: `${color}06` }}
             >
-              <h3 className="font-black text-gray-900 text-base" style={{ color }}>{name}</h3>
+              <h3 className="font-black text-gray-900 dark:text-white text-base" style={{ color }}>{name}</h3>
               <div className="grid grid-cols-2 sm:grid-cols-4 gap-2">
                 {[
                   { label: "安定性", value: stability },
@@ -231,15 +231,15 @@ export default function VitaminCSerumGuidePage() {
                   { label: "刺激", value: irritation },
                   { label: "コスパ", value: price },
                 ].map(({ label, value }) => (
-                  <div key={label} className="bg-white rounded-xl p-2 border border-gray-100 text-center">
-                    <p className="text-xs text-gray-600 font-bold">{label}</p>
-                    <p className="text-xs text-gray-700 mt-1 font-bold">{value}</p>
+                  <div key={label} className="bg-white rounded-xl p-2 border border-gray-100 text-center dark:bg-gray-800/60 dark:border-gray-700">
+                    <p className="text-xs text-gray-600 dark:text-gray-300 font-bold">{label}</p>
+                    <p className="text-xs text-gray-700 dark:text-gray-300 mt-1 font-bold">{value}</p>
                   </div>
                 ))}
               </div>
-              <div className="flex items-start gap-2 bg-white rounded-xl p-3 border border-gray-100">
+              <div className="flex items-start gap-2 bg-white rounded-xl p-3 border border-gray-100 dark:bg-gray-800/60 dark:border-gray-700">
                 <span className="font-bold text-xs flex-shrink-0 mt-0.5" style={{ color }}>こんな人に</span>
-                <p className="text-sm text-gray-600">{bestFor}</p>
+                <p className="text-sm text-gray-600 dark:text-gray-300">{bestFor}</p>
               </div>
             </div>
           ))}
@@ -248,7 +248,7 @@ export default function VitaminCSerumGuidePage() {
 
       {/* 使い方・重ね付けの順番 */}
       <section className="space-y-4">
-        <h2 className="text-xl font-black text-gray-900">📝 ビタミンC美容液の正しい使い方・スキンケアの順番</h2>
+        <h2 className="text-xl font-black text-gray-900 dark:text-white">📝 ビタミンC美容液の正しい使い方・スキンケアの順番</h2>
         <div className="space-y-3">
           {[
             { step: "1", label: "洗顔", detail: "余分な皮脂・汚れを落とし、有効成分が浸透しやすい肌に整える。" },
@@ -257,13 +257,13 @@ export default function VitaminCSerumGuidePage() {
             { step: "4", label: "保湿（乳液・クリーム）", detail: "ビタミンCは乾燥しやすいため、しっかり保湿してフタをする。セラミド・ヒアルロン酸との相性◎。" },
             { step: "5", label: "日焼け止め（朝のみ）", detail: "ビタミンCは光で分解されやすいため、朝は必ずSPF30以上を使用。これがシミ予防効果を最大化する。" },
           ].map(({ step, label, detail }) => (
-            <div key={step} className="flex gap-4 p-4 rounded-2xl border border-gray-200 bg-white">
+            <div key={step} className="flex gap-4 p-4 rounded-2xl border border-gray-200 bg-white dark:bg-gray-800/60 dark:border-gray-700">
               <div className="w-8 h-8 rounded-full bg-orange-500 flex items-center justify-center font-black text-white text-sm flex-shrink-0">
                 {step}
               </div>
               <div>
-                <p className="font-bold text-gray-900 text-sm">{label}</p>
-                <p className="text-xs text-gray-600 mt-0.5 leading-relaxed">{detail}</p>
+                <p className="font-bold text-gray-900 dark:text-white text-sm">{label}</p>
+                <p className="text-xs text-gray-600 dark:text-gray-300 mt-0.5 leading-relaxed">{detail}</p>
               </div>
             </div>
           ))}
@@ -272,9 +272,9 @@ export default function VitaminCSerumGuidePage() {
 
       {/* 敏感肌向けの選び方 */}
       <section className="space-y-4">
-        <h2 className="text-xl font-black text-gray-900">🌸 敏感肌向けビタミンC美容液の選び方</h2>
-        <div className="bg-pink-50 border border-pink-200 rounded-2xl p-5 space-y-3">
-          <p className="text-sm text-gray-700 leading-relaxed">
+        <h2 className="text-xl font-black text-gray-900 dark:text-white">🌸 敏感肌向けビタミンC美容液の選び方</h2>
+        <div className="bg-pink-50 border border-pink-200 rounded-2xl p-5 space-y-3 dark:bg-pink-950/40 dark:border-pink-900">
+          <p className="text-sm text-gray-700 dark:text-gray-300 leading-relaxed">
             敏感肌の方は純粋VC（L-アスコルビン酸）の高濃度製品は避け、刺激の少ないVC誘導体を選ぶことをおすすめします。
           </p>
           <div className="space-y-2">
@@ -287,7 +287,7 @@ export default function VitaminCSerumGuidePage() {
             ].map((item) => (
               <div key={item} className="flex items-start gap-2">
                 <span className="text-pink-400 flex-shrink-0 mt-0.5">✓</span>
-                <p className="text-sm text-gray-700">{item}</p>
+                <p className="text-sm text-gray-700 dark:text-gray-300">{item}</p>
               </div>
             ))}
           </div>
@@ -296,20 +296,20 @@ export default function VitaminCSerumGuidePage() {
 
       {/* FAQ */}
       <section className="space-y-4">
-        <h2 className="text-xl font-black text-gray-900">よくある質問</h2>
+        <h2 className="text-xl font-black text-gray-900 dark:text-white">よくある質問</h2>
         <div className="space-y-3">
           {FAQ.map(({ q, a }) => (
-            <div key={q} className="bg-gray-50 border border-gray-200 rounded-xl p-5">
-              <p className="font-bold text-gray-900 text-sm mb-2">Q. {q}</p>
-              <p className="text-gray-600 text-sm leading-relaxed">A. {a}</p>
+            <div key={q} className="bg-gray-50 border border-gray-200 rounded-xl p-5 dark:bg-gray-900/40 dark:border-gray-700">
+              <p className="font-bold text-gray-900 dark:text-white text-sm mb-2">Q. {q}</p>
+              <p className="text-gray-600 dark:text-gray-300 text-sm leading-relaxed">A. {a}</p>
             </div>
           ))}
         </div>
       </section>
 
       {/* 関連ガイドへ誘導 */}
-      <section className="bg-gradient-to-br from-orange-50 to-yellow-50 border border-orange-200 rounded-2xl p-6 space-y-4">
-        <h2 className="font-black text-gray-900">関連ガイドもチェック</h2>
+      <section className="bg-gradient-to-br from-orange-50 to-yellow-50 dark:from-orange-950/30 dark:to-yellow-950/30 border border-orange-200 dark:border-orange-900 rounded-2xl p-6 space-y-4">
+        <h2 className="font-black text-gray-900 dark:text-white">関連ガイドもチェック</h2>
         <div className="flex flex-col sm:flex-row gap-3">
           <Link
             href="/retinol-guide"

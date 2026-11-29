@@ -172,21 +172,21 @@ export default function SummerMakeupGuidePage() {
 
       {/* ヘッダー */}
       <section className="space-y-4">
-        <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full text-sm font-bold bg-amber-50 text-amber-600 border border-amber-200">
+        <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full text-sm font-bold bg-amber-50 text-amber-600 border border-amber-200 dark:bg-amber-950/40 dark:text-amber-300 dark:border-amber-900">
           ☀️ 夏のベースメイク対策
         </div>
-        <h1 className="text-3xl sm:text-4xl font-black text-gray-900 leading-tight">
+        <h1 className="text-3xl sm:text-4xl font-black text-gray-900 dark:text-white leading-tight">
           夏のメイク崩れ防止 完全ガイド<br className="sm:hidden" />
           <span className="text-amber-600">2026年版</span>
         </h1>
-        <p className="text-gray-600 text-base leading-relaxed">
+        <p className="text-gray-600 dark:text-gray-300 text-base leading-relaxed">
           テカリ・皮脂・汗・冷房乾燥——夏のメイク崩れには「タイプ」があり、対策は原因によって真逆になります。自分の崩れタイプの見極め方から、崩れないベースメイクの手順、外出先での正しいメイク直しまで徹底解説します。
         </p>
       </section>
 
       {/* 崩れタイプ診断 */}
       <section className="space-y-4">
-        <h2 className="text-xl font-black text-gray-900">🔍 あなたのメイク崩れはどのタイプ？</h2>
+        <h2 className="text-xl font-black text-gray-900 dark:text-white">🔍 あなたのメイク崩れはどのタイプ？</h2>
         <div className="grid sm:grid-cols-3 gap-4">
           {MELT_TYPES.map((t) => (
             <div
@@ -195,8 +195,8 @@ export default function SummerMakeupGuidePage() {
               style={{ borderColor: `${t.color}35`, background: `${t.color}08` }}
             >
               <div className="text-3xl">{t.icon}</div>
-              <p className="font-black text-gray-900">{t.name}</p>
-              <p className="text-xs text-gray-600 leading-relaxed text-left">{t.sign}</p>
+              <p className="font-black text-gray-900 dark:text-white">{t.name}</p>
+              <p className="text-xs text-gray-600 dark:text-gray-300 leading-relaxed text-left">{t.sign}</p>
               <p
                 className="text-xs px-2 py-1 rounded-full font-bold inline-block"
                 style={{ background: `${t.color}15`, color: t.color }}
@@ -213,7 +213,7 @@ export default function SummerMakeupGuidePage() {
 
       {/* タイプ別対策詳細 */}
       <section className="space-y-6">
-        <h2 className="text-xl font-black text-gray-900">💡 崩れタイプ別の対策を詳しく解説</h2>
+        <h2 className="text-xl font-black text-gray-900 dark:text-white">💡 崩れタイプ別の対策を詳しく解説</h2>
         {MELT_TYPES.map((t) => (
           <div
             key={t.name}
@@ -222,17 +222,17 @@ export default function SummerMakeupGuidePage() {
           >
             <div className="flex items-center gap-3">
               <span className="text-3xl">{t.icon}</span>
-              <h3 className="text-xl font-black text-gray-900">{t.name}</h3>
+              <h3 className="text-xl font-black text-gray-900 dark:text-white">{t.name}</h3>
             </div>
-            <div className="bg-white rounded-xl p-4 border border-gray-100">
-              <p className="text-xs font-bold text-gray-600 mb-1">原因</p>
-              <p className="text-sm text-gray-700 leading-relaxed">{t.cause}</p>
+            <div className="bg-white rounded-xl p-4 border border-gray-100 dark:bg-gray-800/60 dark:border-gray-700">
+              <p className="text-xs font-bold text-gray-600 dark:text-gray-300 mb-1">原因</p>
+              <p className="text-sm text-gray-700 dark:text-gray-300 leading-relaxed">{t.cause}</p>
             </div>
             <div>
-              <p className="text-sm font-bold text-gray-700 mb-2">対策</p>
+              <p className="text-sm font-bold text-gray-700 dark:text-gray-300 mb-2">対策</p>
               <ul className="space-y-2">
                 {t.countermeasures.map((m) => (
-                  <li key={m} className="flex items-start gap-2 text-sm text-gray-700">
+                  <li key={m} className="flex items-start gap-2 text-sm text-gray-700 dark:text-gray-300">
                     <span className="font-bold flex-shrink-0 mt-0.5" style={{ color: t.color }}>→</span>
                     {m}
                   </li>
@@ -240,13 +240,13 @@ export default function SummerMakeupGuidePage() {
               </ul>
             </div>
             <div className="grid sm:grid-cols-2 gap-3">
-              <div className="bg-white rounded-xl p-3 border border-gray-100">
+              <div className="bg-white rounded-xl p-3 border border-gray-100 dark:bg-gray-800/60 dark:border-gray-700">
                 <p className="text-xs font-bold mb-1" style={{ color: t.color }}>鍵になるアイテム</p>
-                <p className="text-sm text-gray-600">{t.keyItem}</p>
+                <p className="text-sm text-gray-600 dark:text-gray-300">{t.keyItem}</p>
               </div>
-              <div className="bg-red-50 rounded-xl p-3 border border-red-100">
-                <p className="text-xs font-bold text-red-500 mb-1">⚠️ やってはいけないこと</p>
-                <p className="text-sm text-gray-600 leading-relaxed">{t.ngAction}</p>
+              <div className="bg-red-50 rounded-xl p-3 border border-red-100 dark:bg-red-950/40 dark:border-red-900">
+                <p className="text-xs font-bold text-red-500 dark:text-red-400 mb-1">⚠️ やってはいけないこと</p>
+                <p className="text-sm text-gray-600 dark:text-gray-300 leading-relaxed">{t.ngAction}</p>
               </div>
             </div>
           </div>
@@ -255,10 +255,10 @@ export default function SummerMakeupGuidePage() {
 
       {/* 崩れないベースメイクの手順 */}
       <section className="space-y-5">
-        <h2 className="text-xl font-black text-gray-900">📋 崩れないベースメイクの手順（朝の6ステップ）</h2>
+        <h2 className="text-xl font-black text-gray-900 dark:text-white">📋 崩れないベースメイクの手順（朝の6ステップ）</h2>
         <div className="space-y-3">
           {BASE_STEPS.map((s) => (
-            <div key={s.step} className="flex gap-4 p-4 rounded-2xl bg-amber-50 border border-amber-100">
+            <div key={s.step} className="flex gap-4 p-4 rounded-2xl bg-amber-50 border border-amber-100 dark:bg-amber-950/40 dark:border-amber-900">
               <div className="flex flex-col items-center gap-1 flex-shrink-0">
                 <div className="w-8 h-8 rounded-full bg-amber-500 text-white flex items-center justify-center font-black text-sm">
                   {s.step}
@@ -266,8 +266,8 @@ export default function SummerMakeupGuidePage() {
                 <span className="text-lg">{s.icon}</span>
               </div>
               <div>
-                <div className="font-black text-gray-900 mb-1">{s.name}</div>
-                <p className="text-sm text-gray-600 leading-relaxed">{s.point}</p>
+                <div className="font-black text-gray-900 dark:text-white mb-1">{s.name}</div>
+                <p className="text-sm text-gray-600 dark:text-gray-300 leading-relaxed">{s.point}</p>
               </div>
             </div>
           ))}
@@ -276,13 +276,13 @@ export default function SummerMakeupGuidePage() {
 
       {/* メイク直し3ステップ */}
       <section className="space-y-5">
-        <h2 className="text-xl font-black text-gray-900">🛠️ 外出先でのメイク直し 正解の3ステップ</h2>
-        <p className="text-sm text-gray-600 leading-relaxed">
+        <h2 className="text-xl font-black text-gray-900 dark:text-white">🛠️ 外出先でのメイク直し 正解の3ステップ</h2>
+        <p className="text-sm text-gray-600 dark:text-gray-300 leading-relaxed">
           崩れた上からパウダーを重ねるのはNG。「オフ→保湿→薄く重ねる」の順番を守るだけで、夕方の仕上がりが見違えます。
         </p>
         <div className="space-y-3">
           {RETOUCH_STEPS.map((s) => (
-            <div key={s.step} className="flex gap-4 p-4 rounded-2xl bg-rose-50 border border-rose-100">
+            <div key={s.step} className="flex gap-4 p-4 rounded-2xl bg-rose-50 border border-rose-100 dark:bg-rose-950/40 dark:border-rose-900">
               <div className="flex flex-col items-center gap-1 flex-shrink-0">
                 <div className="w-8 h-8 rounded-full bg-rose-500 text-white flex items-center justify-center font-black text-sm">
                   {s.step}
@@ -290,8 +290,8 @@ export default function SummerMakeupGuidePage() {
                 <span className="text-lg">{s.icon}</span>
               </div>
               <div>
-                <div className="font-black text-gray-900 mb-1">{s.name}</div>
-                <p className="text-sm text-gray-600 leading-relaxed">{s.point}</p>
+                <div className="font-black text-gray-900 dark:text-white mb-1">{s.name}</div>
+                <p className="text-sm text-gray-600 dark:text-gray-300 leading-relaxed">{s.point}</p>
               </div>
             </div>
           ))}
@@ -300,20 +300,20 @@ export default function SummerMakeupGuidePage() {
 
       {/* FAQ */}
       <section className="space-y-4">
-        <h2 className="text-xl font-black text-gray-900">よくある質問</h2>
+        <h2 className="text-xl font-black text-gray-900 dark:text-white">よくある質問</h2>
         <div className="space-y-3">
           {FAQ.map(({ q, a }) => (
-            <div key={q} className="bg-gray-50 border border-gray-200 rounded-xl p-5">
-              <p className="font-bold text-gray-900 text-sm mb-2">Q. {q}</p>
-              <p className="text-gray-600 text-sm leading-relaxed">A. {a}</p>
+            <div key={q} className="bg-gray-50 border border-gray-200 rounded-xl p-5 dark:bg-gray-900/40 dark:border-gray-700">
+              <p className="font-bold text-gray-900 dark:text-white text-sm mb-2">Q. {q}</p>
+              <p className="text-gray-600 dark:text-gray-300 text-sm leading-relaxed">A. {a}</p>
             </div>
           ))}
         </div>
       </section>
 
       {/* 関連ガイドへ誘導 */}
-      <section className="bg-gradient-to-br from-amber-50 to-rose-50 border border-amber-200 rounded-2xl p-6 space-y-4">
-        <h2 className="font-black text-gray-900">関連ガイドもチェック</h2>
+      <section className="bg-gradient-to-br from-amber-50 to-rose-50 dark:from-amber-950/30 dark:to-rose-950/30 border border-amber-200 dark:border-amber-900 rounded-2xl p-6 space-y-4">
+        <h2 className="font-black text-gray-900 dark:text-white">関連ガイドもチェック</h2>
         <div className="flex flex-col sm:flex-row gap-3 flex-wrap">
           <Link
             href="/foundation-guide"

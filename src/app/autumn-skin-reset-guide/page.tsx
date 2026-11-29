@@ -158,21 +158,21 @@ export default function AutumnSkinResetGuidePage() {
 
       {/* ヘッダー */}
       <section className="space-y-4">
-        <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full text-sm font-bold bg-orange-50 text-orange-600 border border-orange-200">
+        <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full text-sm font-bold bg-orange-50 dark:bg-orange-950/40 text-orange-600 dark:text-orange-400 border border-orange-200 dark:border-orange-900">
           🍂 秋の肌リセット対策
         </div>
-        <h1 className="text-3xl sm:text-4xl font-black text-gray-900 leading-tight">
+        <h1 className="text-3xl sm:text-4xl font-black text-gray-900 dark:text-white leading-tight">
           夏ダメージ肌の秋リセット 完全ガイド<br className="sm:hidden" />
-          <span className="text-orange-600">2026年版</span>
+          <span className="text-orange-600 dark:text-orange-400">2026年版</span>
         </h1>
-        <p className="text-gray-600 text-base leading-relaxed">
+        <p className="text-gray-600 dark:text-gray-300 text-base leading-relaxed">
           紫外線の蓄積・エアコンによる乾燥・季節の変わり目のゆらぎ——夏に受けたダメージは種類によって秋の立て直し方が異なります。自分のダメージタイプの見分け方から、7日間でできる肌リセットルーティンまで徹底解説します。
         </p>
       </section>
 
       {/* ダメージタイプ診断 */}
       <section className="space-y-4">
-        <h2 className="text-xl font-black text-gray-900">🔍 あなたの夏ダメージはどのタイプ？</h2>
+        <h2 className="text-xl font-black text-gray-900 dark:text-white">🔍 あなたの夏ダメージはどのタイプ？</h2>
         <div className="grid sm:grid-cols-3 gap-4">
           {DAMAGE_TYPES.map((t) => (
             <div
@@ -181,8 +181,8 @@ export default function AutumnSkinResetGuidePage() {
               style={{ borderColor: `${t.color}35`, background: `${t.color}08` }}
             >
               <div className="text-3xl">{t.icon}</div>
-              <p className="font-black text-gray-900">{t.name}</p>
-              <p className="text-xs text-gray-600 leading-relaxed text-left">{t.sign}</p>
+              <p className="font-black text-gray-900 dark:text-white">{t.name}</p>
+              <p className="text-xs text-gray-600 dark:text-gray-300 leading-relaxed text-left">{t.sign}</p>
               <p
                 className="text-xs px-2 py-1 rounded-full font-bold inline-block"
                 style={{ background: `${t.color}15`, color: t.color }}
@@ -199,7 +199,7 @@ export default function AutumnSkinResetGuidePage() {
 
       {/* タイプ別対策詳細 */}
       <section className="space-y-6">
-        <h2 className="text-xl font-black text-gray-900">💡 ダメージタイプ別の対策を詳しく解説</h2>
+        <h2 className="text-xl font-black text-gray-900 dark:text-white">💡 ダメージタイプ別の対策を詳しく解説</h2>
         {DAMAGE_TYPES.map((t) => (
           <div
             key={t.name}
@@ -208,17 +208,17 @@ export default function AutumnSkinResetGuidePage() {
           >
             <div className="flex items-center gap-3">
               <span className="text-3xl">{t.icon}</span>
-              <h3 className="text-xl font-black text-gray-900">{t.name}</h3>
+              <h3 className="text-xl font-black text-gray-900 dark:text-white">{t.name}</h3>
             </div>
-            <div className="bg-white rounded-xl p-4 border border-gray-100">
-              <p className="text-xs font-bold text-gray-600 mb-1">原因</p>
-              <p className="text-sm text-gray-700 leading-relaxed">{t.cause}</p>
+            <div className="bg-white dark:bg-gray-800/60 rounded-xl p-4 border border-gray-100 dark:border-gray-700">
+              <p className="text-xs font-bold text-gray-600 dark:text-gray-300 mb-1">原因</p>
+              <p className="text-sm text-gray-700 dark:text-gray-300 leading-relaxed">{t.cause}</p>
             </div>
             <div>
-              <p className="text-sm font-bold text-gray-700 mb-2">対策</p>
+              <p className="text-sm font-bold text-gray-700 dark:text-gray-300 mb-2">対策</p>
               <ul className="space-y-2">
                 {t.countermeasures.map((m) => (
-                  <li key={m} className="flex items-start gap-2 text-sm text-gray-700">
+                  <li key={m} className="flex items-start gap-2 text-sm text-gray-700 dark:text-gray-300">
                     <span className="font-bold flex-shrink-0 mt-0.5" style={{ color: t.color }}>→</span>
                     {m}
                   </li>
@@ -226,13 +226,13 @@ export default function AutumnSkinResetGuidePage() {
               </ul>
             </div>
             <div className="grid sm:grid-cols-2 gap-3">
-              <div className="bg-white rounded-xl p-3 border border-gray-100">
+              <div className="bg-white dark:bg-gray-800/60 rounded-xl p-3 border border-gray-100 dark:border-gray-700">
                 <p className="text-xs font-bold mb-1" style={{ color: t.color }}>鍵になるアイテム</p>
-                <p className="text-sm text-gray-600">{t.keyItem}</p>
+                <p className="text-sm text-gray-600 dark:text-gray-300">{t.keyItem}</p>
               </div>
-              <div className="bg-red-50 rounded-xl p-3 border border-red-100">
-                <p className="text-xs font-bold text-red-500 mb-1">⚠️ やってはいけないこと</p>
-                <p className="text-sm text-gray-600 leading-relaxed">{t.ngAction}</p>
+              <div className="bg-red-50 dark:bg-red-950/40 rounded-xl p-3 border border-red-100 dark:border-red-900">
+                <p className="text-xs font-bold text-red-500 dark:text-red-400 mb-1">⚠️ やってはいけないこと</p>
+                <p className="text-sm text-gray-600 dark:text-gray-300 leading-relaxed">{t.ngAction}</p>
               </div>
             </div>
           </div>
@@ -241,13 +241,13 @@ export default function AutumnSkinResetGuidePage() {
 
       {/* 肌リセット7日間ルーティン */}
       <section className="space-y-5">
-        <h2 className="text-xl font-black text-gray-900">📋 秋の肌リセット 7日間ルーティン</h2>
-        <p className="text-sm text-gray-600 leading-relaxed">
+        <h2 className="text-xl font-black text-gray-900 dark:text-white">📋 秋の肌リセット 7日間ルーティン</h2>
+        <p className="text-sm text-gray-600 dark:text-gray-300 leading-relaxed">
           一気に色々なケアを足すと刺激になり逆効果です。「減らす→整える→足す」の順番で1週間かけて立て直すのが、遠回りに見えて一番確実です。
         </p>
         <div className="space-y-3">
           {RESET_STEPS.map((s) => (
-            <div key={s.step} className="flex gap-4 p-4 rounded-2xl bg-orange-50 border border-orange-100">
+            <div key={s.step} className="flex gap-4 p-4 rounded-2xl bg-orange-50 dark:bg-orange-950/40 border border-orange-100 dark:border-orange-900">
               <div className="flex flex-col items-center gap-1 flex-shrink-0">
                 <div className="w-8 h-8 rounded-full bg-orange-500 text-white flex items-center justify-center font-black text-sm">
                   {s.step}
@@ -255,8 +255,8 @@ export default function AutumnSkinResetGuidePage() {
                 <span className="text-lg">{s.icon}</span>
               </div>
               <div>
-                <div className="font-black text-gray-900 mb-1">{s.name}</div>
-                <p className="text-sm text-gray-600 leading-relaxed">{s.point}</p>
+                <div className="font-black text-gray-900 dark:text-white mb-1">{s.name}</div>
+                <p className="text-sm text-gray-600 dark:text-gray-300 leading-relaxed">{s.point}</p>
               </div>
             </div>
           ))}
@@ -265,20 +265,20 @@ export default function AutumnSkinResetGuidePage() {
 
       {/* FAQ */}
       <section className="space-y-4">
-        <h2 className="text-xl font-black text-gray-900">よくある質問</h2>
+        <h2 className="text-xl font-black text-gray-900 dark:text-white">よくある質問</h2>
         <div className="space-y-3">
           {FAQ.map(({ q, a }) => (
-            <div key={q} className="bg-gray-50 border border-gray-200 rounded-xl p-5">
-              <p className="font-bold text-gray-900 text-sm mb-2">Q. {q}</p>
-              <p className="text-gray-600 text-sm leading-relaxed">A. {a}</p>
+            <div key={q} className="bg-gray-50 dark:bg-gray-900/40 border border-gray-200 dark:border-gray-700 rounded-xl p-5">
+              <p className="font-bold text-gray-900 dark:text-white text-sm mb-2">Q. {q}</p>
+              <p className="text-gray-600 dark:text-gray-300 text-sm leading-relaxed">A. {a}</p>
             </div>
           ))}
         </div>
       </section>
 
       {/* 関連ガイドへ誘導 */}
-      <section className="bg-gradient-to-br from-orange-50 to-rose-50 border border-orange-200 rounded-2xl p-6 space-y-4">
-        <h2 className="font-black text-gray-900">関連ガイドもチェック</h2>
+      <section className="bg-gradient-to-br from-orange-50 to-rose-50 dark:from-orange-950/30 dark:to-rose-950/30 border border-orange-200 dark:border-orange-900 rounded-2xl p-6 space-y-4">
+        <h2 className="font-black text-gray-900 dark:text-white">関連ガイドもチェック</h2>
         <div className="flex flex-col sm:flex-row gap-3 flex-wrap">
           <Link
             href="/sensitive-skin-guide"

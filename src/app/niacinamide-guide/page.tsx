@@ -169,20 +169,20 @@ export default function NiacinamideGuidePage() {
 
       {/* ヘッダー */}
       <section className="space-y-4">
-        <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full text-sm font-bold bg-purple-50 text-purple-600 border border-purple-200">
+        <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full text-sm font-bold bg-purple-50 dark:bg-purple-950/40 text-purple-600 dark:text-purple-300 border border-purple-200 dark:border-purple-900">
           💜 ナイアシンアミド完全ガイド
         </div>
-        <h1 className="text-3xl sm:text-4xl font-black text-gray-900 leading-tight">
+        <h1 className="text-3xl sm:text-4xl font-black text-gray-900 dark:text-white leading-tight">
           ナイアシンアミドの<br className="sm:hidden" />
-          <span className="text-purple-500">効果・選び方</span>
-          <span className="block text-lg text-gray-600 mt-1 font-bold">完全ガイド2026年【毛穴・美白・ニキビ跡に】</span>
+          <span className="text-purple-500 dark:text-purple-300">効果・選び方</span>
+          <span className="block text-lg text-gray-600 dark:text-gray-300 mt-1 font-bold">完全ガイド2026年【毛穴・美白・ニキビ跡に】</span>
         </h1>
-        <p className="text-gray-600 text-base leading-relaxed">
+        <p className="text-gray-600 dark:text-gray-300 text-base leading-relaxed">
           「万能スキンケア成分」として世界中で注目されるナイアシンアミド（ビタミンB3）。毛穴・美白・ニキビ跡・くすみ・ハリと複数のお悩みに同時アプローチできる理由を、推奨濃度・他成分との相性も含めて完全解説します。
         </p>
         <div className="flex flex-wrap gap-2">
           {["毛穴引き締め", "美白", "ニキビ跡", "くすみ改善", "バリア強化"].map((tag) => (
-            <span key={tag} className="text-xs px-3 py-1 rounded-full bg-purple-50 text-purple-700 border border-purple-200 font-bold">
+            <span key={tag} className="text-xs px-3 py-1 rounded-full bg-purple-50 dark:bg-purple-950/40 text-purple-700 dark:text-purple-300 border border-purple-200 dark:border-purple-900 font-bold">
               #{tag}
             </span>
           ))}
@@ -191,11 +191,11 @@ export default function NiacinamideGuidePage() {
 
       {/* ナイアシンアミドとは */}
       <section className="space-y-4">
-        <h2 className="text-xl font-black text-gray-900">🧬 ナイアシンアミドとは？なぜ「万能成分」と呼ばれるのか</h2>
-        <div className="bg-purple-50 border border-purple-200 rounded-2xl p-5 space-y-3">
-          <p className="text-gray-700 text-sm leading-relaxed">
+        <h2 className="text-xl font-black text-gray-900 dark:text-white">🧬 ナイアシンアミドとは？なぜ「万能成分」と呼ばれるのか</h2>
+        <div className="bg-purple-50 dark:bg-purple-950/40 border border-purple-200 dark:border-purple-900 rounded-2xl p-5 space-y-3">
+          <p className="text-gray-700 dark:text-gray-300 text-sm leading-relaxed">
             ナイアシンアミドはビタミンB3の一形態で、水溶性・安定性が高く、幅広いpH環境で安定して機能します。「刺激が少ない」「多様な悩みに対応」「他成分との相性が良い」という3拍子が揃い、
-            <strong className="text-purple-600">初心者からエキスパートまで使える万能成分</strong>として評価されています。
+            <strong className="text-purple-600 dark:text-purple-300">初心者からエキスパートまで使える万能成分</strong>として評価されています。
           </p>
           <div className="grid sm:grid-cols-3 gap-3">
             {[
@@ -203,10 +203,10 @@ export default function NiacinamideGuidePage() {
               { icon: "🔀", title: "多悩みに対応", desc: "毛穴・美白・ニキビ跡・ハリなど複数悩みに同時アプローチ可能" },
               { icon: "🤝", title: "他成分との相性◎", desc: "レチノール・ペプチドなど多くの成分と組み合わせて使える" },
             ].map(({ icon, title, desc }) => (
-              <div key={title} className="bg-white rounded-xl p-3 border border-purple-100 text-center">
+              <div key={title} className="bg-white dark:bg-gray-800/60 rounded-xl p-3 border border-purple-100 dark:border-purple-900 text-center">
                 <span className="text-2xl">{icon}</span>
-                <p className="font-bold text-gray-800 text-xs mt-1">{title}</p>
-                <p className="text-gray-600 text-xs mt-1 leading-relaxed">{desc}</p>
+                <p className="font-bold text-gray-800 dark:text-gray-100 text-xs mt-1">{title}</p>
+                <p className="text-gray-600 dark:text-gray-300 text-xs mt-1 leading-relaxed">{desc}</p>
               </div>
             ))}
           </div>
@@ -218,7 +218,7 @@ export default function NiacinamideGuidePage() {
 
       {/* 効果一覧 */}
       <section className="space-y-4">
-        <h2 className="text-xl font-black text-gray-900">✨ ナイアシンアミドが持つ5つの美肌効果</h2>
+        <h2 className="text-xl font-black text-gray-900 dark:text-white">✨ ナイアシンアミドが持つ5つの美肌効果</h2>
         <div className="space-y-3">
           {EFFECTS.map(({ icon, title, detail, color }) => (
             <div
@@ -228,9 +228,9 @@ export default function NiacinamideGuidePage() {
             >
               <div className="flex items-center gap-3">
                 <span className="text-2xl">{icon}</span>
-                <h3 className="font-black text-gray-900 text-base">{title}</h3>
+                <h3 className="font-black text-gray-900 dark:text-white text-base">{title}</h3>
               </div>
-              <p className="text-sm text-gray-600 leading-relaxed">{detail}</p>
+              <p className="text-sm text-gray-600 dark:text-gray-300 leading-relaxed">{detail}</p>
             </div>
           ))}
         </div>
@@ -238,7 +238,7 @@ export default function NiacinamideGuidePage() {
 
       {/* 推奨濃度 */}
       <section className="space-y-4">
-        <h2 className="text-xl font-black text-gray-900">📊 推奨濃度（5〜10%）と選び方のポイント</h2>
+        <h2 className="text-xl font-black text-gray-900 dark:text-white">📊 推奨濃度（5〜10%）と選び方のポイント</h2>
         <div className="space-y-3">
           {[
             { range: "2〜5%", label: "入門・保湿・バリア強化", color: "#10b981", desc: "初めて使う方や敏感肌に。バリア機能改善・保湿効果を実感しやすい。刺激がほぼなく日常使いに最適。" },
@@ -259,7 +259,7 @@ export default function NiacinamideGuidePage() {
                   {label}
                 </span>
               </div>
-              <p className="text-sm text-gray-600 leading-relaxed">{desc}</p>
+              <p className="text-sm text-gray-600 dark:text-gray-300 leading-relaxed">{desc}</p>
             </div>
           ))}
         </div>
@@ -267,7 +267,7 @@ export default function NiacinamideGuidePage() {
 
       {/* 他成分との使い分け */}
       <section className="space-y-4">
-        <h2 className="text-xl font-black text-gray-900">🔀 レチノール・ビタミンCとの使い分け・相性ガイド</h2>
+        <h2 className="text-xl font-black text-gray-900 dark:text-white">🔀 レチノール・ビタミンCとの使い分け・相性ガイド</h2>
         <div className="space-y-3">
           {COMBINATIONS.map(({ ingredient, icon, timing, note, compatible, color }) => (
             <div
@@ -277,7 +277,7 @@ export default function NiacinamideGuidePage() {
             >
               <div className="flex items-center gap-3 flex-wrap">
                 <span className="text-xl">{icon}</span>
-                <span className="font-black text-gray-900">ナイアシンアミド × {ingredient}</span>
+                <span className="font-black text-gray-900 dark:text-white">ナイアシンアミド × {ingredient}</span>
                 <span
                   className="text-xs font-bold px-2 py-0.5 rounded-full"
                   style={{
@@ -289,8 +289,8 @@ export default function NiacinamideGuidePage() {
                   {compatible ? "✓ 併用可" : "△ 要注意"}
                 </span>
               </div>
-              <p className="text-xs font-bold text-gray-700">タイミング：{timing}</p>
-              <p className="text-sm text-gray-600 leading-relaxed">{note}</p>
+              <p className="text-xs font-bold text-gray-700 dark:text-gray-300">タイミング：{timing}</p>
+              <p className="text-sm text-gray-600 dark:text-gray-300 leading-relaxed">{note}</p>
             </div>
           ))}
         </div>
@@ -298,24 +298,24 @@ export default function NiacinamideGuidePage() {
 
       {/* スキンケアの順番 */}
       <section className="space-y-4">
-        <h2 className="text-xl font-black text-gray-900">📋 ナイアシンアミドを使ったスキンケアの順番</h2>
-        <div className="bg-gray-50 border border-gray-200 rounded-2xl p-5">
+        <h2 className="text-xl font-black text-gray-900 dark:text-white">📋 ナイアシンアミドを使ったスキンケアの順番</h2>
+        <div className="bg-gray-50 dark:bg-gray-900/40 border border-gray-200 dark:border-gray-700 rounded-2xl p-5">
           <div className="space-y-3">
             {[
               { step: "朝", items: ["洗顔 → 化粧水 → ビタミンC美容液（VC誘導体） → ナイアシンアミド美容液 → 乳液/クリーム → 日焼け止め"] },
               { step: "夜", items: ["クレンジング・洗顔 → 化粧水 → ナイアシンアミド美容液 → レチノール（週2〜3回） → 保湿クリーム"] },
             ].map(({ step, items }) => (
               <div key={step} className="flex gap-3">
-                <span className="text-xs font-black px-2 py-1 rounded bg-purple-100 text-purple-700 flex-shrink-0 h-fit">{step}</span>
+                <span className="text-xs font-black px-2 py-1 rounded bg-purple-100 dark:bg-purple-950/40 text-purple-700 dark:text-purple-300 flex-shrink-0 h-fit">{step}</span>
                 <div className="space-y-1">
                   {items.map((item) => (
-                    <p key={item} className="text-sm text-gray-700 leading-relaxed">{item}</p>
+                    <p key={item} className="text-sm text-gray-700 dark:text-gray-300 leading-relaxed">{item}</p>
                   ))}
                 </div>
               </div>
             ))}
           </div>
-          <p className="text-xs text-gray-600 mt-4">
+          <p className="text-xs text-gray-600 dark:text-gray-400 mt-4">
             ※ ナイアシンアミドは朝晩両方に使用OK。朝夜の使用で効果を最大化できます。
           </p>
         </div>
@@ -323,20 +323,20 @@ export default function NiacinamideGuidePage() {
 
       {/* FAQ */}
       <section className="space-y-4">
-        <h2 className="text-xl font-black text-gray-900">よくある質問</h2>
+        <h2 className="text-xl font-black text-gray-900 dark:text-white">よくある質問</h2>
         <div className="space-y-3">
           {FAQ.map(({ q, a }) => (
-            <div key={q} className="bg-gray-50 border border-gray-200 rounded-xl p-5">
-              <p className="font-bold text-gray-900 text-sm mb-2">Q. {q}</p>
-              <p className="text-gray-600 text-sm leading-relaxed">A. {a}</p>
+            <div key={q} className="bg-gray-50 dark:bg-gray-900/40 border border-gray-200 dark:border-gray-700 rounded-xl p-5">
+              <p className="font-bold text-gray-900 dark:text-white text-sm mb-2">Q. {q}</p>
+              <p className="text-gray-600 dark:text-gray-300 text-sm leading-relaxed">A. {a}</p>
             </div>
           ))}
         </div>
       </section>
 
       {/* 関連ガイドへ誘導 */}
-      <section className="bg-gradient-to-br from-purple-50 to-pink-50 border border-purple-200 rounded-2xl p-6 space-y-4">
-        <h2 className="font-black text-gray-900">関連ガイドもチェック</h2>
+      <section className="bg-gradient-to-br from-purple-50 to-pink-50 dark:from-purple-950/40 dark:to-pink-950/40 border border-purple-200 dark:border-purple-900 rounded-2xl p-6 space-y-4">
+        <h2 className="font-black text-gray-900 dark:text-white">関連ガイドもチェック</h2>
         <div className="flex flex-col sm:flex-row gap-3">
           <Link
             href="/retinol-guide"

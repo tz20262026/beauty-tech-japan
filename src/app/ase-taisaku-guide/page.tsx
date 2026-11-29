@@ -239,51 +239,51 @@ export default function AseTaisakuGuidePage() {
 
       {/* ヘッダー */}
       <section className="space-y-4">
-        <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full text-sm font-bold bg-sky-50 text-sky-600 border border-sky-200">
+        <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full text-sm font-bold bg-sky-50 dark:bg-sky-950/40 text-sky-600 dark:text-sky-300 border border-sky-200 dark:border-sky-900">
           💦 汗・ニオイ対策
         </div>
-        <h1 className="text-3xl sm:text-4xl font-black text-gray-900 leading-tight">
+        <h1 className="text-3xl sm:text-4xl font-black text-gray-900 dark:text-white leading-tight">
           汗・ニオイ対策 完全ガイド<br className="sm:hidden" />
-          <span className="text-sky-600">2026年版</span>
+          <span className="text-sky-600 dark:text-sky-300">2026年版</span>
         </h1>
-        <p className="text-gray-600 text-base leading-relaxed">
+        <p className="text-gray-600 dark:text-gray-300 text-base leading-relaxed">
           「制汗剤を塗っているのに効かない」——それ、選び方や塗るタイミングが原因かもしれません。制汗剤とデオドラントの違い、ロールオン・スティック・スプレー・クリームのタイプ別比較、「夜に塗る」が効果的といわれる理由、通勤・スポーツ・デートのシーン別対策まで、汗とニオイの悩みをこの1ページにまとめました。
         </p>
-        <p className="text-sm text-gray-600">公開日:2026年7月20日</p>
+        <p className="text-sm text-gray-600 dark:text-gray-300">公開日:2026年7月20日</p>
       </section>
 
       {/* 制汗剤とデオドラントの違い */}
       <section className="space-y-4">
-        <h2 className="text-xl font-black text-gray-900">🔍 制汗剤とデオドラントの違い（まずここから）</h2>
-        <p className="text-sm text-gray-600 leading-relaxed">
+        <h2 className="text-xl font-black text-gray-900 dark:text-white">🔍 制汗剤とデオドラントの違い（まずここから）</h2>
+        <p className="text-sm text-gray-600 dark:text-gray-300 leading-relaxed">
           同じ売り場に並んでいますが、この2つは役割がまったく違います。自分の悩みが「汗の量」なのか「ニオイ」なのかで、選ぶべき成分が変わります。
         </p>
         <div className="grid sm:grid-cols-2 gap-4">
-          <div className="rounded-2xl border border-sky-200 bg-sky-50/60 p-5 space-y-2">
+          <div className="rounded-2xl border border-sky-200 dark:border-sky-900 bg-sky-50 dark:bg-sky-950/40/60 p-5 space-y-2">
             <div className="text-3xl">💧</div>
-            <p className="font-black text-gray-900">制汗剤（アンチパースピラント）</p>
-            <p className="text-sm text-gray-700 leading-relaxed">
+            <p className="font-black text-gray-900 dark:text-white">制汗剤（アンチパースピラント）</p>
+            <p className="text-sm text-gray-700 dark:text-gray-300 leading-relaxed">
               <span className="font-bold">目的：汗そのものを抑える。</span>
               クロルヒドロキシアルミニウムなどの制汗成分が汗の出口に働きかけ、汗の量を抑えることを目指すアイテム。
             </p>
-            <p className="text-xs px-2 py-1 rounded-full font-bold inline-block bg-sky-100 text-sky-700">
+            <p className="text-xs px-2 py-1 rounded-full font-bold inline-block bg-sky-100 dark:bg-sky-900/40 text-sky-700 dark:text-sky-300">
               悩みが「汗の量・汗ジミ」の人向け
             </p>
           </div>
-          <div className="rounded-2xl border border-emerald-200 bg-emerald-50/60 p-5 space-y-2">
+          <div className="rounded-2xl border border-emerald-200 dark:border-emerald-900 bg-emerald-50 dark:bg-emerald-950/40/60 p-5 space-y-2">
             <div className="text-3xl">🌿</div>
-            <p className="font-black text-gray-900">デオドラント</p>
-            <p className="text-sm text-gray-700 leading-relaxed">
+            <p className="font-black text-gray-900 dark:text-white">デオドラント</p>
+            <p className="text-sm text-gray-700 dark:text-gray-300 leading-relaxed">
               <span className="font-bold">目的：ニオイを防ぐ。</span>
               ニオイの原因は汗ではなく、汗や皮脂を分解する皮膚の常在菌。殺菌成分・消臭成分でニオイの発生を抑えることを目指すアイテム。
             </p>
-            <p className="text-xs px-2 py-1 rounded-full font-bold inline-block bg-emerald-100 text-emerald-700">
+            <p className="text-xs px-2 py-1 rounded-full font-bold inline-block bg-emerald-100 dark:bg-emerald-900/40 text-emerald-700 dark:text-emerald-300">
               悩みが「ニオイ」の人向け
             </p>
           </div>
         </div>
-        <div className="bg-gray-50 border border-gray-200 rounded-xl p-4">
-          <p className="text-sm text-gray-700 leading-relaxed">
+        <div className="bg-gray-50 dark:bg-gray-900/40 border border-gray-200 dark:border-gray-700 rounded-xl p-4">
+          <p className="text-sm text-gray-700 dark:text-gray-300 leading-relaxed">
             💡 市販品の多くは両方の機能を兼ねた「制汗デオドラント」。パッケージの成分表示で<span className="font-bold">制汗成分と殺菌成分のどちらが推されているか</span>を見ると、自分の悩みに合う1本を選びやすくなります。
           </p>
         </div>
@@ -291,7 +291,7 @@ export default function AseTaisakuGuidePage() {
 
       {/* タイプ別比較 */}
       <section className="space-y-6">
-        <h2 className="text-xl font-black text-gray-900">🧴 タイプ別の特徴比較（ロールオン・スティック・スプレー・クリーム）</h2>
+        <h2 className="text-xl font-black text-gray-900 dark:text-white">🧴 タイプ別の特徴比較（ロールオン・スティック・スプレー・クリーム）</h2>
         {ITEM_TYPES.map((t) => (
           <div
             key={t.name}
@@ -300,14 +300,14 @@ export default function AseTaisakuGuidePage() {
           >
             <div className="flex items-center gap-3">
               <span className="text-3xl">{t.icon}</span>
-              <h3 className="text-xl font-black text-gray-900">{t.name}</h3>
+              <h3 className="text-xl font-black text-gray-900 dark:text-white">{t.name}</h3>
             </div>
-            <p className="text-sm text-gray-700 leading-relaxed">{t.feature}</p>
+            <p className="text-sm text-gray-700 dark:text-gray-300 leading-relaxed">{t.feature}</p>
             <div>
-              <p className="text-sm font-bold text-gray-700 mb-2">強み</p>
+              <p className="text-sm font-bold text-gray-700 dark:text-gray-300 mb-2">強み</p>
               <ul className="space-y-2">
                 {t.strengths.map((s) => (
-                  <li key={s} className="flex items-start gap-2 text-sm text-gray-700">
+                  <li key={s} className="flex items-start gap-2 text-sm text-gray-700 dark:text-gray-300">
                     <span className="font-bold flex-shrink-0 mt-0.5" style={{ color: t.color }}>→</span>
                     {s}
                   </li>
@@ -315,13 +315,13 @@ export default function AseTaisakuGuidePage() {
               </ul>
             </div>
             <div className="grid sm:grid-cols-2 gap-3">
-              <div className="bg-white rounded-xl p-3 border border-gray-100">
-                <p className="text-xs font-bold text-gray-600 mb-1">弱み・注意点</p>
-                <p className="text-sm text-gray-600 leading-relaxed">{t.weakness}</p>
+              <div className="bg-white dark:bg-gray-800/60 rounded-xl p-3 border border-gray-100 dark:border-gray-700">
+                <p className="text-xs font-bold text-gray-600 dark:text-gray-300 mb-1">弱み・注意点</p>
+                <p className="text-sm text-gray-600 dark:text-gray-300 leading-relaxed">{t.weakness}</p>
               </div>
-              <div className="bg-white rounded-xl p-3 border border-gray-100">
+              <div className="bg-white dark:bg-gray-800/60 rounded-xl p-3 border border-gray-100 dark:border-gray-700">
                 <p className="text-xs font-bold mb-1" style={{ color: t.color }}>こんな人におすすめ</p>
-                <p className="text-sm text-gray-600 leading-relaxed">{t.bestFor}</p>
+                <p className="text-sm text-gray-600 dark:text-gray-300 leading-relaxed">{t.bestFor}</p>
               </div>
             </div>
           </div>
@@ -333,13 +333,13 @@ export default function AseTaisakuGuidePage() {
 
       {/* 正しい使い方 */}
       <section className="space-y-5">
-        <h2 className="text-xl font-black text-gray-900">🌙 制汗剤の正しい使い方（「夜に塗る」が新常識）</h2>
-        <p className="text-sm text-gray-600 leading-relaxed">
+        <h2 className="text-xl font-black text-gray-900 dark:text-white">🌙 制汗剤の正しい使い方（「夜に塗る」が新常識）</h2>
+        <p className="text-sm text-gray-600 dark:text-gray-300 leading-relaxed">
           じつは制汗剤は「朝、出かける前に塗るもの」とは限りません。効果を実感しやすいのは夜のケア。理由と手順を5つのポイントで解説します。
         </p>
         <div className="space-y-3">
           {USAGE_TIPS.map((s) => (
-            <div key={s.step} className="flex gap-4 p-4 rounded-2xl bg-indigo-50 border border-indigo-100">
+            <div key={s.step} className="flex gap-4 p-4 rounded-2xl bg-indigo-50 dark:bg-indigo-950/40 border border-indigo-100 dark:border-indigo-900">
               <div className="flex flex-col items-center gap-1 flex-shrink-0">
                 <div className="w-8 h-8 rounded-full bg-indigo-500 text-white flex items-center justify-center font-black text-sm">
                   {s.step}
@@ -347,8 +347,8 @@ export default function AseTaisakuGuidePage() {
                 <span className="text-lg">{s.icon}</span>
               </div>
               <div>
-                <div className="font-black text-gray-900 mb-1">{s.name}</div>
-                <p className="text-sm text-gray-600 leading-relaxed">{s.point}</p>
+                <div className="font-black text-gray-900 dark:text-white mb-1">{s.name}</div>
+                <p className="text-sm text-gray-600 dark:text-gray-300 leading-relaxed">{s.point}</p>
               </div>
             </div>
           ))}
@@ -357,7 +357,7 @@ export default function AseTaisakuGuidePage() {
 
       {/* シーン別対策 */}
       <section className="space-y-5">
-        <h2 className="text-xl font-black text-gray-900">🎯 シーン別の汗・ニオイ対策</h2>
+        <h2 className="text-xl font-black text-gray-900 dark:text-white">🎯 シーン別の汗・ニオイ対策</h2>
         <div className="space-y-4">
           {SCENES.map((s) => (
             <div
@@ -367,11 +367,11 @@ export default function AseTaisakuGuidePage() {
             >
               <div className="flex items-center gap-3">
                 <span className="text-2xl">{s.icon}</span>
-                <h3 className="text-lg font-black text-gray-900">{s.scene}</h3>
+                <h3 className="text-lg font-black text-gray-900 dark:text-white">{s.scene}</h3>
               </div>
               <ul className="space-y-2">
                 {s.tips.map((t) => (
-                  <li key={t} className="flex items-start gap-2 text-sm text-gray-700">
+                  <li key={t} className="flex items-start gap-2 text-sm text-gray-700 dark:text-gray-300">
                     <span className="font-bold flex-shrink-0 mt-0.5" style={{ color: s.color }}>→</span>
                     {t}
                   </li>
@@ -384,15 +384,15 @@ export default function AseTaisakuGuidePage() {
 
       {/* 服の汗ジミ対策 */}
       <section className="space-y-4">
-        <h2 className="text-xl font-black text-gray-900">👕 服の汗ジミ・黄ばみ対策</h2>
-        <p className="text-sm text-gray-600 leading-relaxed">
+        <h2 className="text-xl font-black text-gray-900 dark:text-white">👕 服の汗ジミ・黄ばみ対策</h2>
+        <p className="text-sm text-gray-600 dark:text-gray-300 leading-relaxed">
           肌のケアと同じくらい大事なのが「服側の対策」。汗ジミの見え方は服の色と素材でほぼ決まります。
         </p>
-        <div className="bg-sky-50 border border-sky-100 rounded-2xl p-5">
+        <div className="bg-sky-50 dark:bg-sky-950/40 border border-sky-100 dark:border-sky-900 rounded-2xl p-5">
           <ul className="space-y-2">
             {SWEAT_STAIN_TIPS.map((t) => (
-              <li key={t} className="flex items-start gap-2 text-sm text-gray-700">
-                <span className="font-bold flex-shrink-0 mt-0.5 text-sky-500">✓</span>
+              <li key={t} className="flex items-start gap-2 text-sm text-gray-700 dark:text-gray-300">
+                <span className="font-bold flex-shrink-0 mt-0.5 text-sky-500 dark:text-sky-400">✓</span>
                 {t}
               </li>
             ))}
@@ -402,20 +402,20 @@ export default function AseTaisakuGuidePage() {
 
       {/* FAQ */}
       <section className="space-y-4">
-        <h2 className="text-xl font-black text-gray-900">よくある質問</h2>
+        <h2 className="text-xl font-black text-gray-900 dark:text-white">よくある質問</h2>
         <div className="space-y-3">
           {FAQ.map(({ q, a }) => (
-            <div key={q} className="bg-gray-50 border border-gray-200 rounded-xl p-5">
-              <p className="font-bold text-gray-900 text-sm mb-2">Q. {q}</p>
-              <p className="text-gray-600 text-sm leading-relaxed">A. {a}</p>
+            <div key={q} className="bg-gray-50 dark:bg-gray-900/40 border border-gray-200 dark:border-gray-700 rounded-xl p-5">
+              <p className="font-bold text-gray-900 dark:text-white text-sm mb-2">Q. {q}</p>
+              <p className="text-gray-600 dark:text-gray-300 text-sm leading-relaxed">A. {a}</p>
             </div>
           ))}
         </div>
       </section>
 
       {/* 関連ガイドへ誘導 */}
-      <section className="bg-gradient-to-br from-sky-50 to-emerald-50 border border-sky-200 rounded-2xl p-6 space-y-4">
-        <h2 className="font-black text-gray-900">関連ガイドもチェック</h2>
+      <section className="bg-gradient-to-br from-sky-50 to-emerald-50 dark:from-sky-950/30 dark:to-emerald-950/30 border border-sky-200 dark:border-sky-900 rounded-2xl p-6 space-y-4">
+        <h2 className="font-black text-gray-900 dark:text-white">関連ガイドもチェック</h2>
         <div className="flex flex-col sm:flex-row gap-3 flex-wrap">
           <Link
             href="/summer-makeup-guide"

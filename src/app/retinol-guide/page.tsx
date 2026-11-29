@@ -166,20 +166,20 @@ export default function RetinolGuidePage() {
 
       {/* ヘッダー */}
       <section className="space-y-4">
-        <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full text-sm font-bold bg-amber-50 text-amber-600 border border-amber-200">
+        <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full text-sm font-bold bg-amber-50 dark:bg-amber-950/40 text-amber-600 dark:text-amber-300 border border-amber-200 dark:border-amber-900">
           🔬 レチノール完全ガイド
         </div>
-        <h1 className="text-3xl sm:text-4xl font-black text-gray-900 leading-tight">
+        <h1 className="text-3xl sm:text-4xl font-black text-gray-900 dark:text-white leading-tight">
           レチノール美容液の<br className="sm:hidden" />
-          <span className="text-amber-500">選び方・効果・副作用</span>
-          <span className="block text-lg text-gray-600 mt-1 font-bold">完全ガイド2026年【皮膚科医監修】</span>
+          <span className="text-amber-500 dark:text-amber-300">選び方・効果・副作用</span>
+          <span className="block text-lg text-gray-600 dark:text-gray-300 mt-1 font-bold">完全ガイド2026年【皮膚科医監修】</span>
         </h1>
-        <p className="text-gray-600 text-base leading-relaxed">
+        <p className="text-gray-600 dark:text-gray-300 text-base leading-relaxed">
           スキンケア成分の中でも最も科学的根拠のある「レチノール」。シワ・毛穴・美白への効果から、A反応（副作用）の対処法、初心者向けの濃度選び・ステップアップ方法まで完全解説します。
         </p>
         <div className="flex flex-wrap gap-2">
           {["シワ改善", "毛穴ケア", "ターンオーバー正常化", "ニキビ跡", "たるみ予防"].map((tag) => (
-            <span key={tag} className="text-xs px-3 py-1 rounded-full bg-amber-50 text-amber-700 border border-amber-200 font-bold">
+            <span key={tag} className="text-xs px-3 py-1 rounded-full bg-amber-50 dark:bg-amber-950/40 text-amber-700 dark:text-amber-300 border border-amber-200 dark:border-amber-900 font-bold">
               #{tag}
             </span>
           ))}
@@ -188,7 +188,7 @@ export default function RetinolGuidePage() {
 
       {/* 動画で見る:よくある3つの失敗 */}
       <section className="space-y-3">
-        <h2 className="text-xl font-black text-gray-900">🎬 動画で見る｜レチノールでよくある3つの失敗</h2>
+        <h2 className="text-xl font-black text-gray-900 dark:text-white">🎬 動画で見る｜レチノールでよくある3つの失敗</h2>
         <div className="rounded-2xl overflow-hidden border border-amber-200 bg-black max-w-xs mx-auto">
           <video
             controls
@@ -204,10 +204,10 @@ export default function RetinolGuidePage() {
 
       {/* レチノールとは */}
       <section className="space-y-4">
-        <h2 className="text-xl font-black text-gray-900">🧬 レチノールとは？作用のメカニズム</h2>
-        <div className="bg-amber-50 border border-amber-200 rounded-2xl p-5 space-y-3">
-          <p className="text-gray-700 text-sm leading-relaxed">
-            レチノールはビタミンAの誘導体で、皮膚科学において<strong className="text-amber-600">「シワ改善に最も科学的エビデンスがある外用成分」</strong>として知られています。肌に塗布すると、体内でレチノイン酸（活性型ビタミンA）に変換され、以下の作用をもたらします。
+        <h2 className="text-xl font-black text-gray-900 dark:text-white">🧬 レチノールとは？作用のメカニズム</h2>
+        <div className="bg-amber-50 dark:bg-amber-950/40 border border-amber-200 dark:border-amber-900 rounded-2xl p-5 space-y-3">
+          <p className="text-gray-700 dark:text-gray-300 text-sm leading-relaxed">
+            レチノールはビタミンAの誘導体で、皮膚科学において<strong className="text-amber-600 dark:text-amber-300">「シワ改善に最も科学的エビデンスがある外用成分」</strong>として知られています。肌に塗布すると、体内でレチノイン酸（活性型ビタミンA）に変換され、以下の作用をもたらします。
           </p>
           <div className="grid sm:grid-cols-3 gap-3 mt-3">
             {[
@@ -215,10 +215,10 @@ export default function RetinolGuidePage() {
               { icon: "🧱", title: "コラーゲン産生促進", desc: "真皮のコラーゲン・エラスチン合成を増やしシワ・ハリを改善" },
               { icon: "🔍", title: "毛穴・皮脂の正常化", desc: "過剰な皮脂分泌を抑制し、毛穴の開き・詰まりを改善" },
             ].map(({ icon, title, desc }) => (
-              <div key={title} className="bg-white rounded-xl p-3 border border-amber-100 text-center">
+              <div key={title} className="bg-white dark:bg-gray-800/60 rounded-xl p-3 border border-amber-100 dark:border-amber-900 text-center">
                 <span className="text-2xl">{icon}</span>
-                <p className="font-bold text-gray-800 text-xs mt-1">{title}</p>
-                <p className="text-gray-600 text-xs mt-1 leading-relaxed">{desc}</p>
+                <p className="font-bold text-gray-800 dark:text-gray-100 text-xs mt-1">{title}</p>
+                <p className="text-gray-600 dark:text-gray-300 text-xs mt-1 leading-relaxed">{desc}</p>
               </div>
             ))}
           </div>
@@ -230,8 +230,8 @@ export default function RetinolGuidePage() {
 
       {/* 濃度の選び方 */}
       <section className="space-y-4">
-        <h2 className="text-xl font-black text-gray-900">📊 レチノール濃度の選び方｜初心者は0.1%から</h2>
-        <p className="text-gray-600 text-sm leading-relaxed">
+        <h2 className="text-xl font-black text-gray-900 dark:text-white">📊 レチノール濃度の選び方｜初心者は0.1%から</h2>
+        <p className="text-gray-600 dark:text-gray-300 text-sm leading-relaxed">
           レチノールは濃度が高いほど効果が高い一方で、副作用（A反応）も出やすくなります。自分の肌状態・使用経験に合わせて選ぶことが重要です。
         </p>
         <div className="space-y-3">
@@ -250,14 +250,14 @@ export default function RetinolGuidePage() {
                 </span>
                 <span className="font-black text-lg" style={{ color }}>{range}</span>
               </div>
-              <p className="text-sm font-bold text-gray-700">対象：{target}</p>
-              <p className="text-sm text-gray-600 leading-relaxed">{note}</p>
+              <p className="text-sm font-bold text-gray-700 dark:text-gray-300">対象：{target}</p>
+              <p className="text-sm text-gray-600 dark:text-gray-300 leading-relaxed">{note}</p>
             </div>
           ))}
         </div>
-        <div className="bg-blue-50 border border-blue-200 rounded-xl p-4">
-          <p className="text-sm text-blue-800 font-bold">💡 初心者へのアドバイス</p>
-          <p className="text-sm text-blue-700 mt-1 leading-relaxed">
+        <div className="bg-blue-50 dark:bg-blue-950/40 border border-blue-200 dark:border-blue-900 rounded-xl p-4">
+          <p className="text-sm text-blue-800 dark:text-blue-300 font-bold">💡 初心者へのアドバイス</p>
+          <p className="text-sm text-blue-700 dark:text-blue-300 mt-1 leading-relaxed">
             最初は必ず0.1%以下の低濃度から始めてください。レチノールは「慣れ」が最も重要。焦って高濃度にすると肌バリアが壊れてかえって悪化します。
           </p>
         </div>
@@ -265,10 +265,10 @@ export default function RetinolGuidePage() {
 
       {/* ステップアップ方法 */}
       <section className="space-y-4">
-        <h2 className="text-xl font-black text-gray-900">🪜 使い方・ステップアップの正しい順序</h2>
+        <h2 className="text-xl font-black text-gray-900 dark:text-white">🪜 使い方・ステップアップの正しい順序</h2>
         <div className="space-y-3">
           {STEP_UP.map(({ step, title, desc, duration, color }) => (
-            <div key={step} className="flex gap-4 p-4 rounded-2xl border border-gray-200 bg-white">
+            <div key={step} className="flex gap-4 p-4 rounded-2xl border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-800/60">
               <div
                 className="w-10 h-10 rounded-full flex items-center justify-center font-black text-white text-sm flex-shrink-0"
                 style={{ background: color }}
@@ -277,7 +277,7 @@ export default function RetinolGuidePage() {
               </div>
               <div className="flex-1 space-y-1">
                 <div className="flex items-center gap-2 flex-wrap">
-                  <p className="font-bold text-gray-900 text-sm">{title}</p>
+                  <p className="font-bold text-gray-900 dark:text-white text-sm">{title}</p>
                   <span
                     className="text-xs px-2 py-0.5 rounded-full font-bold"
                     style={{ background: `${color}15`, color }}
@@ -285,7 +285,7 @@ export default function RetinolGuidePage() {
                     {duration}
                   </span>
                 </div>
-                <p className="text-sm text-gray-600 leading-relaxed">{desc}</p>
+                <p className="text-sm text-gray-600 dark:text-gray-300 leading-relaxed">{desc}</p>
               </div>
             </div>
           ))}
@@ -294,9 +294,9 @@ export default function RetinolGuidePage() {
 
       {/* A反応（副作用）の対処法 */}
       <section className="space-y-4">
-        <h2 className="text-xl font-black text-gray-900">⚠️ A反応（副作用）の症状と対処法</h2>
-        <div className="bg-red-50 border border-red-200 rounded-2xl p-5 space-y-4">
-          <p className="text-sm text-gray-700 leading-relaxed">
+        <h2 className="text-xl font-black text-gray-900 dark:text-white">⚠️ A反応（副作用）の症状と対処法</h2>
+        <div className="bg-red-50 dark:bg-red-950/40 border border-red-200 dark:border-red-900 rounded-2xl p-5 space-y-4">
+          <p className="text-sm text-gray-700 dark:text-gray-300 leading-relaxed">
             レチノール使用初期に起こる「レチノイド反応（A反応）」は、ターンオーバーが急激に活性化されることで起こる一過性の反応です。適切に対処すれば乗り越えられます。
           </p>
           <div className="grid sm:grid-cols-2 gap-3">
@@ -311,12 +311,12 @@ export default function RetinolGuidePage() {
                 ],
               },
             ].map(({ title, items }) => (
-              <div key={title} className="bg-white rounded-xl p-4 border border-red-100">
-                <p className="font-bold text-gray-800 text-xs mb-2">{title}</p>
+              <div key={title} className="bg-white dark:bg-gray-800/60 rounded-xl p-4 border border-red-100 dark:border-red-900">
+                <p className="font-bold text-gray-800 dark:text-gray-100 text-xs mb-2">{title}</p>
                 <ul className="space-y-1">
                   {items.map((item) => (
-                    <li key={item} className="text-xs text-gray-600 flex items-start gap-1.5">
-                      <span className="text-red-400 mt-0.5 flex-shrink-0">•</span>
+                    <li key={item} className="text-xs text-gray-600 dark:text-gray-300 flex items-start gap-1.5">
+                      <span className="text-red-400 dark:text-red-400 mt-0.5 flex-shrink-0">•</span>
                       {item}
                     </li>
                   ))}
@@ -327,7 +327,7 @@ export default function RetinolGuidePage() {
         </div>
 
         {/* 選び方のポイント */}
-        <h2 className="text-xl font-black text-gray-900 pt-4">✅ レチノール美容液の選び方チェックリスト</h2>
+        <h2 className="text-xl font-black text-gray-900 dark:text-white pt-4">✅ レチノール美容液の選び方チェックリスト</h2>
         <div className="space-y-2">
           {[
             { point: "濃度が明記されている製品を選ぶ", detail: "「レチノール配合」だけでは濃度が不明。0.1%・0.3%などと明記された製品を選ぶ。" },
@@ -335,11 +335,11 @@ export default function RetinolGuidePage() {
             { point: "保湿成分（セラミド・ペプチド）が同時配合されているか", detail: "刺激を和らげる成分が一緒に入っているほうが初心者には使いやすい。" },
             { point: "フレグランス（香料）フリーを優先する", detail: "レチノールで敏感になった肌に香料は追加刺激になる。無香料を選ぶのがベター。" },
           ].map(({ point, detail }) => (
-            <div key={point} className="flex gap-3 p-4 bg-green-50 border border-green-200 rounded-xl">
-              <span className="text-green-500 font-black flex-shrink-0">✓</span>
+            <div key={point} className="flex gap-3 p-4 bg-green-50 dark:bg-green-950/40 border border-green-200 dark:border-green-900 rounded-xl">
+              <span className="text-green-500 dark:text-green-400 font-black flex-shrink-0">✓</span>
               <div>
-                <p className="font-bold text-gray-800 text-sm">{point}</p>
-                <p className="text-xs text-gray-600 mt-0.5 leading-relaxed">{detail}</p>
+                <p className="font-bold text-gray-800 dark:text-gray-100 text-sm">{point}</p>
+                <p className="text-xs text-gray-600 dark:text-gray-300 mt-0.5 leading-relaxed">{detail}</p>
               </div>
             </div>
           ))}
@@ -348,20 +348,20 @@ export default function RetinolGuidePage() {
 
       {/* FAQ */}
       <section className="space-y-4">
-        <h2 className="text-xl font-black text-gray-900">よくある質問</h2>
+        <h2 className="text-xl font-black text-gray-900 dark:text-white">よくある質問</h2>
         <div className="space-y-3">
           {FAQ.map(({ q, a }) => (
-            <div key={q} className="bg-gray-50 border border-gray-200 rounded-xl p-5">
-              <p className="font-bold text-gray-900 text-sm mb-2">Q. {q}</p>
-              <p className="text-gray-600 text-sm leading-relaxed">A. {a}</p>
+            <div key={q} className="bg-gray-50 dark:bg-gray-900/40 border border-gray-200 dark:border-gray-700 rounded-xl p-5">
+              <p className="font-bold text-gray-900 dark:text-white text-sm mb-2">Q. {q}</p>
+              <p className="text-gray-600 dark:text-gray-300 text-sm leading-relaxed">A. {a}</p>
             </div>
           ))}
         </div>
       </section>
 
       {/* 関連ガイドへ誘導 */}
-      <section className="bg-gradient-to-br from-amber-50 to-orange-50 border border-amber-200 rounded-2xl p-6 space-y-4">
-        <h2 className="font-black text-gray-900">関連ガイドもチェック</h2>
+      <section className="bg-gradient-to-br from-amber-50 to-orange-50 dark:from-amber-950/40 dark:to-orange-950/40 border border-amber-200 dark:border-amber-900 rounded-2xl p-6 space-y-4">
+        <h2 className="font-black text-gray-900 dark:text-white">関連ガイドもチェック</h2>
         <div className="flex flex-col sm:flex-row gap-3">
           <Link
             href="/niacinamide-guide"

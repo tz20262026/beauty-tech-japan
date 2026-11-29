@@ -139,22 +139,22 @@ export default function WhiteningGuidePage() {
 
         {/* ヘッダー */}
         <section className="space-y-4">
-          <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full text-sm font-bold bg-yellow-50 text-yellow-600 border border-yellow-200">
+          <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full text-sm font-bold bg-yellow-50 text-yellow-600 border border-yellow-200 dark:bg-yellow-950/40 dark:text-yellow-300 dark:border-yellow-900">
             🍋 美白ガイド
           </div>
-          <h1 className="text-3xl sm:text-4xl font-black text-gray-900 leading-tight">
+          <h1 className="text-3xl sm:text-4xl font-black text-gray-900 dark:text-white leading-tight">
             美白ケア完全ガイド<br className="sm:hidden" />
             <span className="text-yellow-500">シミ・くすみ対策</span>
-            <span className="text-lg ml-2 text-gray-600">2026年版</span>
+            <span className="text-lg ml-2 text-gray-600 dark:text-gray-300">2026年版</span>
           </h1>
-          <p className="text-gray-600 text-base leading-relaxed">
+          <p className="text-gray-600 dark:text-gray-300 text-base leading-relaxed">
             シミ・くすみの根本原因であるメラニン生成を抑制する美白成分を徹底解説。ビタミンC・アルブチン・トラネキサム酸・ナイアシンアミドの選び方・使い方・朝夜ルーティンまで、2026年最新情報をお届けします。
           </p>
         </section>
 
         {/* 美白成分カード */}
         <section className="space-y-5">
-          <h2 className="text-xl font-black text-gray-900">✨ 美白有効成分 完全解説（5成分）</h2>
+          <h2 className="text-xl font-black text-gray-900 dark:text-white">✨ 美白有効成分 完全解説（5成分）</h2>
           <div className="space-y-4">
             {WHITENING_INGREDIENTS.map((ing) => (
               <div
@@ -170,20 +170,20 @@ export default function WhiteningGuidePage() {
                 </div>
                 <div className="grid sm:grid-cols-2 gap-3 text-sm">
                   <div>
-                    <p className="font-bold text-gray-700 mb-1">効果</p>
-                    <p className="text-gray-600 leading-relaxed">{ing.effect}</p>
+                    <p className="font-bold text-gray-700 dark:text-gray-300 mb-1">効果</p>
+                    <p className="text-gray-600 dark:text-gray-300 leading-relaxed">{ing.effect}</p>
                   </div>
                   <div>
-                    <p className="font-bold text-gray-700 mb-1">推奨濃度</p>
-                    <p className="text-gray-600 leading-relaxed">{ing.concentration}</p>
+                    <p className="font-bold text-gray-700 dark:text-gray-300 mb-1">推奨濃度</p>
+                    <p className="text-gray-600 dark:text-gray-300 leading-relaxed">{ing.concentration}</p>
                   </div>
                   <div>
-                    <p className="font-bold text-gray-700 mb-1">使い方</p>
-                    <p className="text-gray-600 leading-relaxed">{ing.usage}</p>
+                    <p className="font-bold text-gray-700 dark:text-gray-300 mb-1">使い方</p>
+                    <p className="text-gray-600 dark:text-gray-300 leading-relaxed">{ing.usage}</p>
                   </div>
                   <div>
-                    <p className="font-bold text-gray-700 mb-1">相性の良い成分</p>
-                    <p className="text-gray-600 leading-relaxed">{ing.synergy}</p>
+                    <p className="font-bold text-gray-700 dark:text-gray-300 mb-1">相性の良い成分</p>
+                    <p className="text-gray-600 dark:text-gray-300 leading-relaxed">{ing.synergy}</p>
                   </div>
                 </div>
                 <div
@@ -202,10 +202,10 @@ export default function WhiteningGuidePage() {
 
         {/* 朝ルーティン */}
         <section className="space-y-5">
-          <h2 className="text-xl font-black text-gray-900">☀️ 朝の美白ルーティン（5ステップ）</h2>
+          <h2 className="text-xl font-black text-gray-900 dark:text-white">☀️ 朝の美白ルーティン（5ステップ）</h2>
           <div className="space-y-3">
             {MORNING_ROUTINE.map((s) => (
-              <div key={s.step} className="flex gap-4 p-4 rounded-2xl bg-yellow-50 border border-yellow-100">
+              <div key={s.step} className="flex gap-4 p-4 rounded-2xl bg-yellow-50 border border-yellow-100 dark:bg-yellow-950/40 dark:border-yellow-900">
                 <div className="flex flex-col items-center gap-1 flex-shrink-0">
                   <div className="w-8 h-8 rounded-full bg-yellow-500 text-white flex items-center justify-center font-black text-sm">
                     {s.step}
@@ -213,14 +213,14 @@ export default function WhiteningGuidePage() {
                   <span className="text-lg">{s.icon}</span>
                 </div>
                 <div>
-                  <p className="font-black text-gray-900 mb-1">{s.name}</p>
-                  <p className="text-sm text-gray-600 leading-relaxed">{s.point}</p>
+                  <p className="font-black text-gray-900 dark:text-white mb-1">{s.name}</p>
+                  <p className="text-sm text-gray-600 dark:text-gray-300 leading-relaxed">{s.point}</p>
                 </div>
               </div>
             ))}
           </div>
-          <div className="bg-yellow-50 border border-yellow-200 rounded-xl p-4">
-            <p className="text-sm text-yellow-700 font-bold">
+          <div className="bg-yellow-50 border border-yellow-200 rounded-xl p-4 dark:bg-yellow-950/40 dark:border-yellow-900">
+            <p className="text-sm text-yellow-700 dark:text-yellow-300 font-bold">
               💡 朝の美白ケアのポイント：ビタミンC＋日焼け止めのコンビが最強。日焼け止めを忘れると美白効果が大幅に低下します。
             </p>
           </div>
@@ -228,10 +228,10 @@ export default function WhiteningGuidePage() {
 
         {/* 夜ルーティン */}
         <section className="space-y-5">
-          <h2 className="text-xl font-black text-gray-900">🌙 夜の美白ルーティン（4ステップ）</h2>
+          <h2 className="text-xl font-black text-gray-900 dark:text-white">🌙 夜の美白ルーティン（4ステップ）</h2>
           <div className="space-y-3">
             {NIGHT_ROUTINE.map((s) => (
-              <div key={s.step} className="flex gap-4 p-4 rounded-2xl bg-purple-50 border border-purple-100">
+              <div key={s.step} className="flex gap-4 p-4 rounded-2xl bg-purple-50 border border-purple-100 dark:bg-purple-950/40 dark:border-purple-900">
                 <div className="flex flex-col items-center gap-1 flex-shrink-0">
                   <div className="w-8 h-8 rounded-full bg-purple-500 text-white flex items-center justify-center font-black text-sm">
                     {s.step}
@@ -239,14 +239,14 @@ export default function WhiteningGuidePage() {
                   <span className="text-lg">{s.icon}</span>
                 </div>
                 <div>
-                  <p className="font-black text-gray-900 mb-1">{s.name}</p>
-                  <p className="text-sm text-gray-600 leading-relaxed">{s.point}</p>
+                  <p className="font-black text-gray-900 dark:text-white mb-1">{s.name}</p>
+                  <p className="text-sm text-gray-600 dark:text-gray-300 leading-relaxed">{s.point}</p>
                 </div>
               </div>
             ))}
           </div>
-          <div className="bg-purple-50 border border-purple-200 rounded-xl p-4">
-            <p className="text-sm text-purple-700 font-bold">
+          <div className="bg-purple-50 border border-purple-200 rounded-xl p-4 dark:bg-purple-950/40 dark:border-purple-900">
+            <p className="text-sm text-purple-700 dark:text-purple-300 font-bold">
               💡 夜は肌の修復タイム。トラネキサム酸・コウジ酸など刺激の少ない美白成分を夜にたっぷり使うことで、睡眠中に美白効果を高めます。
             </p>
           </div>
@@ -254,43 +254,43 @@ export default function WhiteningGuidePage() {
 
         {/* FAQ */}
         <section className="space-y-4">
-          <h2 className="text-xl font-black text-gray-900">よくある質問</h2>
+          <h2 className="text-xl font-black text-gray-900 dark:text-white">よくある質問</h2>
           <div className="space-y-3">
             {FAQ.map(({ q, a }) => (
-              <div key={q} className="bg-gray-50 border border-gray-200 rounded-xl p-5">
-                <p className="font-bold text-gray-900 text-sm mb-2">Q. {q}</p>
-                <p className="text-gray-600 text-sm leading-relaxed">A. {a}</p>
+              <div key={q} className="bg-gray-50 border border-gray-200 rounded-xl p-5 dark:bg-gray-900/40 dark:border-gray-700">
+                <p className="font-bold text-gray-900 dark:text-white text-sm mb-2">Q. {q}</p>
+                <p className="text-gray-600 dark:text-gray-300 text-sm leading-relaxed">A. {a}</p>
               </div>
             ))}
           </div>
         </section>
 
         {/* 関連ガイドへの誘導 */}
-        <section className="bg-gradient-to-br from-yellow-50 to-orange-50 border border-yellow-200 rounded-2xl p-6 space-y-3">
-          <h2 className="font-black text-gray-900">関連ガイドもチェック</h2>
-          <p className="text-gray-600 text-sm">スキンケアの基本から最新の美容トレンドまで幅広く解説しています。</p>
+        <section className="bg-gradient-to-br from-yellow-50 to-orange-50 dark:from-yellow-950/30 dark:to-orange-950/30 border border-yellow-200 dark:border-yellow-900 rounded-2xl p-6 space-y-3">
+          <h2 className="font-black text-gray-900 dark:text-white">関連ガイドもチェック</h2>
+          <p className="text-gray-600 dark:text-gray-300 text-sm">スキンケアの基本から最新の美容トレンドまで幅広く解説しています。</p>
           <div className="flex flex-wrap gap-3">
             <Link
               href="/skincare-guide"
-              className="inline-flex items-center gap-2 px-4 py-2 rounded-xl font-bold text-sm bg-white border border-yellow-200 text-gray-700 hover:bg-yellow-50 transition-all"
+              className="inline-flex items-center gap-2 px-4 py-2 rounded-xl font-bold text-sm bg-white border border-yellow-200 text-gray-700 hover:bg-yellow-50 transition-all dark:bg-gray-800/60 dark:border-yellow-900 dark:text-gray-300 dark:hover:bg-yellow-950/40"
             >
               スキンケア基本ガイド →
             </Link>
             <Link
               href="/serum-guide"
-              className="inline-flex items-center gap-2 px-4 py-2 rounded-xl font-bold text-sm bg-white border border-yellow-200 text-gray-700 hover:bg-yellow-50 transition-all"
+              className="inline-flex items-center gap-2 px-4 py-2 rounded-xl font-bold text-sm bg-white border border-yellow-200 text-gray-700 hover:bg-yellow-50 transition-all dark:bg-gray-800/60 dark:border-yellow-900 dark:text-gray-300 dark:hover:bg-yellow-950/40"
             >
               美容液選び方ガイド →
             </Link>
             <Link
               href="/kusumi-care-guide"
-              className="inline-flex items-center gap-2 px-4 py-2 rounded-xl font-bold text-sm bg-white border border-yellow-200 text-gray-700 hover:bg-yellow-50 transition-all"
+              className="inline-flex items-center gap-2 px-4 py-2 rounded-xl font-bold text-sm bg-white border border-yellow-200 text-gray-700 hover:bg-yellow-50 transition-all dark:bg-gray-800/60 dark:border-yellow-900 dark:text-gray-300 dark:hover:bg-yellow-950/40"
             >
               肌のくすみ対策ガイド →
             </Link>
             <Link
               href="/autumn-skin-reset-guide"
-              className="inline-flex items-center gap-2 px-4 py-2 rounded-xl font-bold text-sm bg-white border border-yellow-200 text-gray-700 hover:bg-yellow-50 transition-all"
+              className="inline-flex items-center gap-2 px-4 py-2 rounded-xl font-bold text-sm bg-white border border-yellow-200 text-gray-700 hover:bg-yellow-50 transition-all dark:bg-gray-800/60 dark:border-yellow-900 dark:text-gray-300 dark:hover:bg-yellow-950/40"
             >
               夏ダメージ肌の秋リセットガイド →
             </Link>

@@ -151,21 +151,21 @@ export default function AntiAgingGuidePage() {
 
       {/* ヘッダー */}
       <section className="space-y-4">
-        <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full text-sm font-bold bg-amber-50 text-amber-600 border border-amber-200">
+        <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full text-sm font-bold bg-amber-50 dark:bg-amber-950/40 text-amber-600 dark:text-amber-400 border border-amber-200 dark:border-amber-900">
           🔬 エイジングケアガイド
         </div>
-        <h1 className="text-3xl sm:text-4xl font-black text-gray-900 leading-tight">
+        <h1 className="text-3xl sm:text-4xl font-black text-gray-900 dark:text-white leading-tight">
           エイジングケア完全ガイド<br className="sm:hidden" />
-          <span className="text-amber-600">2026年版</span>
+          <span className="text-amber-600 dark:text-amber-400">2026年版</span>
         </h1>
-        <p className="text-gray-600 text-base leading-relaxed">
+        <p className="text-gray-600 dark:text-gray-300 text-base leading-relaxed">
           年齢肌に効くエイジングケア成分（レチノール・ナイアシンアミド・ビタミンC誘導体・ペプチド・ヒアルロン酸）を科学的根拠をもとに徹底解説。正しいルーティンでシワ・シミ・ハリ不足を改善しましょう。
         </p>
       </section>
 
       {/* エイジングケア成分一覧 */}
       <section className="space-y-5">
-        <h2 className="text-xl font-black text-gray-900">✨ エイジングケアに効く成分ガイド</h2>
+        <h2 className="text-xl font-black text-gray-900 dark:text-white">✨ エイジングケアに効く成分ガイド</h2>
         <div className="space-y-4">
           {INGREDIENTS.map((ing) => (
             <div
@@ -177,7 +177,7 @@ export default function AntiAgingGuidePage() {
                 <span className="text-2xl">{ing.icon}</span>
                 <div className="flex-1 min-w-0">
                   <div className="flex items-center gap-3 flex-wrap">
-                    <span className="font-black text-gray-900 text-lg">{ing.name}</span>
+                    <span className="font-black text-gray-900 dark:text-white text-lg">{ing.name}</span>
                     <span
                       className="text-xs font-bold px-3 py-1 rounded-full"
                       style={{ background: `${ing.color}15`, color: ing.color, border: `1px solid ${ing.color}30` }}
@@ -185,12 +185,12 @@ export default function AntiAgingGuidePage() {
                       おすすめ年齢: {ing.recommendedAge}
                     </span>
                   </div>
-                  <p className="text-sm text-gray-700 mt-1 leading-relaxed">{ing.effect}</p>
+                  <p className="text-sm text-gray-700 dark:text-gray-300 mt-1 leading-relaxed">{ing.effect}</p>
                 </div>
               </div>
-              <div className="flex items-start gap-2 bg-white rounded-xl p-3 border border-gray-100">
+              <div className="flex items-start gap-2 bg-white dark:bg-gray-800/60 rounded-xl p-3 border border-gray-100 dark:border-gray-700">
                 <span className="font-bold text-xs flex-shrink-0" style={{ color: ing.color }}>使い方</span>
-                <p className="text-sm text-gray-600 leading-relaxed">{ing.howToUse}</p>
+                <p className="text-sm text-gray-600 dark:text-gray-300 leading-relaxed">{ing.howToUse}</p>
               </div>
             </div>
           ))}
@@ -202,18 +202,18 @@ export default function AntiAgingGuidePage() {
 
       {/* 朝のルーティン */}
       <section className="space-y-5">
-        <h2 className="text-xl font-black text-gray-900">☀️ 朝のエイジングケアルーティン</h2>
+        <h2 className="text-xl font-black text-gray-900 dark:text-white">☀️ 朝のエイジングケアルーティン</h2>
         <div className="space-y-3">
           {MORNING_ROUTINE.map((s) => (
-            <div key={s.step} className="flex gap-4 p-4 rounded-2xl bg-amber-50 border border-amber-100">
+            <div key={s.step} className="flex gap-4 p-4 rounded-2xl bg-amber-50 dark:bg-amber-950/40 border border-amber-100 dark:border-amber-900">
               <div className="flex flex-col items-center gap-1 flex-shrink-0">
                 <div className="w-8 h-8 rounded-full bg-amber-500 text-white flex items-center justify-center font-black text-sm">
                   {s.step}
                 </div>
               </div>
               <div>
-                <div className="font-black text-gray-900 mb-1">{s.name}</div>
-                <p className="text-sm text-gray-600 leading-relaxed">{s.point}</p>
+                <div className="font-black text-gray-900 dark:text-white mb-1">{s.name}</div>
+                <p className="text-sm text-gray-600 dark:text-gray-300 leading-relaxed">{s.point}</p>
               </div>
             </div>
           ))}
@@ -222,18 +222,18 @@ export default function AntiAgingGuidePage() {
 
       {/* 夜のルーティン */}
       <section className="space-y-5">
-        <h2 className="text-xl font-black text-gray-900">🌙 夜のエイジングケアルーティン</h2>
+        <h2 className="text-xl font-black text-gray-900 dark:text-white">🌙 夜のエイジングケアルーティン</h2>
         <div className="space-y-3">
           {NIGHT_ROUTINE.map((s) => (
-            <div key={s.step} className="flex gap-4 p-4 rounded-2xl bg-purple-50 border border-purple-100">
+            <div key={s.step} className="flex gap-4 p-4 rounded-2xl bg-purple-50 dark:bg-purple-950/40 border border-purple-100 dark:border-purple-900">
               <div className="flex flex-col items-center gap-1 flex-shrink-0">
                 <div className="w-8 h-8 rounded-full bg-purple-500 text-white flex items-center justify-center font-black text-sm">
                   {s.step}
                 </div>
               </div>
               <div>
-                <div className="font-black text-gray-900 mb-1">{s.name}</div>
-                <p className="text-sm text-gray-600 leading-relaxed">{s.point}</p>
+                <div className="font-black text-gray-900 dark:text-white mb-1">{s.name}</div>
+                <p className="text-sm text-gray-600 dark:text-gray-300 leading-relaxed">{s.point}</p>
               </div>
             </div>
           ))}
@@ -242,13 +242,13 @@ export default function AntiAgingGuidePage() {
 
       {/* 成分早見表 */}
       <section className="space-y-4">
-        <h2 className="text-xl font-black text-gray-900">📋 悩み別おすすめ成分まとめ</h2>
-        <div className="overflow-x-auto rounded-2xl border border-gray-200">
+        <h2 className="text-xl font-black text-gray-900 dark:text-white">📋 悩み別おすすめ成分まとめ</h2>
+        <div className="overflow-x-auto rounded-2xl border border-gray-200 dark:border-gray-700">
           <table className="w-full text-sm text-left">
-            <thead className="bg-gray-50 border-b border-gray-200">
+            <thead className="bg-gray-50 dark:bg-gray-900/40 border-b border-gray-200 dark:border-gray-700">
               <tr>
-                <th className="px-4 py-3 font-bold text-gray-700">お悩み</th>
-                <th className="px-4 py-3 font-bold text-gray-700">おすすめ成分</th>
+                <th className="px-4 py-3 font-bold text-gray-700 dark:text-gray-300">お悩み</th>
+                <th className="px-4 py-3 font-bold text-gray-700 dark:text-gray-300">おすすめ成分</th>
               </tr>
             </thead>
             <tbody>
@@ -259,9 +259,9 @@ export default function AntiAgingGuidePage() {
                 { worry: "乾燥・小じわ", ingredient: "ヒアルロン酸、セラミド" },
                 { worry: "たるみ・リフトアップ", ingredient: "ペプチド、レチノール" },
               ].map((row, i) => (
-                <tr key={row.worry} className={i % 2 === 0 ? "bg-white" : "bg-gray-50"}>
-                  <td className="px-4 py-3 font-semibold text-gray-700">{row.worry}</td>
-                  <td className="px-4 py-3 text-gray-600">{row.ingredient}</td>
+                <tr key={row.worry} className={i % 2 === 0 ? "bg-white dark:bg-gray-800/60" : "bg-gray-50 dark:bg-gray-900/40"}>
+                  <td className="px-4 py-3 font-semibold text-gray-700 dark:text-gray-300">{row.worry}</td>
+                  <td className="px-4 py-3 text-gray-600 dark:text-gray-300">{row.ingredient}</td>
                 </tr>
               ))}
             </tbody>
@@ -271,20 +271,20 @@ export default function AntiAgingGuidePage() {
 
       {/* FAQ */}
       <section className="space-y-4">
-        <h2 className="text-xl font-black text-gray-900">よくある質問</h2>
+        <h2 className="text-xl font-black text-gray-900 dark:text-white">よくある質問</h2>
         <div className="space-y-3">
           {FAQ.map(({ q, a }) => (
-            <div key={q} className="bg-gray-50 border border-gray-200 rounded-xl p-5">
-              <p className="font-bold text-gray-900 text-sm mb-2">Q. {q}</p>
-              <p className="text-gray-600 text-sm leading-relaxed">A. {a}</p>
+            <div key={q} className="bg-gray-50 dark:bg-gray-900/40 border border-gray-200 dark:border-gray-700 rounded-xl p-5">
+              <p className="font-bold text-gray-900 dark:text-white text-sm mb-2">Q. {q}</p>
+              <p className="text-gray-600 dark:text-gray-300 text-sm leading-relaxed">A. {a}</p>
             </div>
           ))}
         </div>
       </section>
 
       {/* 関連ガイドへ誘導 */}
-      <section className="bg-gradient-to-br from-amber-50 to-pink-50 border border-amber-200 rounded-2xl p-6 space-y-4">
-        <h2 className="font-black text-gray-900">関連ガイドもチェック</h2>
+      <section className="bg-gradient-to-br from-amber-50 to-pink-50 dark:from-amber-950/30 dark:to-pink-950/30 border border-amber-200 dark:border-amber-900 rounded-2xl p-6 space-y-4">
+        <h2 className="font-black text-gray-900 dark:text-white">関連ガイドもチェック</h2>
         <div className="flex flex-col sm:flex-row gap-3">
           <Link
             href="/skincare-guide"

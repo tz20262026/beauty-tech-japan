@@ -136,41 +136,41 @@ export default function KBeautyGuidePage() {
 
         {/* ヘッダー */}
         <section className="space-y-4">
-          <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full text-sm font-bold bg-pink-100 text-pink-700 border border-pink-200">
+          <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full text-sm font-bold bg-pink-100 dark:bg-pink-950/40 text-pink-700 dark:text-pink-300 border border-pink-200 dark:border-pink-900">
             🇰🇷 K-Beautyガイド
           </div>
-          <h1 className="text-3xl sm:text-4xl font-black text-gray-900 leading-tight">
-            韓国コスメ・<span className="text-pink-600">K-Beauty</span><br className="sm:hidden" />
+          <h1 className="text-3xl sm:text-4xl font-black text-gray-900 dark:text-white leading-tight">
+            韓国コスメ・<span className="text-pink-600 dark:text-pink-300">K-Beauty</span><br className="sm:hidden" />
             ルーティン完全ガイド
-            <span className="text-base font-normal ml-2 text-gray-600">2026年版</span>
+            <span className="text-base font-normal ml-2 text-gray-600 dark:text-gray-300">2026年版</span>
           </h1>
-          <p className="text-gray-600 leading-relaxed">
+          <p className="text-gray-600 dark:text-gray-300 leading-relaxed">
             世界が注目する韓国美容（K-Beauty）の10ステップスキンケアを日本語で完全解説。
             おすすめ成分・使い方・肌質別の選び方から、日本未入荷の最新トレンドまで紹介します。
           </p>
           <div className="flex flex-wrap gap-2">
             {["10ステップ解説", "成分辞典", "肌質別ケア", "2026年最新"].map(tag => (
-              <span key={tag} className="text-xs px-3 py-1 rounded-full bg-pink-100 text-pink-600 font-semibold">{tag}</span>
+              <span key={tag} className="text-xs px-3 py-1 rounded-full bg-pink-100 dark:bg-pink-950/40 text-pink-600 dark:text-pink-300 font-semibold">{tag}</span>
             ))}
           </div>
         </section>
 
         {/* 10ステップ */}
         <section className="space-y-5">
-          <h2 className="text-xl font-black text-gray-900">K-Beautyの10ステップスキンケア完全ガイド</h2>
-          <p className="text-sm text-gray-600">※ すべてのステップを毎日行う必要はありません。自分の肌状態・生活スタイルに合わせてアレンジしてください。</p>
+          <h2 className="text-xl font-black text-gray-900 dark:text-white">K-Beautyの10ステップスキンケア完全ガイド</h2>
+          <p className="text-sm text-gray-600 dark:text-gray-300">※ すべてのステップを毎日行う必要はありません。自分の肌状態・生活スタイルに合わせてアレンジしてください。</p>
           <div className="space-y-3">
             {K_BEAUTY_STEPS.map(s => (
-              <div key={s.step} className="flex items-start gap-4 p-4 rounded-xl bg-white border border-pink-100 shadow-sm">
+              <div key={s.step} className="flex items-start gap-4 p-4 rounded-xl bg-white dark:bg-gray-800/60 border border-pink-100 dark:border-pink-900 shadow-sm">
                 <div className="w-9 h-9 rounded-xl bg-gradient-to-br from-pink-500 to-rose-500 flex items-center justify-center text-white font-black flex-shrink-0 text-sm">
                   {s.step}
                 </div>
                 <div className="flex-1">
                   <div className="flex items-center gap-2 flex-wrap mb-1">
                     <span className="text-lg">{s.emoji}</span>
-                    <span className="font-black text-gray-900 text-sm">{s.name}</span>
+                    <span className="font-black text-gray-900 dark:text-white text-sm">{s.name}</span>
                   </div>
-                  <p className="text-xs text-gray-600 leading-relaxed">{s.point}</p>
+                  <p className="text-xs text-gray-600 dark:text-gray-300 leading-relaxed">{s.point}</p>
                 </div>
               </div>
             ))}
@@ -179,20 +179,20 @@ export default function KBeautyGuidePage() {
 
         {/* 注目成分 */}
         <section className="space-y-5">
-          <h2 className="text-xl font-black text-gray-900">K-Beautyで注目の成分6選</h2>
+          <h2 className="text-xl font-black text-gray-900 dark:text-white">K-Beautyで注目の成分6選</h2>
           <div className="grid sm:grid-cols-2 gap-4">
             {HERO_INGREDIENTS.map(ing => (
-              <div key={ing.name} className="rounded-2xl border p-5 space-y-3 bg-white" style={{ borderColor: `${ing.color}25` }}>
+              <div key={ing.name} className="rounded-2xl border p-5 space-y-3 bg-white dark:bg-gray-800/60" style={{ borderColor: `${ing.color}25` }}>
                 <div className="flex items-center gap-3">
                   <span className="text-2xl">{ing.emoji}</span>
                   <div>
-                    <div className="font-black text-gray-900 text-sm">{ing.name}</div>
+                    <div className="font-black text-gray-900 dark:text-white text-sm">{ing.name}</div>
                     <div className="text-xs font-semibold mt-0.5 px-2 py-0.5 rounded-full inline-block" style={{ background: `${ing.color}12`, color: ing.color }}>
                       {ing.benefit}
                     </div>
                   </div>
                 </div>
-                <p className="text-xs text-gray-600 leading-relaxed">{ing.explain}</p>
+                <p className="text-xs text-gray-600 dark:text-gray-300 leading-relaxed">{ing.explain}</p>
               </div>
             ))}
           </div>
@@ -203,17 +203,17 @@ export default function KBeautyGuidePage() {
 
         {/* 肌質別ケア */}
         <section className="space-y-5">
-          <h2 className="text-xl font-black text-gray-900">肌質別 K-Beautyケアのポイント</h2>
+          <h2 className="text-xl font-black text-gray-900 dark:text-white">肌質別 K-Beautyケアのポイント</h2>
           <div className="grid sm:grid-cols-2 gap-4">
             {SKIN_TYPES.map(st => (
-              <div key={st.type} className="rounded-2xl border p-5 space-y-3 bg-white" style={{ borderColor: `${st.color}25` }}>
+              <div key={st.type} className="rounded-2xl border p-5 space-y-3 bg-white dark:bg-gray-800/60" style={{ borderColor: `${st.color}25` }}>
                 <div className="flex items-center gap-2">
                   <span className="text-2xl">{st.emoji}</span>
-                  <span className="font-black text-gray-900 text-sm">{st.type}</span>
+                  <span className="font-black text-gray-900 dark:text-white text-sm">{st.type}</span>
                 </div>
                 <ul className="space-y-1.5">
                   {st.tips.map(t => (
-                    <li key={t} className="flex items-start gap-2 text-xs text-gray-600">
+                    <li key={t} className="flex items-start gap-2 text-xs text-gray-600 dark:text-gray-300">
                       <span className="font-bold flex-shrink-0 mt-0.5" style={{ color: st.color }}>•</span>
                       {t}
                     </li>
@@ -237,12 +237,12 @@ export default function KBeautyGuidePage() {
 
         {/* FAQ */}
         <section className="space-y-4">
-          <h2 className="text-xl font-black text-gray-900">よくある質問</h2>
+          <h2 className="text-xl font-black text-gray-900 dark:text-white">よくある質問</h2>
           <div className="space-y-3">
             {FAQ.map(({ q, a }) => (
-              <div key={q} className="bg-pink-50 border border-pink-100 rounded-xl p-5">
-                <p className="font-bold text-gray-900 text-sm mb-2">Q. {q}</p>
-                <p className="text-gray-600 text-sm leading-relaxed">A. {a}</p>
+              <div key={q} className="bg-pink-50 dark:bg-pink-950/40 border border-pink-100 dark:border-pink-900 rounded-xl p-5">
+                <p className="font-bold text-gray-900 dark:text-white text-sm mb-2">Q. {q}</p>
+                <p className="text-gray-600 dark:text-gray-300 text-sm leading-relaxed">A. {a}</p>
               </div>
             ))}
           </div>
@@ -250,19 +250,19 @@ export default function KBeautyGuidePage() {
 
         {/* 関連ガイド（役割の違う記事へ内部リンクし、検索評価の共食いを避ける） */}
         <section className="mt-12">
-          <h2 className="text-xl font-bold text-gray-900 mb-4">あわせて読みたい</h2>
+          <h2 className="text-xl font-bold text-gray-900 dark:text-white mb-4">あわせて読みたい</h2>
           <Link
             href="/korean-beauty-guide"
-            className="block rounded-xl border border-pink-200 bg-pink-50 p-5 transition-colors hover:border-pink-400"
+            className="block rounded-xl border border-pink-200 dark:border-pink-900 bg-pink-50 dark:bg-pink-950/40 p-5 transition-colors hover:border-pink-400"
           >
-            <p className="font-bold text-gray-900 text-sm mb-1">
+            <p className="font-bold text-gray-900 dark:text-white text-sm mb-1">
               最新トレンドと人気ブランドを知りたい方へ
             </p>
-            <p className="text-xs text-gray-700 leading-relaxed">
+            <p className="text-xs text-gray-700 dark:text-gray-300 leading-relaxed">
               このページはスキンケアの順番（ルーティン）の解説が中心です。2026年の韓国コスメトレンド・
               人気ブランド・日本での買い方をまとめた「韓国コスメ完全ガイド」もあわせてどうぞ。
             </p>
-            <span className="mt-3 inline-block text-xs font-bold text-pink-600">
+            <span className="mt-3 inline-block text-xs font-bold text-pink-600 dark:text-pink-300">
               トレンド・ブランド編を読む →
             </span>
           </Link>

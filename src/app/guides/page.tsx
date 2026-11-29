@@ -109,7 +109,7 @@ const CATEGORIES: GuideCategory[] = [
   },
 ];
 
-const TOTAL_GUIDE_COUNT =
+export const TOTAL_GUIDE_COUNT =
   DIAGNOSIS_TOOLS.length + CATEGORIES.reduce((sum, c) => sum + c.items.length, 0);
 
 // タイトル・説明文のガイド件数はCATEGORIES/DIAGNOSIS_TOOLSから自動算出したTOTAL_GUIDE_COUNTを参照する。

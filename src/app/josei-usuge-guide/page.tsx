@@ -70,29 +70,29 @@ export default function JoseiUsugeGuidePage() {
       <Breadcrumb items={[{ name: "ホーム", href: "/" }, { name: "女性の薄毛対策ガイド" }]} />
 
       <section className="space-y-4">
-        <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full text-sm font-bold bg-pink-50 text-pink-600 border border-pink-200">
+        <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full text-sm font-bold bg-pink-50 dark:bg-pink-950/40 text-pink-600 dark:text-pink-300 border border-pink-200 dark:border-pink-900">
           🌸 女性の薄毛対策ガイド
         </div>
-        <h1 className="text-3xl sm:text-4xl font-black text-gray-900 leading-tight">
+        <h1 className="text-3xl sm:text-4xl font-black text-gray-900 dark:text-white leading-tight">
           産後・更年期の抜け毛が<br className="sm:hidden" />
-          <span className="text-pink-600">気になったら</span>
-          <span className="text-lg ml-2 text-gray-600">2026年版</span>
+          <span className="text-pink-600 dark:text-pink-300">気になったら</span>
+          <span className="text-lg ml-2 text-gray-600 dark:text-gray-300">2026年版</span>
         </h1>
-        <p className="text-gray-600 text-base leading-relaxed">
+        <p className="text-gray-600 dark:text-gray-300 text-base leading-relaxed">
           「最近、分け目が目立つ気がする」「シャンプーの時の抜け毛が増えた」——そう感じたら、まず原因を知ることが第一歩です。産後・更年期に起こりやすい抜け毛の仕組みと、今日からできるケア、専門家に相談すべきタイミングを整理しました。
         </p>
-        <p className="text-xs text-gray-600">公開日：2026年7月22日</p>
+        <p className="text-xs text-gray-600 dark:text-gray-400">公開日：2026年7月22日</p>
       </section>
 
       <section className="space-y-5">
-        <h2 className="text-xl font-black text-gray-900">🔍 女性の抜け毛、主な原因4つ</h2>
+        <h2 className="text-xl font-black text-gray-900 dark:text-white">🔍 女性の抜け毛、主な原因4つ</h2>
         <div className="space-y-3">
           {CAUSES.map((c) => (
-            <div key={c.name} className="flex gap-4 p-4 rounded-2xl bg-pink-50 border border-pink-100">
+            <div key={c.name} className="flex gap-4 p-4 rounded-2xl bg-pink-50 dark:bg-pink-950/40 border border-pink-100 dark:border-pink-900">
               <span className="text-2xl flex-shrink-0">{c.icon}</span>
               <div>
-                <p className="font-black text-gray-900 mb-1">{c.name}</p>
-                <p className="text-sm text-gray-600 leading-relaxed">{c.desc}</p>
+                <p className="font-black text-gray-900 dark:text-white mb-1">{c.name}</p>
+                <p className="text-sm text-gray-600 dark:text-gray-300 leading-relaxed">{c.desc}</p>
               </div>
             </div>
           ))}
@@ -100,10 +100,10 @@ export default function JoseiUsugeGuidePage() {
       </section>
 
       <section className="space-y-5">
-        <h2 className="text-xl font-black text-gray-900">🏠 自宅でできるセルフケア</h2>
+        <h2 className="text-xl font-black text-gray-900 dark:text-white">🏠 自宅でできるセルフケア</h2>
         <ul className="space-y-2">
           {SELF_CARE.map((tip, i) => (
-            <li key={i} className="flex items-start gap-3 text-sm text-gray-700 bg-purple-50 border border-purple-100 rounded-xl p-3">
+            <li key={i} className="flex items-start gap-3 text-sm text-gray-700 dark:text-gray-300 bg-purple-50 dark:bg-purple-950/40 border border-purple-100 dark:border-purple-900 rounded-xl p-3">
               <span className="flex-shrink-0 w-6 h-6 rounded-full bg-purple-500 text-white flex items-center justify-center text-xs font-black">{i + 1}</span>
               {tip}
             </li>
@@ -111,27 +111,27 @@ export default function JoseiUsugeGuidePage() {
         </ul>
       </section>
 
-      <section className="space-y-4 bg-amber-50 border border-amber-200 rounded-2xl p-6">
-        <h2 className="text-xl font-black text-gray-900">🏥 専門クリニックへの相談を考えるタイミング</h2>
-        <p className="text-sm text-gray-700 leading-relaxed">
+      <section className="space-y-4 bg-amber-50 dark:bg-amber-950/40 border border-amber-200 dark:border-amber-900 rounded-2xl p-6">
+        <h2 className="text-xl font-black text-gray-900 dark:text-white">🏥 専門クリニックへの相談を考えるタイミング</h2>
+        <p className="text-sm text-gray-700 dark:text-gray-300 leading-relaxed">
           セルフケアを続けても改善が見られない、範囲が広がっている、精神的な負担が大きい——こうしたサインがあれば、一人で抱え込まず専門クリニックに相談するタイミングです。女性専門の薄毛外来では、ホルモンバランスや生活背景を踏まえた診療が受けられます。多くは無料カウンセリングから始められるので、治療を決める前にまず話を聞いてもらうだけでも状況が整理しやすくなります。
         </p>
       </section>
 
       <section className="space-y-4">
-        <h2 className="text-xl font-black text-gray-900">❓ よくある質問</h2>
+        <h2 className="text-xl font-black text-gray-900 dark:text-white">❓ よくある質問</h2>
         <div className="space-y-3">
           {FAQ.map((item) => (
-            <div key={item.q} className="rounded-xl border border-gray-200 p-4">
-              <p className="font-bold text-gray-900 mb-1">Q. {item.q}</p>
-              <p className="text-sm text-gray-600 leading-relaxed">A. {item.a}</p>
+            <div key={item.q} className="rounded-xl border border-gray-200 dark:border-gray-700 p-4">
+              <p className="font-bold text-gray-900 dark:text-white mb-1">Q. {item.q}</p>
+              <p className="text-sm text-gray-600 dark:text-gray-300 leading-relaxed">A. {item.a}</p>
             </div>
           ))}
         </div>
       </section>
 
-      <section className="bg-gradient-to-br from-amber-50 to-pink-50 border border-amber-200 rounded-2xl p-6 space-y-4">
-        <h2 className="font-black text-gray-900">関連ガイドもチェック</h2>
+      <section className="bg-gradient-to-br from-amber-50 to-pink-50 dark:from-amber-950/40 dark:to-pink-950/40 border border-amber-200 dark:border-amber-900 rounded-2xl p-6 space-y-4">
+        <h2 className="font-black text-gray-900 dark:text-white">関連ガイドもチェック</h2>
         <div className="flex flex-col sm:flex-row gap-3">
           <Link
             href="/skincare-guide"

@@ -250,17 +250,17 @@ export default function AcneCareGuidePage() {
 
       {/* ヘッダー */}
       <section className="space-y-4">
-        <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full text-sm font-bold bg-rose-50 text-rose-600 border border-rose-200">
+        <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full text-sm font-bold bg-rose-50 dark:bg-rose-950/40 text-rose-600 dark:text-rose-300 border border-rose-200 dark:border-rose-900">
           🩹 ニキビケア完全ガイド
         </div>
-        <h1 className="text-3xl sm:text-4xl font-black text-gray-900 leading-tight">
+        <h1 className="text-3xl sm:text-4xl font-black text-gray-900 dark:text-white leading-tight">
           ニキビケア
-          <span className="text-rose-500">完全ガイド</span>
-          <span className="block text-lg text-gray-600 mt-1 font-bold">
+          <span className="text-rose-500 dark:text-rose-400">完全ガイド</span>
+          <span className="block text-lg text-gray-600 dark:text-gray-300 mt-1 font-bold">
             2026年版【大人ニキビの原因・種類別の対策・成分の選び方】
           </span>
         </h1>
-        <p className="text-gray-700 text-base leading-relaxed">
+        <p className="text-gray-700 dark:text-gray-300 text-base leading-relaxed">
           ニキビは種類（進行段階）によって適切な対応が変わります。この記事では、白・黒・赤・黄の段階別の状態と対策、
           大人ニキビと思春期ニキビの違い、スキンケアで選ばれる成分、やってはいけないNG習慣、
           そして皮膚科を受診する判断基準までをまとめました。
@@ -269,32 +269,32 @@ export default function AcneCareGuidePage() {
           {["大人ニキビ", "ニキビ跡", "毛穴の詰まり", "サリチル酸", "皮膚科の受診目安"].map((tag) => (
             <span
               key={tag}
-              className="text-xs px-3 py-1 rounded-full bg-rose-50 text-rose-700 border border-rose-200 font-bold"
+              className="text-xs px-3 py-1 rounded-full bg-rose-50 dark:bg-rose-950/40 text-rose-700 dark:text-rose-300 border border-rose-200 dark:border-rose-900 font-bold"
             >
               #{tag}
             </span>
           ))}
         </div>
-        <p className="text-gray-600 text-xs">公開日：2026年7月14日</p>
+        <p className="text-gray-600 dark:text-gray-300 text-xs">公開日：2026年7月14日</p>
       </section>
 
       {/* 最初に伝えたいこと */}
       <section className="space-y-4">
-        <div className="bg-blue-50 border border-blue-200 rounded-2xl p-5 space-y-2">
-          <h2 className="font-black text-blue-900">はじめに：ニキビは皮膚疾患です</h2>
-          <p className="text-sm text-blue-800 leading-relaxed">
+        <div className="bg-blue-50 dark:bg-blue-950/40 border border-blue-200 dark:border-blue-900 rounded-2xl p-5 space-y-2">
+          <h2 className="font-black text-blue-900 dark:text-blue-300">はじめに：ニキビは皮膚疾患です</h2>
+          <p className="text-sm text-blue-800 dark:text-blue-300 leading-relaxed">
             ニキビは医学的には「尋常性ざ瘡（じんじょうせいざそう）」という皮膚疾患で、医療機関での治療の対象です。
             この記事はスキンケアの観点から一般的な情報を整理したものであり、診断・治療を目的としたものではありません。
             炎症をともなうニキビが多い場合や、市販のケアで変化がない場合は、早めに皮膚科へ相談してください。
-            <strong className="text-blue-900">跡が残ってからでは対処が難しくなります。</strong>
+            <strong className="text-blue-900 dark:text-blue-300">跡が残ってからでは対処が難しくなります。</strong>
           </p>
         </div>
       </section>
 
       {/* 種類別 */}
       <section className="space-y-4">
-        <h2 className="text-xl font-black text-gray-900">🔍 ニキビの種類と段階別の対策</h2>
-        <p className="text-gray-700 text-sm leading-relaxed">
+        <h2 className="text-xl font-black text-gray-900 dark:text-white">🔍 ニキビの種類と段階別の対策</h2>
+        <p className="text-gray-700 dark:text-gray-300 text-sm leading-relaxed">
           ニキビは「白 → 黒 → 赤 → 黄」と進行していきます。段階が進むほど跡が残りやすくなるため、
           今どの段階にあるかを見極めることが最初の一歩です。
         </p>
@@ -316,12 +316,12 @@ export default function AcneCareGuidePage() {
                   {stage}
                 </span>
               </div>
-              <p className="text-sm text-gray-700 leading-relaxed">
-                <strong className="text-gray-900">状態：</strong>
+              <p className="text-sm text-gray-700 dark:text-gray-300 leading-relaxed">
+                <strong className="text-gray-900 dark:text-white">状態：</strong>
                 {state}
               </p>
-              <p className="text-sm text-gray-700 leading-relaxed">
-                <strong className="text-gray-900">対策：</strong>
+              <p className="text-sm text-gray-700 dark:text-gray-300 leading-relaxed">
+                <strong className="text-gray-900 dark:text-white">対策：</strong>
                 {care}
               </p>
             </div>
@@ -334,8 +334,8 @@ export default function AcneCareGuidePage() {
 
       {/* 大人ニキビ vs 思春期ニキビ */}
       <section className="space-y-4">
-        <h2 className="text-xl font-black text-gray-900">🧑‍🦱 大人ニキビと思春期ニキビの違い</h2>
-        <p className="text-gray-700 text-sm leading-relaxed">
+        <h2 className="text-xl font-black text-gray-900 dark:text-white">🧑‍🦱 大人ニキビと思春期ニキビの違い</h2>
+        <p className="text-gray-700 dark:text-gray-300 text-sm leading-relaxed">
           同じ「ニキビ」でも、大人と思春期では背景が異なり、適したケアの方向性も変わります。
           大人ニキビに思春期向けの「皮脂を徹底的に落とす」ケアをすると、乾燥を招いて悪循環になることがあります。
         </p>
@@ -343,16 +343,16 @@ export default function AcneCareGuidePage() {
         {/* 横スクロールさせず、カード型で並べる（スマホ対応） */}
         <div className="space-y-3">
           {COMPARE.map(({ label, adult, teen }) => (
-            <div key={label} className="rounded-2xl border border-gray-200 bg-white p-4 space-y-3">
-              <p className="font-black text-gray-900 text-sm">{label}</p>
+            <div key={label} className="rounded-2xl border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-800/60 p-4 space-y-3">
+              <p className="font-black text-gray-900 dark:text-white text-sm">{label}</p>
               <div className="grid sm:grid-cols-2 gap-3">
-                <div className="bg-rose-50 border border-rose-200 rounded-xl p-3">
-                  <p className="text-xs font-bold text-rose-700 mb-1">大人ニキビ</p>
-                  <p className="text-sm text-gray-700 leading-relaxed">{adult}</p>
+                <div className="bg-rose-50 dark:bg-rose-950/40 border border-rose-200 dark:border-rose-900 rounded-xl p-3">
+                  <p className="text-xs font-bold text-rose-700 dark:text-rose-300 mb-1">大人ニキビ</p>
+                  <p className="text-sm text-gray-700 dark:text-gray-300 leading-relaxed">{adult}</p>
                 </div>
-                <div className="bg-sky-50 border border-sky-200 rounded-xl p-3">
-                  <p className="text-xs font-bold text-sky-700 mb-1">思春期ニキビ</p>
-                  <p className="text-sm text-gray-700 leading-relaxed">{teen}</p>
+                <div className="bg-sky-50 dark:bg-sky-950/40 border border-sky-200 dark:border-sky-900 rounded-xl p-3">
+                  <p className="text-xs font-bold text-sky-700 dark:text-sky-300 mb-1">思春期ニキビ</p>
+                  <p className="text-sm text-gray-700 dark:text-gray-300 leading-relaxed">{teen}</p>
                 </div>
               </div>
             </div>
@@ -362,17 +362,17 @@ export default function AcneCareGuidePage() {
 
       {/* 成分 */}
       <section className="space-y-4">
-        <h2 className="text-xl font-black text-gray-900">🧪 ニキビケアで選ばれる主な成分</h2>
-        <p className="text-gray-700 text-sm leading-relaxed">
+        <h2 className="text-xl font-black text-gray-900 dark:text-white">🧪 ニキビケアで選ばれる主な成分</h2>
+        <p className="text-gray-700 dark:text-gray-300 text-sm leading-relaxed">
           化粧品は医薬品ではないため、ニキビを治療するものではありません。ここでは、ニキビが気になる肌のスキンケアで
           よく選ばれている成分と、その位置づけを整理します。炎症が強い場合は化粧品ではなく医療機関での治療が優先されます。
         </p>
         <div className="space-y-3">
           {INGREDIENTS.map(({ name, role, note }) => (
-            <div key={name} className="rounded-2xl border border-gray-200 bg-white p-4 space-y-1">
-              <p className="font-black text-gray-900 text-sm">{name}</p>
-              <p className="text-sm text-gray-700 leading-relaxed">{role}</p>
-              <p className="text-xs text-gray-600 leading-relaxed">💡 {note}</p>
+            <div key={name} className="rounded-2xl border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-800/60 p-4 space-y-1">
+              <p className="font-black text-gray-900 dark:text-white text-sm">{name}</p>
+              <p className="text-sm text-gray-700 dark:text-gray-300 leading-relaxed">{role}</p>
+              <p className="text-xs text-gray-600 dark:text-gray-300 leading-relaxed">💡 {note}</p>
             </div>
           ))}
         </div>
@@ -380,14 +380,14 @@ export default function AcneCareGuidePage() {
 
       {/* NG習慣 */}
       <section className="space-y-4">
-        <h2 className="text-xl font-black text-gray-900">🚫 やってはいけない5つのNG習慣</h2>
+        <h2 className="text-xl font-black text-gray-900 dark:text-white">🚫 やってはいけない5つのNG習慣</h2>
         <div className="space-y-2">
           {NG_HABITS.map(({ habit, why }) => (
-            <div key={habit} className="flex gap-3 p-4 bg-red-50 border border-red-200 rounded-xl">
-              <span className="text-red-500 font-black flex-shrink-0">✕</span>
+            <div key={habit} className="flex gap-3 p-4 bg-red-50 dark:bg-red-950/40 border border-red-200 dark:border-red-900 rounded-xl">
+              <span className="text-red-500 dark:text-red-400 font-black flex-shrink-0">✕</span>
               <div>
-                <p className="font-bold text-gray-900 text-sm">{habit}</p>
-                <p className="text-sm text-gray-700 mt-0.5 leading-relaxed">{why}</p>
+                <p className="font-bold text-gray-900 dark:text-white text-sm">{habit}</p>
+                <p className="text-sm text-gray-700 dark:text-gray-300 mt-0.5 leading-relaxed">{why}</p>
               </div>
             </div>
           ))}
@@ -396,9 +396,9 @@ export default function AcneCareGuidePage() {
 
       {/* 受診の目安 */}
       <section className="space-y-4">
-        <h2 className="text-xl font-black text-gray-900">🏥 皮膚科を受診する判断基準</h2>
-        <div className="bg-amber-50 border border-amber-200 rounded-2xl p-5 space-y-3">
-          <p className="text-sm text-gray-700 leading-relaxed">
+        <h2 className="text-xl font-black text-gray-900 dark:text-white">🏥 皮膚科を受診する判断基準</h2>
+        <div className="bg-amber-50 dark:bg-amber-950/40 border border-amber-200 dark:border-amber-900 rounded-2xl p-5 space-y-3">
+          <p className="text-sm text-gray-700 dark:text-gray-300 leading-relaxed">
             次のいずれかに当てはまる場合は、市販のスキンケアで粘らず、皮膚科への相談を検討してください。
           </p>
           <ul className="space-y-2">
@@ -409,13 +409,13 @@ export default function AcneCareGuidePage() {
               "痛みが強い、または広範囲に広がっている",
               "顔以外（背中・胸など）にも広がっている",
             ].map((item) => (
-              <li key={item} className="text-sm text-gray-700 flex items-start gap-2 leading-relaxed">
-                <span className="text-amber-600 mt-0.5 flex-shrink-0 font-bold">▸</span>
+              <li key={item} className="text-sm text-gray-700 dark:text-gray-300 flex items-start gap-2 leading-relaxed">
+                <span className="text-amber-600 dark:text-amber-400 mt-0.5 flex-shrink-0 font-bold">▸</span>
                 {item}
               </li>
             ))}
           </ul>
-          <p className="text-sm text-gray-700 leading-relaxed pt-1">
+          <p className="text-sm text-gray-700 dark:text-gray-300 leading-relaxed pt-1">
             ニキビは保険診療の対象になる皮膚疾患です。セルフケアで長く迷うより、一度専門家に見てもらうほうが
             結果的に近道になることが多いと考えられます。
           </p>
@@ -424,20 +424,20 @@ export default function AcneCareGuidePage() {
 
       {/* FAQ */}
       <section className="space-y-4">
-        <h2 className="text-xl font-black text-gray-900">よくある質問</h2>
+        <h2 className="text-xl font-black text-gray-900 dark:text-white">よくある質問</h2>
         <div className="space-y-3">
           {FAQS.map(({ q, a }) => (
-            <div key={q} className="bg-gray-50 border border-gray-200 rounded-xl p-5">
-              <p className="font-bold text-gray-900 text-sm mb-2">Q. {q}</p>
-              <p className="text-gray-700 text-sm leading-relaxed">A. {a}</p>
+            <div key={q} className="bg-gray-50 dark:bg-gray-900/40 border border-gray-200 dark:border-gray-700 rounded-xl p-5">
+              <p className="font-bold text-gray-900 dark:text-white text-sm mb-2">Q. {q}</p>
+              <p className="text-gray-700 dark:text-gray-300 text-sm leading-relaxed">A. {a}</p>
             </div>
           ))}
         </div>
       </section>
 
       {/* 関連ガイド */}
-      <section className="bg-gradient-to-br from-rose-50 to-pink-50 border border-rose-200 rounded-2xl p-6 space-y-4">
-        <h2 className="font-black text-gray-900">関連ガイドもチェック</h2>
+      <section className="bg-gradient-to-br from-rose-50 to-pink-50 dark:from-rose-950/30 dark:to-pink-950/30 border border-rose-200 dark:border-rose-900 rounded-2xl p-6 space-y-4">
+        <h2 className="font-black text-gray-900 dark:text-white">関連ガイドもチェック</h2>
         <div className="flex flex-col sm:flex-row flex-wrap gap-3">
           <Link
             href="/niacinamide-guide"
@@ -471,8 +471,8 @@ export default function AcneCareGuidePage() {
       </section>
 
       {/* 免責 */}
-      <section className="bg-gray-50 border border-gray-200 rounded-2xl p-5">
-        <p className="text-xs text-gray-600 leading-relaxed">
+      <section className="bg-gray-50 dark:bg-gray-900/40 border border-gray-200 dark:border-gray-700 rounded-2xl p-5">
+        <p className="text-xs text-gray-600 dark:text-gray-300 leading-relaxed">
           ※本記事は一般的な情報提供を目的としたものであり、医学的な診断・治療を目的としたものではありません。
           症状が続く場合・悪化する場合は、必ず皮膚科などの医療機関を受診してください。
           化粧品は医薬品ではなく、疾患を治療するものではありません。
