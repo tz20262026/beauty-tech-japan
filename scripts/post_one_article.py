@@ -243,7 +243,7 @@ def main() -> int:
     topic = pending[0]
     logger.info(f"対象: {topic['name']}")
 
-    client = genai.Client(api_key=GEMINI_API_KEY)
+    client = genai.Client(api_key=GEMINI_API_KEY, http_options={'api_version': 'v1beta'})
 
     # 記事テキスト生成
     prompt = ARTICLE_PROMPT.format(
