@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import AffiliateSectionBeauty from "@/components/AffiliateSectionBeauty";
+import RakutenBeautyPicks from "@/components/RakutenBeautyPicks";
 import ArticleAffiliateCard from "@/components/ArticleAffiliateCard";
 import NewsletterForm from "@/components/NewsletterForm";
 
@@ -350,6 +351,9 @@ export default function BeautyDevicesPage() {
             ))}
           </div>
         </section>
+
+        {/* 楽天市場で実際に買える美顔器・美容アイテム：機器の解説を読み終えた直後に設置 */}
+        <RakutenBeautyPicks className="rounded-2xl mb-14" />
 
         {/* 悩み別おすすめ */}
         <section className="mb-14">

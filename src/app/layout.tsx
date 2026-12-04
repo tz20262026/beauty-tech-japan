@@ -110,7 +110,7 @@ const beautyJsonLd = [
       height: 512,
     },
     description: "Allure・Vogue Beauty・Byrdieなど海外人気美容メディアの最新情報を日本語でお届けするメディア",
-    sameAs: [],
+    sameAs: ["https://x.com/Ryokox70"],
   },
 ];
 

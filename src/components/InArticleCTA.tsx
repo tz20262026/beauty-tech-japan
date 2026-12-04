@@ -1,5 +1,5 @@
 // 記事本文の中間に挿入するテキストリンク型CTA
-// タグに応じて ORBIS Mr.（スキンケア）／ラサーナ（ヘアケア）を出し分ける
+// タグに応じて CurrentBody（美容機器・頭皮ケア）／ラサーナ（ヘアケア）／ORBIS Mr.（スキンケア）を出し分ける
 type CtaContent = {
   href: string;
   lead: string;
@@ -21,11 +21,20 @@ const LASANA: CtaContent = {
   trust: ["海藻由来の保湿成分", "公式サイト直販", "ダメージヘア・アウトバス向け"],
 };
 
+const CURRENTBODY: CtaContent = {
+  href: "https://px.a8.net/svt/ejp?a8mat=4B82L5+AQZRZM+54TM+5YRHE",
+  lead: "この記事のような美容機器・頭皮ケアが気になる方には、イギリス発のLED美容機器・頭皮頭髪ケアデバイスの専門ブランド CurrentBody が定番です。",
+  linkText: "▶ CurrentBodyの公式サイトで見る",
+  trust: ["クーポンコード【FANCB】で常時10%OFF", "公式サイト直販", "LED美容機器・頭皮頭髪ケアデバイス"],
+};
+
 type Props = { tags: string[] };
 
 export default function InArticleCTA({ tags }: Props) {
+  // デバイス系タグ（美容機器・頭皮ケア等）は無関係なORBIS Mr.(メンズスキンケア)よりCurrentBodyの方が関連性が高いため最優先で判定
+  const isDevice = tags.some((t) => /美容機器|美容家電|デバイス|スマートデバイス|ウェアラブル|頭皮|スカルプ/i.test(t));
   const isHair = tags.some((t) => /ヘア|髪|hair/i.test(t));
-  const item = isHair ? LASANA : ORBIS;
+  const item = isDevice ? CURRENTBODY : isHair ? LASANA : ORBIS;
 
   return (
     <aside className="my-8 rounded-xl border border-pink-200 dark:border-pink-900 bg-pink-50/70 dark:bg-pink-950/20 px-5 py-4">

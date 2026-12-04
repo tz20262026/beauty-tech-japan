@@ -3,6 +3,7 @@ import AffiliateSectionBeauty from "@/components/AffiliateSectionBeauty";
 import ArticleAffiliateCard from "@/components/ArticleAffiliateCard";
 import Breadcrumb from "@/components/Breadcrumb";
 import NewsletterForm from "@/components/NewsletterForm";
+import RakutenBeautyPicks from "@/components/RakutenBeautyPicks";
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://beauty-tech-japan.vercel.app/cosme-ranking" },
@@ -389,6 +390,7 @@ export default function CosmeRankingPage() {
 
         {/* アフィリエイト */}
         <NewsletterForm />
+        <RakutenBeautyPicks />
         <AffiliateSectionBeauty />
       </div>
     </main>
