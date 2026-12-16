@@ -28,13 +28,33 @@ const CURRENTBODY: CtaContent = {
   trust: ["クーポンコード【FANCB】で常時10%OFF", "公式サイト直販", "LED美容機器・頭皮頭髪ケアデバイス"],
 };
 
+const CHPT9: CtaContent = {
+  href: "https://px.a8.net/svt/ejp?a8mat=4BADDD+FJ24WI+5XN4+5YJRM",
+  lead: "この記事のような毛穴の黒ずみ・開きが気になる方には、毛穴ケアに特化した集中美容液 CHPT.9 ポアクリアセラム が人気です。",
+  linkText: "▶ CHPT.9 ポアクリアセラムを見る",
+  trust: ["初回購入から始められる", "公式サイト直販", "毛穴の黒ずみ・開きに特化"],
+};
+
+const ZIGEN: CtaContent = {
+  href: "https://px.a8.net/svt/ejp?a8mat=4BADDD+FK9042+5CYY+609HT",
+  lead: "この記事のようなスキンケアを手軽に始めるなら、化粧水・乳液・美容液・クリームがこれ1本の ZIGEN オールインワンフェイスジェル が時短ケアに人気です。",
+  linkText: "▶ ZIGENオールインワンフェイスジェルを見る",
+  trust: ["圧倒的な保湿力なのにベタつかない", "公式サイト直販", "化粧水・乳液・美容液・クリームの4役"],
+};
+
 type Props = { tags: string[] };
 
 export default function InArticleCTA({ tags }: Props) {
-  // デバイス系タグ（美容機器・頭皮ケア等）は無関係なORBIS Mr.(メンズスキンケア)よりCurrentBodyの方が関連性が高いため最優先で判定
+  // タグとの関連性が高い順に判定する。
+  // デバイス系（美容機器・頭皮ケア等）はCurrentBody、毛穴系はCHPT.9、ヘア系はラサーナが
+  // 明確に関連性が高いため優先判定し、男性向けタグがある場合のみORBIS Mr.(メンズスキンケア)を出す。
+  // それ以外の一般的なスキンケア・成分系記事（全体の過半数）は、性別を問わないオールインワン
+  // スキンケアのZIGENを既定CTAにすることで、従来の「女性向け記事にメンズ商品」というミスマッチを解消する。
   const isDevice = tags.some((t) => /美容機器|美容家電|デバイス|スマートデバイス|ウェアラブル|頭皮|スカルプ/i.test(t));
+  const isPore = tags.some((t) => /毛穴|黒ずみ/i.test(t));
   const isHair = tags.some((t) => /ヘア|髪|hair/i.test(t));
-  const item = isDevice ? CURRENTBODY : isHair ? LASANA : ORBIS;
+  const isMen = tags.some((t) => /メンズ|男性美容/i.test(t));
+  const item = isDevice ? CURRENTBODY : isPore ? CHPT9 : isHair ? LASANA : isMen ? ORBIS : ZIGEN;
 
   return (
     <aside className="my-8 rounded-xl border border-pink-200 dark:border-pink-900 bg-pink-50/70 dark:bg-pink-950/20 px-5 py-4">

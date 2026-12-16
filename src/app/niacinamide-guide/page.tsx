@@ -315,7 +315,7 @@ export default function NiacinamideGuidePage() {
               </div>
             ))}
           </div>
-          <p className="text-xs text-gray-600 dark:text-gray-400 mt-4">
+          <p className="text-xs text-gray-600 dark:text-gray-300 mt-4">
             ※ ナイアシンアミドは朝晩両方に使用OK。朝夜の使用で効果を最大化できます。
           </p>
         </div>
